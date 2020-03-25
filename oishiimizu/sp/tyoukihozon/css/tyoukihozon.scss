@@ -1,0 +1,340 @@
+#long{
+	/* reset */
+	h1,h2,h3,h4,p,ul,li{
+		margin: 0;
+		padding: 0;
+	}
+	h1,h2{
+		line-height: 1;
+	}
+
+	/* layout */
+	border-top: 12px solid #e64600;
+	background-color: #dcf3ff;
+	font-family: 'Noto Sans JP', sans-serif;
+	text-align:left;
+	// transform: rotate(0.03deg);
+	/*font-family: 'Kosugi Maru';*/
+
+	a:hover img{
+		opacity: 0.7;
+	}
+	.container{
+		background-color: #fff;
+		width: 1020px;
+		margin: 0 auto;
+		padding-bottom: 120px;
+		.mainvisual{
+			background-image: url(../img/main_illust.png);
+			background-repeat: no-repeat;
+			background-position: top right;
+			width: 100%;
+			height: 580px;
+			position: relative;
+			h1{
+				width: 392px;
+				height: 316px;
+				position: absolute;
+				top: 110px;
+				left: 70px;
+			}
+			.asahi{
+				display: block;
+				position: absolute;
+				top: 14px;
+				left: 17px;
+			}
+			.spec{
+				position: absolute;
+				top: 440px;
+				left: 186px;
+			}
+		}
+
+		.intro{
+			padding: 25px 0 70px 0;
+			.inner{
+				width: 880px;
+				margin: 0 auto;
+				.catch{
+					font-size: 35px;
+					line-height: 1.8;
+					font-weight: 500;
+					margin-bottom: 30px;
+				}
+				p{
+					font-size: 21px;
+					line-height: 2;
+				}
+			}
+
+		}
+
+		section.point{
+			&.bg_wave{
+				background-image: url(../img/bg_wave.png);
+				background-position: center top;
+				background-repeat: no-repeat;
+			}
+			.inner{
+				width: 880px;
+				margin: 0 auto;
+				position: relative;
+				.text_box{
+					.icon{
+						display: block;
+						text-align: center;
+					}
+					h3{
+						font-size: 20px;
+						font-weight: 500;
+						line-height: 1.65;
+						margin: 20px auto;
+						text-align: center;
+					}
+					p{
+						font-size: 17px;
+						line-height: 1.9;
+						text-align: justify;
+						text-justify: inter-ideograph;
+					}
+				}
+				&::after{
+					content: "";
+					display: block;
+					clear: both;
+				}
+			}
+			&.point_01{
+				padding: 55px 0;
+				.inner{
+					.text_box{
+						float: left;
+						width: 345px;
+					}
+					.illust{
+						position: absolute;
+						top: 65px;
+						right: 0;
+					}
+				}
+			}
+			&.point_02{
+				padding: 55px 0;
+				.inner{
+					.text_box{
+						float: right;
+						width: 345px;
+						h3{
+							span{
+								font-size: 50%;
+								position: relative;
+								top: -8px;
+							}
+						}
+						.notice{
+							font-size: 15px;
+							margin-top: 17px;
+						}
+					}
+					.illust{
+						position: absolute;
+						top: 43px;
+						left:  0;
+					}
+				}
+			}
+			&.point_03{
+				padding: 55px 0;
+				.inner{
+					.text_box{
+						float: left;
+						width: 345px;
+					}
+					.illust{
+						position: absolute;
+						top: 75px;
+						right: 0;
+					}
+				}
+			}
+		}
+
+		section.knowledge{
+			position: relative;
+			background-image:
+				url(../img/knowledge_flame_top.png),
+				url(../img/knowledge_flame_bottom.png),
+				url(../img/knowledge_flame_body.png);
+			background-repeat:
+				no-repeat,
+				no-repeat,
+				repeat-y;
+			background-position:
+				center top,
+				center bottom,
+				center;
+			width: 1009px;
+			margin: 0 auto;
+			.inner{
+				padding: 80px 0;
+				width: 760px;
+				margin: 0 auto;
+				h3{
+					text-align: center;
+					margin-bottom: 20px;
+				}
+				.catch{
+					font-size: 20px;
+					font-weight: 500;
+					text-align: center;
+					margin-bottom: 150px;
+				}
+				.knowledge_wrap{
+					position: relative;
+					&::after{
+						content: "";
+						display: block;
+						clear: both;
+					}
+					.text_box{
+						width: 300px;
+						height: 440px;
+						position: relative;
+						z-index: 3;
+						h4{
+							color: #008bcd;
+							font-size: 28px;
+							font-weight: 500;
+							line-height: 1.4;
+							margin-bottom: 30px;
+							text-align: center;
+						}
+						p{
+							font-size: 17px;
+							line-height: 1.9;
+						}
+					}
+					.illust{
+						position: absolute;
+						right: -30px;
+						top: -85px;
+					}
+				}
+
+				.plusarts_wrap{
+					margin: 0 auto;
+					width: 666px;
+					text-align: center;
+					p{
+						color: #008bcd;
+						font-size: 21px;
+						letter-spacing: 0.1em;
+					}
+					.plusarts_inner{
+						border:2px solid #008bcd;
+						border-radius: 10px;
+						box-sizing: border-box;
+						width: 666px;
+						margin: 10px auto 0 auto;
+						padding: 15px 0;
+						a{}
+						p{
+							font-size: 14px;
+							color: #666;
+							margin: 0;
+						}
+					}
+					.outside{
+						position: absolute;
+						font-size: 16px;
+						bottom: -100px;
+						color:#000;
+						left: -80px;
+					}
+				}
+			}
+		}
+	}
+
+	/* 共通パーツ */
+	.bottomlink{
+		background-image: url(../img/bottomlink_bg_001.png);
+		background-repeat: no-repeat;
+		background-position: center top;
+		position: relative;
+		margin-top: -60px;
+		padding: 110px 0 0 0;
+		ul.brand{
+			font-size: 0;
+			text-align: center;
+			margin-bottom: 45px;
+			li{
+				display: inline-block;
+				list-style: none;
+				margin: 0 15px 0 0;
+				&:last-child{
+					margin:0 0 0 0;
+				}
+				a{
+					img{}
+				}
+			}
+		}
+		.sns_wrap{
+			background-color: #fff;
+			padding: 30px 0 50px 0;
+			p{
+				color: #1d4291;
+				font-size: 20px;
+				font-weight:500;
+				margin-bottom: 30px;
+				text-align: center;
+			}
+			ul.sns{
+				font-size: 0;
+				text-align: center;
+				li{
+					display: inline-block;
+					list-style: none;
+					margin: 0 40px 0 0;
+					&:last-child{
+						margin:0 0 0 0;
+					}
+					a{
+						img{}
+					}
+				}
+			}
+		}
+	}
+
+	/* animation */
+	.fadeInDown {
+		-webkit-animation-fill-mode:both;
+		-ms-animation-fill-mode:both;
+		animation-fill-mode:both;
+		-webkit-animation-duration:1s;
+		-ms-animation-duration:1s;
+		animation-duration:1s;
+		-webkit-animation-name: fadeInDown;
+		animation-name: fadeInDown;
+		visibility: visible !important;
+	}
+	@-webkit-keyframes fadeInDown {
+		0% { opacity: 0; -webkit-transform: translateY(20px); }
+		100% { opacity: 1; -webkit-transform: translateY(0); }
+	}
+	@keyframes fadeInDown {
+		0% { opacity: 0; -webkit-transform: translateY(20px); -ms-transform: translateY(20px); transform: translateY(20px); }
+		100% { opacity: 1; -webkit-transform: translateY(0); -ms-transform: translateY(0); transform: translateY(0); }
+	}
+}
+.win #long .container section.point .inner .text_box h3,
+.win #long .container section.point .inner .text_box p,
+.win #long .container section.knowledge .inner .catch,
+.win #long .container section.knowledge .inner .knowledge_wrap .text_box h4,
+.win #long .container section.knowledge .inner .knowledge_wrap .text_box p,
+.win #long .bottomlink .sns_wrap p{
+    transform: rotate(0.03deg);
+}
