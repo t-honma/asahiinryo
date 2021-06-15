@@ -1,0 +1,76 @@
+#faushon_sp {
+  background-color: #000;
+  font-family: "Noto Sans JP", sans-serif;
+}
+#faushon_sp img {
+  display: block;
+}
+#faushon_sp h1, #faushon_sp h2, #faushon_sp h3, #faushon_sp ul, #faushon_sp li, #faushon_sp p {
+  margin: 0;
+  padding: 0;
+}
+#faushon_sp .mainvisual h1 {
+  width: 100%;
+  margin-bottom: 35px;
+}
+#faushon_sp .mainvisual h1 img {
+  width: 100%;
+  height: auto;
+}
+#faushon_sp .contents section .inner {
+  margin-right: auto;
+  margin-left: auto;
+}
+#faushon_sp .contents section.lead {
+  padding: 0 0 33px 0;
+}
+#faushon_sp .contents section.lead .inner {
+  width: 90%;
+}
+#faushon_sp .contents section.lead .inner p {
+  border-top: 1px solid #413328;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.045em;
+  margin-bottom: 25px;
+}
+#faushon_sp .contents section.lead .inner p span {
+  border-bottom: 1px solid #413328;
+  display: block;
+  padding: 8px;
+}
+#faushon_sp .contents section.style {
+  background-image: url(../images/bg_001.jpg);
+  background-size: 50% auto;
+  padding: 40px 0;
+}
+#faushon_sp .contents section.style .inner h2 {
+  margin-bottom: 30px;
+}
+#faushon_sp .contents section.style .inner ul.illust li {
+  margin-bottom: 50px;
+}
+#faushon_sp .contents section.style .inner .txt_001 {
+  margin-bottom: 20px;
+}
+#faushon_sp .contents section.lineup {
+  padding: 40px 0;
+}
+#faushon_sp .contents section.lineup .inner h2 {
+  margin-bottom: 40px;
+}
+#faushon_sp .contents section.lineup .inner .lineup_wrap p {
+  margin-bottom: 40px;
+}
+#faushon_sp .contents section.lineup .inner a {
+  border: 1px solid #fff;
+  color: #fff;
+  display: block;
+  font-size: 20px;
+  width: 300px;
+  margin: 0 auto;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  padding: 9px 0;
+}

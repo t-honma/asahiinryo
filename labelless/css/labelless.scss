@@ -167,7 +167,7 @@
 						line-height: 1.6em;
 					}
 					&.about{
-						margin-bottom: 80px;
+						margin-bottom: 90px;
 						.illust_01{
 							width: 283px;
 							height:auto;
@@ -264,68 +264,158 @@
 								margin: 0 auto;
 							}
 						}
-
-						.lineup_wrap{
-							position: relative;
-							margin-bottom: 15px;
-							h3{
-								position: absolute;
-								&.logo_001{
-									top: 30px;
-									left: 18px;
-									img{
-										width: 100px;
+						.lineup_container{
+							a{
+								.lineup_wrap{
+									position: relative;
+									margin-bottom: 15px;
+									h3{
+										position: absolute;
+									}
+									img.products{
+										position: absolute;
+										width: 160px;
 										height: auto;
+										top: 35px;
+										right: 13px;
+									}
+
+									&.mizu{
+										h3{
+											top: 30px;
+											left: 18px;
+											img{
+												width: 100px;
+												height: auto;
+											}
+										}
+										.products_001_01{}
+										.products_001_02{
+											top:175px;
+										}
+										.products_001_03{
+											top:330px;
+										}
+									}
+									&.jurokucha{
+										h3{
+											top: 30px;
+											left: 33px;
+											img{
+												width:84px;
+												height:auto; 
+											}
+										}
+										
+									}
+									&.mugicha{
+										h3{
+											top: 25px;
+											left: 40px;
+											img{
+												width:79px;
+												height:auto; 
+											}
+										}
+										
+									}
+									&.calpis{
+										h3{
+											top: 18px;
+											left: 15px;
+											img{
+												width: 113px;
+												height: auto;
+											}
+										}
+										.products_004_02{
+											top:194px;
+										}
+									}
+									&.wilkinson{
+										h3{
+											top: 47px;
+											left: 20px;
+											img{
+												width: 100px;
+												height: auto;
+											}
+										}
+										.products_005_01{
+											top:33px;
+										}
+										.products_005_02{
+											top:177px;
+										}
+									}
+									&.ryokucha{
+										h3{
+											top: 46px;
+											left: 24px;
+											img{
+												width: 93px;
+												height: auto;
+											}
+										}
+									}
+									// h3{
+									// 	position: absolute;
+									// 	&.logo_001{
+									// 		top: 30px;
+									// 		left: 18px;
+									// 		img{
+									// 			width: 100px;
+									// 			height: auto;
+									// 		}
+									// 	}
+									// 	&.logo_002{
+									// 		top: 30px;
+									// 		left: 40px;
+									// 		img{
+									// 			width:55px;
+									// 			height:auto; 
+									// 		}
+									// 	}
+									// 	&.logo_003{
+									// 		top: 38px;
+									// 		left: 40px;
+									// 		img{
+									// 			width:72px;
+									// 			height:auto; 
+									// 		}
+									// 	}
+									// 	&.logo_004{
+									// 		top: 43px;
+									// 		left: 20px;
+									// 		img{
+									// 			width:95px;
+									// 			height:auto; 
+									// 		}
+									// 	}
+									// }
+									&.large{
+										background-image: url(../img/frame_large_sp.png);
+										-webkit-background-size: cover;
+										background-size: cover;
+										width: 307px;
+										height:339px;
+									}
+									&.small{
+										background-image: url(../img/frame_small_sp.png);
+										-webkit-background-size: cover;
+										background-size: cover;
+										width: 307px;
+										height:179px;
+									}
+									&.mizu{
+										background-image: url(../img/frame_xlarge_sp.png);
+										-webkit-background-size: cover;
+										background-size: cover;
+										width: 307px;
+										height:483px;
 									}
 								}
-								&.logo_002{
-									top: 30px;
-									left: 40px;
-									img{
-										width:55px;
-										height:auto; 
-									}
-								}
-								&.logo_003{
-									top: 38px;
-									left: 40px;
-									img{
-										width:72px;
-										height:auto; 
-									}
-								}
-								&.logo_004{
-									top: 43px;
-									left: 20px;
-									img{
-										width:95px;
-										height:auto; 
-									}
-								}
-							}
-							img.products{
-								position: absolute;
-								width: 160px;
-								height: auto;
-								top: 33px;
-								right: 20px;
-								&.products_002{
-									top: 180px;
-								}
-							}
-							&.large{
-								background-image: url(../img/frame_large_sp.png);
-								-webkit-background-size: cover;
-								background-size: cover;
-								width: 307px;
-								height:339px;
-							}
-							&.small{
-								background-image: url(../img/frame_small_sp.png);
-								-webkit-background-size: cover;
-								background-size: cover;
-								width: 307px;
-								height:179px;
+
 							}
 						}
 					}
@@ -377,7 +467,7 @@
 			}
 		}
 		.bottomlink{
-			background-image: url(../img/bg_gradation_002.png);
+			background-image: url(/oishiimizu/sp/img/common/bg_gradation_sp.png);
 			-webkit-background-size: cover;
 			background-size: cover;
 			background-position: center;
@@ -441,7 +531,7 @@
 	#labelless{
 		background-image: url(../img/page_bg_pc.jpg);
 		background-repeat: no-repeat;
-		background-position: center top 1685px;
+		background-position: center top 1706px;
 		min-width: 970px;
 
 		/*== basic ==*/
@@ -468,7 +558,7 @@
 			background-image: url(../img/mainvisual_bg_pc.png);
 			background-repeat: no-repeat;
 			background-position: center top -100px;
-			height:1672px;
+			height:1786px;
 			position: relative;
 			margin-bottom: 250px;
 			.inner{
@@ -665,8 +755,8 @@
 					}
 
 					&.lineup{
-						min-height: 847px;
-						margin-bottom: 70px;
+						min-height: 1390px;
+						margin-bottom: 35px;
 						h2{
 							margin-bottom: 35px;
 							img{
@@ -678,88 +768,166 @@
 							position: relative;
 							width: 845px;
 							margin: 0 auto;
-							.lineup_wrap{
-								position: absolute;
-								&.small{
-									background-image: url(../img/frame_small_pc.png);
-									-webkit-background-size: cover;
-									background-size: cover;
-									width: 414px;
-									height:242px;
-								}
-								&.large{
-									background-image: url(../img/frame_large_pc.png);
-									-webkit-background-size: cover;
-									background-size: cover;
-									width: 845px;
-									height:242px;
-								}
-
-								&.mizu{
-									top: 0;
-								}
-								&.sixteen{
-									top:265px;
-									left: 0;
-								}
-								&.rokujo{
-									top: 265px;
-									right: 0;
-								}
-								&.l92{
-									top: 530px;
-									left: 0;
-								}
-								h3{
+							a{
+								display: block;
+								.lineup_wrap{
 									position: absolute;
-									&.logo_001{
-										top: 40px;
-										left: 70px;
-										img{
-											width: 155px;
-											height: auto;
-										}
+									&.small{
+										background-image: url(../img/frame_small_pc.png);
+										-webkit-background-size: cover;
+										background-size: cover;
+										width: 414px;
+										height:242px;
 									}
-									&.logo_002{
-										top: 35px;
-										left: 60px;
-										img{
-											width:75px;
-											height:auto; 
-										}
+									&.large{
+										background-image: url(../img/frame_large_pc.png);
+										-webkit-background-size: cover;
+										background-size: cover;
+										width: 845px;
+										height:242px;
 									}
-									&.logo_003{
-										top: 47px;
-										left: 54px;
-										img{
-											width:94px;
-											height:auto; 
-										}
+									h3{
+										position:absolute;
 									}
-									&.logo_004{
-										top: 56px;
-										left: 30px;
-										img{
-											width:128px;
-											height:auto; 
-										}
+									.products{
+										width:210px;
+										height:auto;
 									}
-								}
 
-								img.products{
-									position: absolute;
-									width: 218px;
-									height: auto;
-									bottom: 40px;
-									right: 25px;
-
-									&.products_001{
-										right: 345px;
-										bottom: 28px;
+									&.mizu{
+										top: 0;
+										h3{
+											top: 54px;
+											left: 40px;
+											img{
+												width: 144px;
+												height: auto;
+											}
+										}
+										.products{
+											position:absolute;
+											height:auto;
+											&.products_001_01{
+												left:204px;
+												bottom:25px;
+											}
+											&.products_001_02{
+												left:417px;
+												bottom:25px;
+											}
+											&.products_001_03{
+												left:625px;
+												bottom:25px;
+											}
+										}
 									}
-									&.products_002{
-										right: 70px;
-										bottom: 28px;
+									&.jurokucha{
+										top:265px;
+										left: 0;
+										h3{
+											top: 40px;
+											left: 46px;
+											img{
+												width: 111px;
+												height: auto;
+											}
+										}
+										.products{
+											position:absolute;
+											height:auto;
+											&.products_002_01{
+												left: 180px;
+												bottom: 30px;
+											}
+										}
+									}
+									&.mugicha{
+										top: 265px;
+										right: 0;
+										h3{
+											top: 34px;
+											left: 54px;
+											img{
+												width: 107px;
+												height: auto;
+											}
+										}
+										.products{
+											position:absolute;
+											height:auto;
+											&.products_003_01{
+												left: 186px;
+												bottom: 30px;
+											}
+										}
+									}
+									&.calpis{
+										top: 530px;
+										left: 0;
+										h3{
+											top: 44px;
+											left: 58px;
+											img{
+												width: 155px;
+												height: auto;
+											}
+										}
+										.products{
+											position:absolute;
+											height:auto;
+											&.products_004_01{
+												left: 296px;
+												bottom: 28px;
+											}
+											&.products_004_02{
+												left: 568px;
+												bottom: 28px;
+											}
+										}
+									}
+									&.wilkinson{
+										top: 795px;
+										right: 0;
+										h3{
+											top: 70px;
+											left: 50px;
+											img{
+												width: 175px;
+												height: auto;
+											}
+										}
+										.products{
+											position:absolute;
+											height:auto;
+											&.products_005_01{
+												left: 290px;
+												bottom: 28px;
+											}
+											&.products_005_02{
+												left: 570px;
+												bottom: 26px;
+											}
+										}
+									}
+									&.ryokucha{
+										top: 1060px;
+										left: 0;
+										h3{
+											top: 63px;
+											left: 36px;
+											img{
+												width: 125px;
+												height: auto;
+											}
+										}
+										.products{
+											position:absolute;
+											height:auto;
+											&.products_006_01{
+												left: 186px;
+												bottom: 28px;
+											}
+										}
 									}
 								}
 							}
@@ -796,7 +964,7 @@
 					display: block;
 					width: 102px;
 					height:50px;
-					margin: 0 auto;
+					margin: 0 auto 335px auto;
 					&:hover{
 						cursor:pointer;
 						img{
@@ -806,23 +974,10 @@
 
 				}
 			}
-			.labelless_footer{
-				background-image: url(../img/footer_illust_pc.png);
-				background-repeat: no-repeat;
-				background-position: center bottom;
-				-webkit-background-size: 100% auto;
-				background-size: 100% auto;
-				width: auto;
-				max-width: 1276px;
-				height: 381px;
-				position: relative;
-				z-index: 1;
-				margin-top: 40px;
-			}
 		}
 		/* 共通パーツ */
 		.bottomlink{
-			background-image: url(../img/bottomlink_bg_001.png);
+			background-image: url(/oishiimizu/sp/img/common/footerlink_bg.png);
 			background-repeat: no-repeat;
 			background-position: center top;
 			position: relative;
@@ -830,7 +985,8 @@
 			ul.brand{
 				font-size: 0;
 				text-align: center;
-				margin-bottom: 45px;
+				margin:0 auto 45px auto;
+				width:1014px;
 				li{
 					display: inline-block;
 					list-style: none;

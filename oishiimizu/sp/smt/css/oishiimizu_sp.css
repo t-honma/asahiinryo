@@ -1,7 +1,7 @@
 #oishiimizu {
   /* reset */
   /* layout */
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: "Noto Sans JP", sans-serif;
   font-size: 62.5%;
   width: 100%;
   margin: 0 auto;
@@ -34,7 +34,6 @@
 #oishiimizu .mainvisual .intro {
   background-image: url(../img/main_bg.jpg);
   background-position: center top;
-  -webkit-background-size: 100% 100%;
   background-size: 100% 100%;
   background-repeat: no-repeat;
   padding: 35px 0 40px 0;
@@ -73,12 +72,11 @@
 }
 #oishiimizu section.action {
   background-image: url(../img/action_bg.png);
-  -webkit-background-size: 100% auto;
   background-size: 100% auto;
   background-repeat: no-repeat;
   background-position: center top;
   background-color: #cfedff;
-  padding: 50px 0;
+  padding: 50px 0 60px 0;
 }
 #oishiimizu section.action h2 {
   margin-bottom: 15px;
@@ -150,30 +148,32 @@
     margin: 0 10px;
   }
 }
-#oishiimizu section.history {
-  background-image: url(../img/history_bg.jpg);
-  -webkit-background-size: 100% auto;
-  background-size: 100% auto;
-  background-repeat: no-repeat;
-  background-position: center top;
-  padding: 80px 0 35px 0;
+#oishiimizu section.cartoon {
+  position: relative;
 }
-#oishiimizu section.history .inner {
-  width: 290px;
+#oishiimizu section.cartoon .line {
+  position: absolute;
+  top: -40px;
+}
+#oishiimizu section.cartoon .line img {
+  width: 100%;
+  height: auto;
+}
+#oishiimizu section.cartoon .inner {
   margin: 0 auto;
+  padding-top: 70px;
 }
-#oishiimizu section.history .inner h2 {
-  text-align: left;
-  margin-bottom: 15px;
+#oishiimizu section.cartoon .inner h2 {
+  width: 290px;
+  margin: 0 auto 25px auto;
 }
-#oishiimizu section.history .inner p {
-  font-size: 0.8rem;
-  line-height: 2;
-  margin-bottom: 15px;
+#oishiimizu section.cartoon .inner .cartoon {
+  width: 100%;
+  height: auto;
+  margin-bottom: 50px;
 }
 #oishiimizu .bottomlink {
-  background-image: url(../img/bg_gradation_002.png);
-  -webkit-background-size: cover;
+  background-image: url(/oishiimizu/sp/img/common/bg_gradation_sp.png);
   background-size: cover;
   background-position: center;
   position: relative;
@@ -216,37 +216,18 @@
   margin: 0 0 0 0;
 }
 #oishiimizu .fadeInDown {
-  -webkit-animation-fill-mode: both;
-  -ms-animation-fill-mode: both;
   animation-fill-mode: both;
-  -webkit-animation-duration: 1s;
-  -ms-animation-duration: 1s;
   animation-duration: 1s;
-  -webkit-animation-name: fadeInDown;
   animation-name: fadeInDown;
   visibility: visible !important;
-}
-@-webkit-keyframes fadeInDown {
-  0% {
-    opacity: 0;
-    -webkit-transform: translateY(20px);
-  }
-  100% {
-    opacity: 1;
-    -webkit-transform: translateY(0);
-  }
 }
 @keyframes fadeInDown {
   0% {
     opacity: 0;
-    -webkit-transform: translateY(20px);
-    -ms-transform: translateY(20px);
     transform: translateY(20px);
   }
   100% {
     opacity: 1;
-    -webkit-transform: translateY(0);
-    -ms-transform: translateY(0);
     transform: translateY(0);
   }
 }

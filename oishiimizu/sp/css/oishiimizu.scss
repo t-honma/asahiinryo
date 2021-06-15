@@ -10,7 +10,7 @@
 
 	font-family: 'Noto Sans JP', sans-serif;
 	width: 100%;
-	max-width: 1200px;
+	// max-width: 1200px;
 	margin: 0 auto;
 	text-align:left;
 
@@ -20,9 +20,12 @@
 
 	.mainvisual{
 		background-image: url(../img/main_visual.jpg);
+		background-repeat: no-repeat;
+		background-position: center top;
 		width: 100%;
 		padding: 575px 0 0 0;
 		position: relative;
+
 		h1{
 			width: 245px;
 			height: 223px;
@@ -34,7 +37,9 @@
 		}
 		.intro{
 			background-image: url(../img/main_visual_bg.jpg);
-			height: 656px;
+			background-repeat: no-repeat;
+			background-position: center top;
+			height: 650px;
 			.inner{
 				color: #fff;
 				width: 880px;
@@ -84,8 +89,9 @@
 			background-image: url(../img/action_bg.png);
 			background-position: center top;
 			background-repeat: no-repeat;
+			background-size: 100% 60px;
 			background-color: #cfedff;
-			padding:120px 0 50px 0;
+			padding:120px 0 140px 0;
 			h2{
 				text-align: center;
 				margin-bottom: 25px;
@@ -176,6 +182,28 @@
 				}
 			}
 		}
+		&.cartoon{
+			padding: 140px 0 90px 0;
+			position:relative;
+			.line{
+				background-image:url(../img/cartoon_bg.png);
+				background-position: center top;
+				background-repeat: repeat-x;
+				position:absolute;
+				width:100%;
+				height: 165px;
+				top: -80px;
+			}
+			h2{
+				text-align: center;
+				margin-bottom: 45px;
+			}
+			.cartoon{
+				display: block;
+				margin:0 auto 40px auto;
+			}
+
+		}
 		&.history{
 			background-image: url(../img/history_bg.jpg);
 			width: 100%;
@@ -199,7 +227,7 @@
 
 	/* 共通パーツ */
 	.bottomlink{
-		background-image: url(../img/bottomlink_bg_001.png);
+		background-image: url(/oishiimizu/sp/img/common/footerlink_bg.png);
 		background-repeat: no-repeat;
 		background-position: center top;
 		position: relative;
@@ -208,7 +236,8 @@
 		ul.brand{
 			font-size: 0;
 			text-align: center;
-			margin-bottom: 45px;
+			margin:0 auto 45px auto;
+			width:1014px;
 			li{
 				display: inline-block;
 				list-style: none;

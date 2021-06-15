@@ -1,6 +1,5 @@
 #mizu{
 	font-family: 'Noto Sans JP', sans-serif;
-	max-width: 1200px;
 	margin: 0 auto;
 	text-align:left;
 	h1,h2,h3,p,ul,li{
@@ -15,15 +14,18 @@
 		background-repeat: no-repeat;
 		background-position: center;
 		min-width: 950px;
-		max-width: 1200px;
 		height: 598px;
 		margin: 0 auto;
 		position: relative;
 		h1{
 			position: absolute;
-			top: 16px;
-			left: 160px;
-
+			top: -365px;
+			left: -523px;
+			bottom: 0;
+			right: 0;
+			margin: auto;
+			width: 351px;
+			height: 205px;
 		}
 	}
 
@@ -58,22 +60,24 @@
 			background-position: center;
 			color: #ffffff;
 			position: relative;
-			padding: 135px 0 165px 0;
+			padding: 165px 0 165px 0;
 			.top{
 				background-image: url(../img/bg_wave_001.png);
 				background-repeat: no-repeat;
+				background-size: 100% 50px;
 				position: absolute;
 				top: 0;
-				width: 1200px;
+				width: 100%;
 				height: 50px;
 
 			}
 			.bottom{
 				background-image: url(../img/bg_wave_002.png);
 				background-repeat: no-repeat;
+				background-size: 100% 70px;
 				position: absolute;
 				bottom: 0;
-				width: 1200px;
+				width: 100%;
 				height: 70px;
 
 			}
@@ -89,14 +93,16 @@
 					left: 0;
 					right: 0;
 					margin: auto;
-					top: -150px;
+					top: -190px;
 				}
 				h2{
-					font-size:40px;
+					font-size:33px;
 					font-weight: 500;
 					margin-bottom: 50px;
-					ruby{
+					span{
 						font-size: 115%;
+					}
+					ruby{
 						rt{
 							font-size: 20px;
 							font-weight: normal;
@@ -197,65 +203,58 @@
 							ul{
 								margin-bottom: 40px;
 							}
-							.point{
-								border:1px solid #009fe8;
-								box-sizing: border-box;
-								color: #009fe8;
-								margin-bottom: 30px;
-								padding: 30px;
-								position: relative;
-								width: 100%;
-								p{
-									font-size: 14px;
-									text-align: justify;
-									text-justify: inter-ideograph;
-									width: 525px;
-									line-height: 2;
-									&.title{
-										font-size: 18px;
-										font-weight: 500;
-										margin-bottom: 30px;
-									}
-								}
-								.illust{
-									position: absolute;
-									top: 30px;
-									right: 30px;
-
-								}
-							}
-							a{
-								display:block;
-								margin: 0 auto;
-								width: 398px;
-							}
 						}
 					}
 				}
+			}
+			.point{
+				border:1px solid #009fe8;
+				box-sizing: border-box;
+				color: #009fe8;
+				margin:0 auto 30px auto;
+				padding: 30px;
+				position: relative;
+				width: 960px;
+				p{
+					font-size: 14px;
+					text-align: justify;
+					text-justify: inter-ideograph;
+					width: 525px;
+					line-height: 2;
+					&.title{
+						font-size: 18px;
+						font-weight: 500;
+						margin-bottom: 30px;
+					}
+				}
+				.illust{
+					position: absolute;
+					top: 30px;
+					right: 30px;
+
+				}
+			}
+			a{
+				display:block;
+				margin: 0 auto;
+				width: 398px;
 			}
 		}
 	}
 
 	/* 共通パーツ */
 	.bottomlink{
-		background-image: url(../img/bg_gradation_001.png);
-		background-repeat: repeat-y;
-		background-position: center;
+		background-image: url(/oishiimizu/sp/img/common/footerlink_bg.png);
+		background-repeat: no-repeat;
+		background-position: center top;
 		position: relative;
 		padding: 110px 0 0 0;
-		.top{
-			background-image: url(../img/bg_wave_001.png);
-			background-repeat: no-repeat;
-			position: absolute;
-			top: 0;
-			width: 1200px;
-			height: 50px;
-
-		}
+		
 		ul.brand{
 			font-size: 0;
 			text-align: center;
-			margin-bottom: 50px;
+			margin:0 auto 50px auto;
+			width:1014px;
 			li{
 				display: inline-block;
 				list-style: none;

@@ -1,7 +1,6 @@
 @charset "UTF-8";
 #mizu {
-  font-family: 'Noto Sans JP', sans-serif;
-  max-width: 1200px;
+  font-family: "Noto Sans JP", sans-serif;
   margin: 0 auto;
   text-align: left;
   /* 共通パーツ */
@@ -19,15 +18,19 @@
   background-repeat: no-repeat;
   background-position: center;
   min-width: 950px;
-  max-width: 1200px;
   height: 598px;
   margin: 0 auto;
   position: relative;
 }
 #mizu .mainvisual h1 {
   position: absolute;
-  top: 16px;
-  left: 160px;
+  top: -365px;
+  left: -523px;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+  width: 351px;
+  height: 205px;
 }
 #mizu a:hover img {
   opacity: 0.7;
@@ -58,22 +61,24 @@
   background-position: center;
   color: #ffffff;
   position: relative;
-  padding: 135px 0 165px 0;
+  padding: 165px 0 165px 0;
 }
 #mizu section.reason .top {
   background-image: url(../img/bg_wave_001.png);
   background-repeat: no-repeat;
+  background-size: 100% 50px;
   position: absolute;
   top: 0;
-  width: 1200px;
+  width: 100%;
   height: 50px;
 }
 #mizu section.reason .bottom {
   background-image: url(../img/bg_wave_002.png);
   background-repeat: no-repeat;
+  background-size: 100% 70px;
   position: absolute;
   bottom: 0;
-  width: 1200px;
+  width: 100%;
   height: 70px;
 }
 #mizu section.reason .inner {
@@ -89,14 +94,14 @@
   left: 0;
   right: 0;
   margin: auto;
-  top: -150px;
+  top: -190px;
 }
 #mizu section.reason .inner h2 {
-  font-size: 40px;
+  font-size: 33px;
   font-weight: 500;
   margin-bottom: 50px;
 }
-#mizu section.reason .inner h2 ruby {
+#mizu section.reason .inner h2 span {
   font-size: 115%;
 }
 #mizu section.reason .inner h2 ruby rt {
@@ -199,56 +204,49 @@
 #mizu section.lineup .inner .lineup_wrap .lineup_box.vanadium ul {
   margin-bottom: 40px;
 }
-#mizu section.lineup .inner .lineup_wrap .lineup_box.vanadium .point {
+#mizu section.lineup .point {
   border: 1px solid #009fe8;
   box-sizing: border-box;
   color: #009fe8;
-  margin-bottom: 30px;
+  margin: 0 auto 30px auto;
   padding: 30px;
   position: relative;
-  width: 100%;
+  width: 960px;
 }
-#mizu section.lineup .inner .lineup_wrap .lineup_box.vanadium .point p {
+#mizu section.lineup .point p {
   font-size: 14px;
   text-align: justify;
   text-justify: inter-ideograph;
   width: 525px;
   line-height: 2;
 }
-#mizu section.lineup .inner .lineup_wrap .lineup_box.vanadium .point p.title {
+#mizu section.lineup .point p.title {
   font-size: 18px;
   font-weight: 500;
   margin-bottom: 30px;
 }
-#mizu section.lineup .inner .lineup_wrap .lineup_box.vanadium .point .illust {
+#mizu section.lineup .point .illust {
   position: absolute;
   top: 30px;
   right: 30px;
 }
-#mizu section.lineup .inner .lineup_wrap .lineup_box.vanadium a {
+#mizu section.lineup a {
   display: block;
   margin: 0 auto;
   width: 398px;
 }
 #mizu .bottomlink {
-  background-image: url(../img/bg_gradation_001.png);
-  background-repeat: repeat-y;
-  background-position: center;
+  background-image: url(/oishiimizu/sp/img/common/footerlink_bg.png);
+  background-repeat: no-repeat;
+  background-position: center top;
   position: relative;
   padding: 110px 0 0 0;
-}
-#mizu .bottomlink .top {
-  background-image: url(../img/bg_wave_001.png);
-  background-repeat: no-repeat;
-  position: absolute;
-  top: 0;
-  width: 1200px;
-  height: 50px;
 }
 #mizu .bottomlink ul.brand {
   font-size: 0;
   text-align: center;
-  margin-bottom: 50px;
+  margin: 0 auto 50px auto;
+  width: 1014px;
 }
 #mizu .bottomlink ul.brand li {
   display: inline-block;
@@ -281,37 +279,18 @@
   margin: 0 0 0 0;
 }
 #mizu .fadeInDown {
-  -webkit-animation-fill-mode: both;
-  -ms-animation-fill-mode: both;
   animation-fill-mode: both;
-  -webkit-animation-duration: 1s;
-  -ms-animation-duration: 1s;
   animation-duration: 1s;
-  -webkit-animation-name: fadeInDown;
   animation-name: fadeInDown;
   visibility: visible !important;
-}
-@-webkit-keyframes fadeInDown {
-  0% {
-    opacity: 0;
-    -webkit-transform: translateY(20px);
-  }
-  100% {
-    opacity: 1;
-    -webkit-transform: translateY(0);
-  }
 }
 @keyframes fadeInDown {
   0% {
     opacity: 0;
-    -webkit-transform: translateY(20px);
-    -ms-transform: translateY(20px);
     transform: translateY(20px);
   }
   100% {
     opacity: 1;
-    -webkit-transform: translateY(0);
-    -ms-transform: translateY(0);
     transform: translateY(0);
   }
 }

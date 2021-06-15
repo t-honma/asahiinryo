@@ -88,7 +88,7 @@
 			background-repeat: no-repeat;
 			background-position: center top;
 			background-color: #cfedff;
-			padding:50px 0;
+			padding:50px 0 60px 0;
 			h2{
 				margin-bottom: 15px;
 				text-align: center;
@@ -161,31 +161,35 @@
 				}
 			}
 		}
-		&.history{
-			background-image: url(../img/history_bg.jpg);
-			-webkit-background-size: 100% auto;
-			background-size: 100% auto;
-			background-repeat: no-repeat;
-			background-position: center top;
-			padding: 80px 0 35px 0;
-			.inner{
-				width: 290px;
-				margin:0 auto;
-				h2{
-					text-align: left;
-					margin-bottom: 15px;
+		&.cartoon{
+			position:relative;
+			.line{
+				position:absolute;
+				top: -40px;
+				img{
+					width:100%;
+					height: auto;
 				}
-				p{
-					font-size: 0.8rem;
-					line-height: 2;
-					margin-bottom: 15px;
+			}
+			.inner{
+				margin:0 auto;
+				padding-top: 70px;
+				h2{
+					width:290px;
+					margin:0 auto 25px auto;
+				}
+				.cartoon{
+					width:100%;
+					height: auto;
+					margin-bottom: 50px;
 				}
 			}
 		}
+
 	}
 
 	.bottomlink{
-		background-image: url(../img/bg_gradation_002.png);
+		background-image: url(/oishiimizu/sp/img/common/bg_gradation_sp.png);
 		-webkit-background-size: cover;
 		background-size: cover;
 		background-position: center;

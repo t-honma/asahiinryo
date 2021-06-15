@@ -59,7 +59,7 @@
 		&.reason{
 			color: #fff;
 			position: relative;
-			background-image: url(../img/bg_gradation_001.png);
+			background-image: url(../img/bg_gradation_001.jpg);
 			background-position: center;
 			-webkit-background-size: cover;
 			background-size: cover;
@@ -98,13 +98,15 @@
 				}
 				h2{
 					color: #fff;
-					font-size: 21px;
+					font-size: 18px;
 					font-weight: 500;
-					line-height: 1.8;
+					line-height: 2.0;
 					text-align: center;
 					margin-bottom: 30px;
-					ruby{
+					span{
 						font-size: 120%;
+					}
+					ruby{
 						rt{
 							font-size: 10px;
 							font-weight: normal;
