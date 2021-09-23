@@ -50,6 +50,23 @@
 	   });
 	  });
 	});
+
+	// ページ内アンカー
+	$(function(){
+	  $('a[href^="#"]').click(function(){
+	    //スクロールのスピード
+	    var speed = 500;
+	    //リンク元を取得
+	    var href= $(this).attr("href");
+	    //リンク先を取得
+	    var target = $(href == "#" || href == "" ? 'html' : href);
+	    //リンク先までの距離を取得
+	    var position = target.offset().top;
+	    //スムーススクロール
+	    $("html, body").animate({scrollTop:position}, speed, "swing");
+	    return false;
+	  });
+	});
 </script>
 
 </head>
@@ -94,17 +111,22 @@
 		<ul class="animation">
 			<li>
 				<a href="https://www.asahiinryo.co.jp/oishiimizu/sp/mizu/smt/">
-					<img src="img/lineup_products_001.jpg" width="89" height="216" alt="「アサヒ おいしい水」天然水">
+					<img src="img/lineup_001.png" alt="「アサヒ おいしい水」天然水">
+				</a>
+			</li>
+			<li>
+				<a href="#eco-label">
+					<img src="img/lineup_002.png" alt="「アサヒ おいしい水」天然水シンプルecoラベル">
 				</a>
 			</li>
 			<li>
 				<a href="https://www.asahiinryo.co.jp/labelless/">
-					<img src="img/lineup_products_002.jpg" width="119" height="216" alt="「アサヒ ラベルレスボトル」シリーズ">
+					<img src="img/lineup_003.png" alt="「アサヒ ラベルレスボトル」シリーズ">
 				</a>
 			</li>
 			<li>
 				<a href="https://www.asahiinryo.co.jp/oishiimizu/sp/tyoukihozon/smt/">
-					<img src="img/lineup_products_003.jpg" width="87" height="216" alt="「アサヒ おいしい水」天然水 長期保存水（防災備蓄用）">
+					<img src="img/lineup_004.png" alt="「アサヒ おいしい水」天然水 長期保存水（防災備蓄用）">
 				</a>
 			</li>
 		</ul>
@@ -119,20 +141,23 @@
 		</div>
 
 		<div class="action_wrap animation">
-			<h3><span>つぶしやすい、持ちやすい、注ぎやすい。</span><br>らくエコボトル<span>（2Lペットボトル）</span></h3>
-			<div class="inner" style="margin-bottom: 30px;">
-				<img src="img/photo_001.jpg" width="290" height="220" alt="">
-				<h4>秘密は、ラベル下のくぼみ。</h4>
-				<p>重い2Lペットボトルでも、くぼみをつかめば子どもや女性でも持ちやすく、コップに注ぐ時もラク。</p>
-			</div>
-
+			<h3><span>サステナブルな社会を目指して。</span><br>環境配慮素材を使用</h3>
 			<div class="inner">
-				<img src="img/illust_002.jpg" width="290" height="235" alt="かさばらないから、助かるよ！" class="illust">
-				<h4>くるくる丸めて、小さくつぶせる。 </h4>
-				<p>くぼみがあるからつぶしやすく、下から丸めれば簡単に小さくなります。かさばらないので、ラク。</p>
-				<img src="img/photo_003.jpg" width="290" height="65">
+				<img src="img/photo_004.jpg" width="580" height="350" alt="" class="illust">
+				<p style="margin-bottom: 20px;">
+					商品のラベルには、植物由来原料を一部使用したバイオマスインキを使用しています。
+				</p>
 			</div>
+		</div>
 
+		<div id="eco-label" class="action_wrap animation">
+			<h3><span>ラベルを省資源化</span><br>シンプルecoラベル</h3>
+			<div class="inner">
+				<img src="img/illust_006.jpg" width="290" height="411" alt="シンプルでスタイリッシュなデザイン" class="illust">
+				<p>
+					ラベル面積を最小化することで、従来品と比べて、CO2を約58%削減。ボトルの上部には江戸伝統の切子である魚子紋（ななこもん）、下部には水の波紋をイメージした扇状の刻印を入れることで、天然水のみずみずしく、爽やかなおいしさを表現しています。
+				</p>
+			</div>
 		</div>
 
 		<div class="action_wrap animation">
@@ -150,17 +175,6 @@
 		</div>
 
 		<div class="action_wrap animation">
-			<h3><span>ラクラク持ち運びできる、段ボール。</span><br>やさしい持ち手</h3>
-			<div class="inner">
-				<img src="img/illust_004.jpg" width="290" height="245" alt="手が痛くならないから、うれしいわ！　【やさしい持ち手】" class="illust">
-				<p style="margin-bottom: 20px;">
-					運ぶ時に手に負担がかからないように、ケースの持ち手の穴のカタチをひと工夫。天面と底面に切り込みを入れ、開けやすく畳みやすい構造にしました。
-				</p>
-				<img src="img/photo_002.jpg" width="290" height="205" alt="「天面は開けやすく、底面はたたみやすくする切り込み」「持ちやすさにこだわった持ちて」※上開きの段ボールのみ">
-			</div>
-		</div>
-
-		<div class="action_wrap animation">
 			<h3><span>いざという時のために、６年安心な「おいしい水」。</span><br>長期保存水<span>（防災備蓄用）</span></h3>
 			<div class="inner">
 				<img src="img/illust_005.jpg" width="290" height="195" alt="そなえておけば、安心だね！" class="illust">
@@ -172,15 +186,36 @@
 			</div>
 		</div>
 
-		<div class="action_wrap animation" style="margin-bottom: 0;">
-			<h3><span>サステナブルな社会を目指して。</span><br>環境配慮素材を使用</h3>
+		<div class="action_wrap animation">
+			<h3><span>つぶしやすい、持ちやすい、注ぎやすい。</span><br>らくエコボトル<span>（2Lペットボトル）</span></h3>
+			<div class="inner" style="margin-bottom: 30px;">
+				<img src="img/photo_001.jpg" width="290" height="220" alt="">
+				<h4>秘密は、ラベル下のくぼみ。</h4>
+				<p>重い2Lペットボトルでも、くぼみをつかめば子どもや女性でも持ちやすく、コップに注ぐ時もラク。</p>
+			</div>
+
 			<div class="inner">
-				<img src="img/photo_004.jpg" width="580" height="350" alt="" class="illust">
-				<p style="margin-bottom: 20px;">
-					商品のラベルには、植物由来原料を一部使用したバイオマスインキを使用しています。
-				</p>
+				<img src="img/illust_002.jpg" width="290" height="235" alt="かさばらないから、助かるよ！" class="illust">
+				<h4>くるくる丸めて、小さくつぶせる。 </h4>
+				<p>くぼみがあるからつぶしやすく、下から丸めれば簡単に小さくなります。かさばらないので、ラク。</p>
+				<img src="img/photo_003.jpg" width="290" height="65">
 			</div>
 		</div>
+
+		<div class="action_wrap animation">
+			<h3><span>ラクラク持ち運びできる、段ボール。</span><br>やさしい持ち手</h3>
+			<div class="inner">
+				<img src="img/illust_004.jpg" width="290" height="245" alt="手が痛くならないから、うれしいわ！　【やさしい持ち手】" class="illust">
+				<p style="margin-bottom: 20px;">
+					運ぶ時に手に負担がかからないように、ケースの持ち手の穴のカタチをひと工夫。天面と底面に切り込みを入れ、開けやすく畳みやすい構造にしました。
+				</p>
+				<img src="img/photo_002.jpg" width="290" height="205" alt="「天面は開けやすく、底面はたたみやすくする切り込み」「持ちやすさにこだわった持ちて」※上開きの段ボールのみ">
+			</div>
+		</div>
+
+
+
+		
 	</section>
 
 	<section class="cartoon">

@@ -66,22 +66,30 @@
   margin-bottom: 30px;
 }
 #oishiimizu section.lineup ul {
-  font-size: 0;
-  text-align: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  width: 800px;
+  margin: 0 auto;
 }
 #oishiimizu section.lineup ul li {
   display: inline-block;
-  width: 250px;
-  margin: 0 70px 0 0;
+  width: 386px;
+  margin: 0 0 0 0;
+  /*p{
+  	color: #000;
+  	font-size: 17px;
+  	font-weight: 700;
+  	text-align: center;
+  }*/
 }
-#oishiimizu section.lineup ul li:last-child {
-  margin: 0;
-}
-#oishiimizu section.lineup ul li p {
-  color: #000;
-  font-size: 17px;
-  font-weight: 700;
-  text-align: center;
+#oishiimizu section.lineup ul li:first-child {
+  margin: 0 0 25px 0;
 }
 #oishiimizu section.action {
   background-image: url(../img/action_bg.png);
@@ -109,7 +117,8 @@
 #oishiimizu section.action .action_wrap {
   background-color: #fff;
   border-radius: 10px;
-  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
   margin: 0 auto 20px auto;
   padding: 30px 75px;
   width: 860px;
@@ -261,18 +270,33 @@
   margin: 0 0 0 0;
 }
 #oishiimizu .fadeInDown {
+  -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
+  -webkit-animation-duration: 1s;
   animation-duration: 1s;
+  -webkit-animation-name: fadeInDown;
   animation-name: fadeInDown;
   visibility: visible !important;
+}
+@-webkit-keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+  }
 }
 @keyframes fadeInDown {
   0% {
     opacity: 0;
+    -webkit-transform: translateY(20px);
     transform: translateY(20px);
   }
   100% {
     opacity: 1;
+    -webkit-transform: translateY(0);
     transform: translateY(0);
   }
 }

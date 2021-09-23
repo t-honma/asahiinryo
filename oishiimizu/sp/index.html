@@ -54,6 +54,23 @@
 	   });
 	  });
 	});
+
+	// ページ内アンカー
+	$(function(){
+	  $('a[href^="#"]').click(function(){
+	    //スクロールのスピード
+	    var speed = 500;
+	    //リンク元を取得
+	    var href= $(this).attr("href");
+	    //リンク先を取得
+	    var target = $(href == "#" || href == "" ? 'html' : href);
+	    //リンク先までの距離を取得
+	    var position = target.offset().top;
+	    //スムーススクロール
+	    $("html, body").animate({scrollTop:position}, speed, "swing");
+	    return false;
+	  });
+	});
 </script>
 
 </head>
@@ -94,6 +111,29 @@
 		<ul class="animation">
 			<li>
 				<a href="https://www.asahiinryo.co.jp/oishiimizu/sp/mizu/index.html">
+					<img src="img/lineup_001.png" width="386" height="146" alt="「アサヒ おいしい水」天然水">
+				</a>
+			</li>
+			<li>
+				<a href="#eco-label">
+					<img src="img/lineup_002.png" width="386" height="146" alt="「アサヒ おいしい水」天然水シンプルecoラベル">
+				</a>
+			</li>
+			<li>
+				<a href="https://www.asahiinryo.co.jp/labelless/">
+					<img src="img/lineup_003.png" width="386" height="146" alt="「アサヒ ラベルレスボトル」シリーズ">
+				</a>
+			</li>
+			<li>
+				<a href="https://www.asahiinryo.co.jp/oishiimizu/sp/tyoukihozon">
+					<img src="img/lineup_004.png" width="386" height="146" alt="「アサヒ おいしい水」天然水 長期保存水（防災備蓄用）">
+				</a>
+			</li>
+		</ul>
+
+		<!-- <ul class="animation">
+			<li>
+				<a href="https://www.asahiinryo.co.jp/oishiimizu/sp/mizu/index.html">
 					<img src="img/bottle_001.jpg" width="250" height="300" alt="「アサヒ おいしい水」天然水">
 				</a>
 				<p>「アサヒ おいしい水」<br>天然水</p>
@@ -110,7 +150,7 @@
 				</a>
 				<p>「アサヒ おいしい水」天然水<br>長期保存水（防災備蓄用）</p>
 			</li>
-		</ul>
+		</ul> -->
 	</section>
 
 	<section class="action">
@@ -119,6 +159,53 @@
 			<h2><img src="img/action_himg.png" width="543" height="103" alt="人と地球にやさしい、工夫がいっぱい。"></h2>
 			<img src="img/illust_001.jpg" width="960" height="354" class="illust_001" alt="">
 			<p class="lead">「アサヒ おいしい水」天然水の、<br>人にも、地球にもやさしい工夫や取り組みをご紹介します。</p>
+		</div>
+
+		<div class="action_wrap animation">
+			<h3><span>サステナブルな社会を目指して。</span><br>環境配慮素材を使用</h3>
+			<div class="inner">
+				<img src="img/photo_004.jpg" width="660" height="310" alt="">
+				<p>
+					商品のラベルには、植物由来原料を一部使用したバイオマスインキを使用しています。
+				</p>
+			</div>
+		</div>
+
+		<div id="eco-label" class="action_wrap animation">
+			<h3><span>ラベルを省資源化</span><br>シンプルecoラベル</h3>
+			<div class="inner">
+				<img src="img/illust_006.jpg" width="676" height="335" alt="シンプルでスタイリッシュなデザイン">
+				<p>
+					ラベル面積を最小化することで、従来品と比べて、CO2を約58%削減。ボトルの上部には江戸伝統の切子である魚子紋（ななこもん）、下部には水の波紋をイメージした扇状の刻印を入れることで、天然水のみずみずしく、爽やかなおいしさを表現しています。
+				</p>
+
+			</div>
+		</div>
+
+		<div class="action_wrap animation">
+			<h3><span>手間は省いて、ラクしてエコ。</span><br>ラベルレスボトル</h3>
+			<div class="inner">
+				<img src="img/illust_003.jpg" width="660" height="330" alt="ラベルがないと、こんなにラクだなんて！">
+				<p>
+					ラベルがないから、環境にやさしい。ラベルをはがす手間なく分別がラクだから、人にもやさしい。<br>
+					「子育て応援・ママ応援」の取り組みとして、日本マザーズ協会から推奨認定されました。
+				</p>
+
+				<a href="http://www.best-mother.jp/" target="_blank"><img src="img/bnr_l_mothers.png" width="519" height="147" class="mothers" alt="日本マザーズ認定協会推奨認定「子育て応援・ママ応援」"></a>
+				<a href="https://www.asahiinryo.co.jp/labelless/"><img src="img/bnr_l_labelless.png" width="661" height="243" alt="HAPPINESS!ラベルレス! ラク＆エコ　ラベルレスボトル"></a>
+			</div>
+		</div>
+
+		<div class="action_wrap animation">
+			<h3><span>いざという時のために、６年安心な「おいしい水」。</span><br>長期保存水<span>（防災備蓄用）</span></h3>
+			<div class="inner">
+				<img src="img/illust_005.jpg" width="660" height="330" alt="そなえておけば、安心だね！">
+				<p>
+					中味は「アサヒ おいしい水」天然水のまま。ボトルの素材を厚くするだけで、賞味期限を製造から６年に。ご家族の安心を長く支えます。
+				</p>
+				<a href="https://www.asahiinryo.co.jp/oishiimizu/sp/tyoukihozon"><img src="img/bnr_l_tyoukihozon.png" width="661" height="244" alt="「アサヒ おいしい水」天然水 長期保存水（防災備蓄用）"></a>
+
+			</div>
 		</div>
 
 		<div class="action_wrap animation">
@@ -139,20 +226,6 @@
 		</div>
 
 		<div class="action_wrap animation">
-			<h3><span>手間は省いて、ラクしてエコ。</span><br>ラベルレスボトル</h3>
-			<div class="inner">
-				<img src="img/illust_003.jpg" width="660" height="330" alt="ラベルがないと、こんなにラクだなんて！">
-				<p>
-					ラベルがないから、環境にやさしい。ラベルをはがす手間なく分別がラクだから、人にもやさしい。<br>
-					「子育て応援・ママ応援」の取り組みとして、日本マザーズ協会から推奨認定されました。
-				</p>
-
-				<a href="http://www.best-mother.jp/" target="_blank"><img src="img/bnr_l_mothers.png" width="519" height="147" class="mothers" alt="日本マザーズ認定協会推奨認定「子育て応援・ママ応援」"></a>
-				<a href="https://www.asahiinryo.co.jp/labelless/"><img src="img/bnr_l_labelless.png" width="661" height="243" alt="HAPPINESS!ラベルレス! ラク＆エコ　ラベルレスボトル"></a>
-			</div>
-		</div>
-
-		<div class="action_wrap animation">
 			<h3><span>ラクラク持ち運びできる、段ボール。</span><br>やさしい持ち手</h3>
 			<div class="inner">
 				<img src="img/illust_004.jpg" width="660" height="330" alt="手が痛くならないから、うれしいわ！　【やさしい持ち手】">
@@ -160,28 +233,6 @@
 					運ぶ時に手に負担がかからないように、ケースの持ち手の穴のカタチをひと工夫。天面と底面に切り込みを入れ、開けやすく畳みやすい構造にしました。
 				</p>
 				<img src="img/photo_002.jpg" width="660" height="280" alt="「天面は開けやすく、底面はたたみやすくする切り込み」「持ちやすさにこだわった持ちて」※上開きの段ボールのみ">
-			</div>
-		</div>
-
-		<div class="action_wrap animation">
-			<h3><span>いざという時のために、６年安心な「おいしい水」。</span><br>長期保存水<span>（防災備蓄用）</span></h3>
-			<div class="inner">
-				<img src="img/illust_005.jpg" width="660" height="330" alt="そなえておけば、安心だね！">
-				<p>
-					中味は「アサヒ おいしい水」天然水のまま。ボトルの素材を厚くするだけで、賞味期限を製造から６年に。ご家族の安心を長く支えます。
-				</p>
-				<a href="https://www.asahiinryo.co.jp/oishiimizu/sp/tyoukihozon"><img src="img/bnr_l_tyoukihozon.png" width="661" height="244" alt="「アサヒ おいしい水」天然水 長期保存水（防災備蓄用）"></a>
-
-			</div>
-		</div>
-
-		<div class="action_wrap animation" style="margin-bottom: 0;">
-			<h3><span>サステナブルな社会を目指して。</span><br>環境配慮素材を使用</h3>
-			<div class="inner">
-				<img src="img/photo_004.jpg" width="660" height="310" alt="">
-				<p>
-					商品のラベルには、植物由来原料を一部使用したバイオマスインキを使用しています。
-				</p>
 			</div>
 		</div>
 
