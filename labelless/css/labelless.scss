@@ -155,7 +155,7 @@
 			-webkit-background-size: 630px auto;
 			background-size: 630px auto;
 			.inner{
-				padding-top: 50px;
+				padding-top: 60px;
 				.bnr_area{
 					margin-bottom: 70px;
 					padding: 0 0 5px 0;
@@ -405,6 +405,25 @@
 											}
 										}
 									}
+									&.rooibostea{
+										h3{
+											top: 50px;
+											left: 16px;
+											img{
+												width: 106px;
+												height: auto;
+											}
+										}
+										.new{
+											position:absolute;
+											width:61px;
+											height:auto;
+											top:-12px;
+											left:-10px;
+										}
+
+									}
+
 
 									&.large{
 										background-image: url(../img/frame_large_sp.png);
@@ -433,6 +452,17 @@
 								}
 
 							}
+						}
+					}
+
+					.btn_difference{
+						display:block;
+						margin: 0 auto;
+						width:294px;
+						height:auto;
+						img{
+							width:100%;
+							height:auto;
 						}
 					}
 				}
@@ -657,7 +687,7 @@
 			background-repeat: no-repeat;
 			background-position: center top;
 			.inner{
-				padding:107px 0 0 0;
+				padding:180px 0 0 0;
 				.bnr_area{
 					background-image: url(../img/illust_05.png);
 					background-repeat: no-repeat;
@@ -829,7 +859,7 @@
 
 					&.lineup{
 						min-height: 1390px;
-						margin-bottom: 35px;
+						margin-bottom: 75px;
 						h2{
 							margin-bottom: 35px;
 							img{
@@ -840,6 +870,7 @@
 						.lineup_container{
 							position: relative;
 							width: 845px;
+							height:1320px;
 							margin: 0 auto;
 							a{
 								display: block;
@@ -999,12 +1030,52 @@
 											height:auto;
 											&.products_006_01{
 												left: 186px;
-												bottom: 28px;
+												bottom: 36px;
 											}
+										}
+									}
+									&.rooibostea{
+										top:1060px;
+										right: 0;
+										pointer-events: none;
+										h3{
+											top: 72px;
+											left: 36px;
+											img{
+												width: 125px;
+												height: auto;
+											}
+										}
+										.products{
+											position:absolute;
+											height:auto;
+											&.products_007_01{
+												left: 178px;
+												bottom: 36px;
+											}
+										}
+										.new{
+											position:absolute;
+											width:82px;
+											height:auto;
+											top:-12px;
+											left:-10px;
+											opacity:1 !important;
 										}
 									}
 								}
 							}
+						}
+					}
+
+					.btn_difference{
+						display:block;
+						margin: 0 15px 0 auto;
+						width:386px;
+						height:auto;
+						img{
+							width:100%;
+							height:auto;
 						}
 					}
 				}
