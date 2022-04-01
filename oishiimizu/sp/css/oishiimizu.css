@@ -66,14 +66,9 @@
   margin-bottom: 30px;
 }
 #oishiimizu section.lineup ul {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -ms-flex-wrap: wrap;
-      flex-wrap: wrap;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  flex-wrap: wrap;
+  justify-content: space-between;
   width: 800px;
   margin: 0 auto;
 }
@@ -117,8 +112,7 @@
 #oishiimizu section.action .action_wrap {
   background-color: #fff;
   border-radius: 10px;
-  -webkit-box-sizing: border-box;
-          box-sizing: border-box;
+  box-sizing: border-box;
   margin: 0 auto 20px auto;
   padding: 30px 75px;
   width: 860px;
@@ -153,6 +147,10 @@
   display: block;
   width: 519px;
   margin: 0 auto 25px auto;
+}
+#oishiimizu section.action .action_wrap .inner img {
+  width: 100%;
+  height: auto;
 }
 #oishiimizu section.action .action_wrap .first_box div {
   width: 335px;
@@ -270,9 +268,21 @@
   margin: 0 0 0 0;
 }
 #oishiimizu .fadeInDown {
-  -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
-  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  animation-name: fadeInDown;
+  visibility: visible !important;
+}
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}tion-duration: 1s;
   animation-duration: 1s;
   -webkit-animation-name: fadeInDown;
   animation-name: fadeInDown;

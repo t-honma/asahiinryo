@@ -324,7 +324,7 @@
 										width: 160px;
 										height: auto;
 										top: 35px;
-										right: 13px;
+										right: 15px;
 									}
 
 									&.mizu{
@@ -346,10 +346,10 @@
 									}
 									&.jurokucha{
 										h3{
-											top: 30px;
-											left: 33px;
+											top: 38px;
+											left: 22px;
 											img{
-												width:84px;
+												width:110px;
 												height:auto; 
 											}
 										}
@@ -357,10 +357,10 @@
 									}
 									&.mugicha{
 										h3{
-											top: 25px;
-											left: 40px;
+											top: 35px;
+											left: 30px;
 											img{
-												width:79px;
+												width:82px;
 												height:auto; 
 											}
 										}
@@ -368,10 +368,10 @@
 									}
 									&.calpis{
 										h3{
-											top: 18px;
-											left: 15px;
+											top: 28px;
+											left: 20px;
 											img{
-												width: 113px;
+												width: 100px;
 												height: auto;
 											}
 										}
@@ -408,7 +408,7 @@
 									&.rooibostea{
 										h3{
 											top: 50px;
-											left: 16px;
+											left: 24px;
 											img{
 												width: 106px;
 												height: auto;
@@ -422,6 +422,16 @@
 											left:-10px;
 										}
 
+									}
+									&.rokujo{
+										h3{
+											top: 40px;
+											left: 18px;
+											img{
+												width: 110px;
+												height: auto;
+											}
+										}
 									}
 
 
@@ -870,7 +880,7 @@
 						.lineup_container{
 							position: relative;
 							width: 845px;
-							height:1320px;
+							height:1555px;
 							margin: 0 auto;
 							a{
 								display: block;
@@ -929,10 +939,10 @@
 										top:265px;
 										left: 0;
 										h3{
-											top: 40px;
-											left: 46px;
+											top: 53px;
+											left: 31px;
 											img{
-												width: 111px;
+												width: 148px;
 												height: auto;
 											}
 										}
@@ -949,10 +959,10 @@
 										top: 265px;
 										right: 0;
 										h3{
-											top: 34px;
-											left: 54px;
+											top: 46px;
+											left: 40px;
 											img{
-												width: 107px;
+												width: 113px;
 												height: auto;
 											}
 										}
@@ -969,10 +979,10 @@
 										top: 530px;
 										left: 0;
 										h3{
-											top: 44px;
-											left: 58px;
+											top: 62px;
+											left: 67px;
 											img{
-												width: 155px;
+												width: 140px;
 												height: auto;
 											}
 										}
@@ -993,7 +1003,7 @@
 										top: 795px;
 										right: 0;
 										h3{
-											top: 70px;
+											top: 78px;
 											left: 50px;
 											img{
 												width: 175px;
@@ -1039,10 +1049,10 @@
 										right: 0;
 										pointer-events: none;
 										h3{
-											top: 72px;
-											left: 36px;
+											top: 67px;
+											left: 32px;
 											img{
-												width: 125px;
+												width: 143px;
 												height: auto;
 											}
 										}
@@ -1063,6 +1073,29 @@
 											opacity:1 !important;
 										}
 									}
+									/* pc */
+									&.rokujo{
+										top: 1324px;
+										left: 0;
+										pointer-events: none;
+										h3{
+											top: 53px;
+											left: 21px;
+											img{
+												width: 145px;
+												height: auto;
+											}
+										}
+										.products{
+											position:absolute;
+											height:auto;
+											&.products_008_01{
+												left: 186px;
+												bottom: 36px;
+											}
+										}
+									}
+
 								}
 							}
 						}

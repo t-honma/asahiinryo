@@ -4,7 +4,7 @@
   /* layout */
   border-top: 12px solid #e64600;
   background-color: #dcf3ff;
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: "Noto Sans JP", sans-serif;
   text-align: left;
   /*font-family: 'Kosugi Maru';*/
   /* 共通パーツ */
@@ -234,6 +234,7 @@
   background-image: url(../img/bottomlink_bg_001.png);
   background-repeat: no-repeat;
   background-position: center top;
+  background-size: 100% auto;
   position: relative;
   margin-top: -60px;
   padding: 110px 0 0 0;
@@ -275,40 +276,22 @@
   margin: 0 0 0 0;
 }
 #long .fadeInDown {
-  -webkit-animation-fill-mode: both;
-  -ms-animation-fill-mode: both;
   animation-fill-mode: both;
-  -webkit-animation-duration: 1s;
-  -ms-animation-duration: 1s;
   animation-duration: 1s;
-  -webkit-animation-name: fadeInDown;
   animation-name: fadeInDown;
   visibility: visible !important;
-}
-@-webkit-keyframes fadeInDown {
-  0% {
-    opacity: 0;
-    -webkit-transform: translateY(20px);
-  }
-  100% {
-    opacity: 1;
-    -webkit-transform: translateY(0);
-  }
 }
 @keyframes fadeInDown {
   0% {
     opacity: 0;
-    -webkit-transform: translateY(20px);
-    -ms-transform: translateY(20px);
     transform: translateY(20px);
   }
   100% {
     opacity: 1;
-    -webkit-transform: translateY(0);
-    -ms-transform: translateY(0);
     transform: translateY(0);
   }
 }
+
 .win #long .container section.point .inner .text_box h3,
 .win #long .container section.point .inner .text_box p,
 .win #long .container section.knowledge .inner .catch,
@@ -316,4 +299,16 @@
 .win #long .container section.knowledge .inner .knowledge_wrap .text_box p,
 .win #long .bottomlink .sns_wrap p {
   transform: rotate(0.03deg);
+});
+  }
+}
+
+.win #long .container section.point .inner .text_box h3,
+.win #long .container section.point .inner .text_box p,
+.win #long .container section.knowledge .inner .catch,
+.win #long .container section.knowledge .inner .knowledge_wrap .text_box h4,
+.win #long .container section.knowledge .inner .knowledge_wrap .text_box p,
+.win #long .bottomlink .sns_wrap p {
+  -webkit-transform: rotate(0.03deg);
+          transform: rotate(0.03deg);
 }
