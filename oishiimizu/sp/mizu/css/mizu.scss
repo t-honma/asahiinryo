@@ -42,15 +42,16 @@
 				margin: 0 auto;
 				position: relative;
 				h2{
-					font-size:40px;
+					font-size:50px;
 					font-weight: 500;
 					margin-bottom: 40px;
-					letter-spacing: 0.07em;
+					letter-spacing: 0.2em;
 				}
 				p{
 					font-size: 20px;
 					font-weight: 500;
 					line-height: 2.5;
+					letter-spacing: 0.15em;
 				}
 			}
 		}
@@ -82,7 +83,7 @@
 
 			}
 			.inner{
-				width: 880px;
+				width: 800px;
 				margin: 0 auto;
 				position: relative;
 				.icon{
@@ -96,18 +97,19 @@
 					top: -190px;
 				}
 				h2{
-					font-size:33px;
+					font-size:50px;
 					font-weight: 500;
 					margin-bottom: 50px;
-					span{
-						font-size: 115%;
-					}
+					letter-spacing: 0.05em;
 					ruby{
+						position: relative;
 						rt{
-							font-size: 20px;
+							font-size: 17px;
 							font-weight: normal;
-							top: 8px;
+							padding:0 1em;
 							position: relative;
+							top: -.5em;
+							transform: translateY(-.5em);
 						}
 					}
 				}
@@ -117,12 +119,12 @@
 					line-height: 2.5;
 					text-align: justify;
 					text-justify: inter-ideograph;
-					width: 470px;
+					width: 480px;
 				}
 				.illust{
 					position: absolute;
-					top: 150px;
-					right: 0;
+					top: 130px;
+					right: -40px;
 				}
 			}
 		}
@@ -158,6 +160,7 @@
 						position: relative;
 						h3{
 							text-align: center;
+							margin-bottom: 10px;
 						}
 						ul{
 							font-size: 0;
@@ -184,12 +187,26 @@
 						&.fuji{
 							width: 398px;
 							margin-bottom: 70px;
+							ul{
+								li{
+									.name{
+										margin-top: 10px;
+									}
+								}
+							}
 						}
 						&.rokkou{
 							width: 398px;
 							position: absolute;
 							top: 0;
 							right: 0;
+							ul{
+								li{
+									.name{
+										margin-top: 10px;
+									}
+								}
+							}
 						}
 						&.vanadium{
 							width: 970px;
@@ -248,22 +265,23 @@
 		background-repeat: no-repeat;
 		background-position: center top;
 		position: relative;
+		margin-top: -50px;
 		padding: 110px 0 0 0;
-		
 		ul.brand{
 			font-size: 0;
 			text-align: center;
-			margin:0 auto 50px auto;
-			width:1014px;
+			margin:0 auto 45px auto;
+			width:1080px;
+			display:flex;
+			justify-content: space-between;
 			li{
-				display: inline-block;
 				list-style: none;
-				margin: 0 15px 0 0;
-				&:last-child{
-					margin:0 0 0 0;
-				}
 				a{
-					img{}
+					display:block;
+					img{
+						width: 261px;
+						height: auto;
+					}
 				}
 			}
 		}
@@ -273,6 +291,7 @@
 			p{
 				color: #1d4291;
 				font-size: 20px;
+				font-weight:500;
 				margin-bottom: 30px;
 				text-align: center;
 			}

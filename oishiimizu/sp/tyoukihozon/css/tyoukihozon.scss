@@ -259,26 +259,27 @@
 
 	/* 共通パーツ */
 	.bottomlink{
-		background-image: url(../img/bottomlink_bg_001.png);
+		background-image: url(/oishiimizu/sp/img/common/footerlink_bg.png);
 		background-repeat: no-repeat;
 		background-position: center top;
-		background-size: 100% auto;
 		position: relative;
-		margin-top: -60px;
+		margin-top: -50px;
 		padding: 110px 0 0 0;
 		ul.brand{
 			font-size: 0;
 			text-align: center;
-			margin-bottom: 45px;
+			margin:0 auto 45px auto;
+			width:1080px;
+			display:flex;
+			justify-content: space-between;
 			li{
-				display: inline-block;
 				list-style: none;
-				margin: 0 15px 0 0;
-				&:last-child{
-					margin:0 0 0 0;
-				}
 				a{
-					img{}
+					display:block;
+					img{
+						width: 261px;
+						height: auto;
+					}
 				}
 			}
 		}

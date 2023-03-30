@@ -147,6 +147,9 @@
           box-sizing: border-box;
   padding: 0 25px;
 }
+#oishiimizu section.action .action_wrap .inner .illust.photo_004, #oishiimizu section.action .action_wrap .inner .illust.illust_006 {
+  margin-bottom: 20px;
+}
 @media only screen and (max-width: 374px) {
   #oishiimizu section.action .action_wrap .inner a {
     display: block;

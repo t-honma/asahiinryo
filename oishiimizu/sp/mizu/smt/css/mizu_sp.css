@@ -46,6 +46,7 @@
   font-weight: 500;
   line-height: 1.8;
   margin-bottom: 20px;
+  letter-spacing: 0.08em;
 }
 #mizu section.intro .inner h2 img {
   width: 100%;
@@ -53,6 +54,7 @@
 }
 #mizu section.intro .inner p {
   font-weight: 500;
+  text-align: justify;
 }
 #mizu section.reason {
   color: #fff;
@@ -97,20 +99,27 @@
 }
 #mizu section.reason .inner h2 {
   color: #fff;
-  font-size: 18px;
+  font-size: 25px;
   font-weight: 500;
-  line-height: 2;
+  line-height: 1.5;
   text-align: center;
   margin-bottom: 30px;
+  letter-spacing: 0.03em;
 }
 #mizu section.reason .inner h2 span {
   font-size: 120%;
 }
+#mizu section.reason .inner h2 ruby {
+  position: relative;
+}
 #mizu section.reason .inner h2 ruby rt {
   font-size: 10px;
   font-weight: normal;
-  top: 8px;
+  padding: 0 1em;
   position: relative;
+  top: -0.3em;
+  -webkit-transform: translateY(-0.3em);
+          transform: translateY(-0.3em);
 }
 #mizu section.reason .inner p {
   font-weight: 500;
@@ -214,7 +223,8 @@
 }
 #mizu section.lineup .inner .lineup_wrap .lineup_box.vanadium .point {
   border: 1px solid #009fe8;
-  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
   color: #009fe8;
   margin-bottom: 20px;
   padding: 20px;
@@ -281,18 +291,33 @@
   margin: 0 0 0 0;
 }
 #mizu .fadeInDown {
+  -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
+  -webkit-animation-duration: 1s;
   animation-duration: 1s;
+  -webkit-animation-name: fadeInDown;
   animation-name: fadeInDown;
   visibility: visible !important;
+}
+@-webkit-keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+  }
 }
 @keyframes fadeInDown {
   0% {
     opacity: 0;
+    -webkit-transform: translateY(20px);
     transform: translateY(20px);
   }
   100% {
     opacity: 1;
+    -webkit-transform: translateY(0);
     transform: translateY(0);
   }
 }

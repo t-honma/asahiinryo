@@ -213,7 +213,8 @@
 #long .container section.knowledge .inner .plusarts_wrap .plusarts_inner {
   border: 2px solid #008bcd;
   border-radius: 10px;
-  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
   width: 666px;
   margin: 10px auto 0 auto;
   padding: 15px 0;
@@ -231,26 +232,34 @@
   left: -80px;
 }
 #long .bottomlink {
-  background-image: url(../img/bottomlink_bg_001.png);
+  background-image: url(/oishiimizu/sp/img/common/footerlink_bg.png);
   background-repeat: no-repeat;
   background-position: center top;
-  background-size: 100% auto;
   position: relative;
-  margin-top: -60px;
+  margin-top: -50px;
   padding: 110px 0 0 0;
 }
 #long .bottomlink ul.brand {
   font-size: 0;
   text-align: center;
-  margin-bottom: 45px;
+  margin: 0 auto 45px auto;
+  width: 1080px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
 }
 #long .bottomlink ul.brand li {
-  display: inline-block;
   list-style: none;
-  margin: 0 15px 0 0;
 }
-#long .bottomlink ul.brand li:last-child {
-  margin: 0 0 0 0;
+#long .bottomlink ul.brand li a {
+  display: block;
+}
+#long .bottomlink ul.brand li a img {
+  width: 261px;
+  height: auto;
 }
 #long .bottomlink .sns_wrap {
   background-color: #fff;
@@ -276,30 +285,34 @@
   margin: 0 0 0 0;
 }
 #long .fadeInDown {
+  -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
+  -webkit-animation-duration: 1s;
   animation-duration: 1s;
+  -webkit-animation-name: fadeInDown;
   animation-name: fadeInDown;
   visibility: visible !important;
+}
+@-webkit-keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+  }
 }
 @keyframes fadeInDown {
   0% {
     opacity: 0;
+    -webkit-transform: translateY(20px);
     transform: translateY(20px);
   }
   100% {
     opacity: 1;
+    -webkit-transform: translateY(0);
     transform: translateY(0);
-  }
-}
-
-.win #long .container section.point .inner .text_box h3,
-.win #long .container section.point .inner .text_box p,
-.win #long .container section.knowledge .inner .catch,
-.win #long .container section.knowledge .inner .knowledge_wrap .text_box h4,
-.win #long .container section.knowledge .inner .knowledge_wrap .text_box p,
-.win #long .bottomlink .sns_wrap p {
-  transform: rotate(0.03deg);
-});
   }
 }
 

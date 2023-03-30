@@ -10,7 +10,8 @@
 #labelless p {
   margin: 0;
   padding: 0;
-  font-feature-settings: "palt";
+  -webkit-font-feature-settings: "palt";
+          font-feature-settings: "palt";
 }
 #labelless h1, #labelless h2, #labelless h3 {
   margin: 0;
@@ -602,9 +603,14 @@
     display: inline;
   }
   #labelless .movie_wrap .movie_wrap_inner {
+    display: -webkit-box;
+    display: -ms-flexbox;
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
     width: 920px;
     margin: 0 auto;
   }
@@ -1101,21 +1107,30 @@
     background-repeat: no-repeat;
     background-position: center top;
     position: relative;
+    margin-top: -50px;
     padding: 110px 0 0 0;
   }
   #labelless .bottomlink ul.brand {
     font-size: 0;
     text-align: center;
     margin: 0 auto 45px auto;
-    width: 1014px;
+    width: 1080px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
   }
   #labelless .bottomlink ul.brand li {
-    display: inline-block;
     list-style: none;
-    margin: 0 15px 0 0;
   }
-  #labelless .bottomlink ul.brand li:last-child {
-    margin: 0 0 0 0;
+  #labelless .bottomlink ul.brand li a {
+    display: block;
+  }
+  #labelless .bottomlink ul.brand li a img {
+    width: 261px;
+    height: auto;
   }
   #labelless .bottomlink .sns_wrap {
     background-color: #fff;
@@ -1124,7 +1139,6 @@
   #labelless .bottomlink .sns_wrap p {
     color: #1d4291;
     font-size: 20px;
-    font-family: "Noto Sans JP", sans-serif;
     font-weight: 500;
     margin-bottom: 30px;
     text-align: center;

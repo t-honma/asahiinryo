@@ -149,6 +149,10 @@
 						height: auto;
 						box-sizing: border-box;
 						padding:0 25px;
+						&.photo_004,
+						&.illust_006{
+							margin-bottom: 20px;
+						}
 					}
 
 					@media only screen and (max-width:374px) {

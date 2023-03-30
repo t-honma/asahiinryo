@@ -66,9 +66,14 @@
   margin-bottom: 30px;
 }
 #oishiimizu section.lineup ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
   width: 800px;
   margin: 0 auto;
 }
@@ -108,11 +113,13 @@
   font-weight: 700;
   text-align: center;
   margin: 20px 0 55px 0;
+  letter-spacing: 0.25em;
 }
 #oishiimizu section.action .action_wrap {
   background-color: #fff;
   border-radius: 10px;
-  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
   margin: 0 auto 20px auto;
   padding: 30px 75px;
   width: 860px;
@@ -234,15 +241,23 @@
   font-size: 0;
   text-align: center;
   margin: 0 auto 45px auto;
-  width: 1014px;
+  width: 1080px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
 }
 #oishiimizu .bottomlink ul.brand li {
-  display: inline-block;
   list-style: none;
-  margin: 0 15px 0 0;
 }
-#oishiimizu .bottomlink ul.brand li:last-child {
-  margin: 0 0 0 0;
+#oishiimizu .bottomlink ul.brand li a {
+  display: block;
+}
+#oishiimizu .bottomlink ul.brand li a img {
+  width: 261px;
+  height: auto;
 }
 #oishiimizu .bottomlink .sns_wrap {
   background-color: #fff;
@@ -268,21 +283,9 @@
   margin: 0 0 0 0;
 }
 #oishiimizu .fadeInDown {
+  -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
-  animation-duration: 1s;
-  animation-name: fadeInDown;
-  visibility: visible !important;
-}
-@keyframes fadeInDown {
-  0% {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}tion-duration: 1s;
+  -webkit-animation-duration: 1s;
   animation-duration: 1s;
   -webkit-animation-name: fadeInDown;
   animation-name: fadeInDown;

@@ -46,6 +46,7 @@
 					font-weight: 500;
 					line-height: 1.8;
 					margin-bottom: 20px;
+					letter-spacing:0.08em;
 					img{
 						width: 100%;
 						height:auto;
@@ -53,6 +54,7 @@
 				}
 				p{
 					font-weight: 500;
+					text-align: justify;
 				}
 			}
 		}
@@ -98,20 +100,24 @@
 				}
 				h2{
 					color: #fff;
-					font-size: 18px;
+					font-size: 25px;
 					font-weight: 500;
-					line-height: 2.0;
+					line-height: 1.5;
 					text-align: center;
 					margin-bottom: 30px;
+					letter-spacing: 0.03em;
 					span{
 						font-size: 120%;
 					}
 					ruby{
+						position: relative;
 						rt{
 							font-size: 10px;
 							font-weight: normal;
-							top: 8px;
+							padding:0 1em;
 							position: relative;
+							top: -0.3em;
+							transform: translateY(-0.3em);
 						}
 					}
 				}
