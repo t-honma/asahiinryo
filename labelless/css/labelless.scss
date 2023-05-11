@@ -350,6 +350,17 @@
 										top: 35px;
 										right: 15px;
 									}
+									p.caption{
+										color: #000;
+										text-align: center;
+										font-size: 9px;
+										line-height: 1.5;
+										position: absolute;
+										margin: auto;
+										top: 15px;
+										left: 0;
+										right: -120px;
+									}
 
 									&.mizu{
 										h3{
@@ -370,7 +381,7 @@
 									}
 									&.jurokucha{
 										h3{
-											top: 38px;
+											top: 43px;
 											left: 22px;
 											img{
 												width:110px;
@@ -381,10 +392,10 @@
 									}
 									&.mugicha{
 										h3{
-											top: 35px;
-											left: 30px;
+											top: 55px;
+											left: 15px;
 											img{
-												width:82px;
+												width:114px;
 												height:auto; 
 											}
 										}
@@ -398,6 +409,9 @@
 												width: 100px;
 												height: auto;
 											}
+										}
+										.products_004_01{
+											top:55px;
 										}
 										.products_004_02{
 											top:194px;
@@ -455,6 +469,40 @@
 												width: 110px;
 												height: auto;
 											}
+										}
+									}
+									&.wakoucha{
+										h3{
+											top: 38px;
+											left: 24px;
+											img{
+												width: 98px;
+												height: auto;
+											}
+										}
+										.new{
+											position:absolute;
+											width:61px;
+											height:auto;
+											top:-12px;
+											left:-10px;
+										}
+									}
+									&.earlgrey{
+										h3{
+											top: 48px;
+											left: 20px;
+											img{
+												width: 106px;
+												height: auto;
+											}
+										}
+										.new{
+											position:absolute;
+											width:61px;
+											height:auto;
+											top:-12px;
+											left:-10px;
 										}
 									}
 
@@ -921,7 +969,7 @@
 						.lineup_container{
 							position: relative;
 							width: 845px;
-							height:1555px;
+							height:1800px;
 							margin: 0 auto;
 							a{
 								display: block;
@@ -947,6 +995,17 @@
 									.products{
 										width:210px;
 										height:auto;
+									}
+									p.caption{
+										color: #000;
+										text-align: center;
+										font-size: 11px;
+										line-height: 1.5;
+										position: absolute;
+										margin: auto;
+										top: 27px;
+										left: 0;
+										right: 38px;
 									}
 
 									&.mizu{
@@ -980,10 +1039,10 @@
 										top:265px;
 										left: 0;
 										h3{
-											top: 53px;
-											left: 31px;
+											top: 58px;
+											left: 30px;
 											img{
-												width: 148px;
+												width: 152px;
 												height: auto;
 											}
 										}
@@ -1000,10 +1059,10 @@
 										top: 265px;
 										right: 0;
 										h3{
-											top: 46px;
-											left: 40px;
+											top: 75px;
+											left: 20px;
 											img{
-												width: 113px;
+												width: 162px;
 												height: auto;
 											}
 										}
@@ -1066,7 +1125,7 @@
 									}
 									&.ryokucha{
 										top: 1060px;
-										left: 0;
+										right: 0;
 										pointer-events: none;
 										h3{
 											top: 63px;
@@ -1086,8 +1145,8 @@
 										}
 									}
 									&.rooibostea{
-										top:1060px;
-										right: 0;
+										top: 1324px;
+										left: 0;
 										pointer-events: none;
 										h3{
 											top: 67px;
@@ -1117,7 +1176,7 @@
 									/* pc */
 									&.rokujo{
 										top: 1324px;
-										left: 0;
+										right: 0;
 										pointer-events: none;
 										h3{
 											top: 53px;
@@ -1136,12 +1195,59 @@
 											}
 										}
 									}
-
+									&.wakoucha{
+										top: 1060px;
+										left: 0;
+										pointer-events: none;
+										h3{
+											top: 56px;
+											left: 36px;
+											img{
+												width: 125px;
+												height: auto;
+											}
+										}
+										.products{
+											position:absolute;
+											height:auto;
+											&.products_009_01{
+												left: 186px;
+												bottom: 36px;
+											}
+										}
+									}
+									&.earlgrey{
+										top: 1588px;
+										left: 0;
+										pointer-events: none;
+										h3{
+											top: 64px;
+											left: 30px;
+											img{
+												width: 143px;
+												height: auto;
+											}
+										}
+										.products{
+											position:absolute;
+											height:auto;
+											&.products_010_01{
+												left: 186px;
+												bottom: 36px;
+											}
+										}
+									}
+								}
+								&:hover{
+									.lineup_wrap{
+										p.caption{
+											opacity:0.6;
+										}
+									}
 								}
 							}
 						}
 					}
-
 					.btn_difference{
 						display:block;
 						margin: 0 15px 0 auto;
@@ -1249,3 +1355,149 @@
 		}
 	}
 }
+
+
+/* カード */
+ul.youtubeList {
+	padding: 0;
+	margin: 0;
+	border: none;
+	list-style: none;
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 25px;
+}
+ul.youtubeList li {
+	width: 47%;
+}
+ul.youtubeList li a {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	border-radius: 2px;
+	background: #fff;
+	box-shadow: 0 0 3px 0 rgb(0 0 0 / 12%), 0 2px 3px 0 rgb(0 0 0 / 22%);
+	cursor: pointer;
+	transition: 0.2s ease-in-out;
+}
+ul.youtubeList li a:hover {
+	box-shadow: 0 15px 30px -5px rgb(0 0 0 / 15%), 0 0 5px rgb(0 0 0 / 10%);
+	transform: translateY(-4px);
+	text-decoration: none;
+}
+ul.youtubeList li a:hover:before {
+	content: "";
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	background: rgb(0,0,0,.4);
+}
+ul.youtubeList li a:hover:after {
+	content: "\f03d";
+	font-family: "Font Awesome 5 Free";
+	font-weight: 900;
+	font-size: 2rem;
+	position: absolute;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	left: 50%;
+	color: #FFF;
+}
+ul.youtubeList li a img {
+	border-radius: 2px 2px 0 0;
+}
+ul.youtubeList li a p {
+	margin: 0;
+	text-decoration: none;
+	color: #313131;
+	padding: 10px 20px;
+	line-height: 1.6;
+}
+/* modal */
+.ed-modal {
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	left: 0;
+	top: 0;
+	background: rgba(0, 0, 0, 0.7);
+	display: flex;
+	z-index: 9999;
+}
+div#modalOverlay {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	cursor: pointer;
+}
+
+.ed-closeModal {
+	position: absolute;
+	top: -50px;
+	right: 5px;
+	cursor: pointer;
+	width: 1.4rem;
+	height: 1.4rem;
+	opacity: 0.5;
+}
+.ed-closeModal::before, .ed-closeModal::after {
+	content: "";
+	width: 35px;
+	height: 2px;
+	background: #fff;
+	position: absolute;
+	top: 0;
+	transform: rotate(45deg);
+	transform-origin: top left;
+}
+.ed-closeModal::before {
+	left: 0;
+}
+.ed-closeModal::after {
+	right: 0;
+	transform: rotate(-45deg);
+	transform-origin: top right;
+}
+
+.modalContent {
+	width: 100%;
+	max-width: 800px;
+	margin: auto;
+	position: relative;
+}
+
+.video {
+	width: 100%;
+	position: relative;
+	height: 0;
+	padding-bottom: 56.25%;
+	overflow: hidden;
+	filter: drop-shadow(0px 2px 5px #313131);
+	animation: fadeIn 1.2s ease 0s 1 normal;
+}
+.video iframe {
+	width: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 100%;
+}
+
+@keyframes fadeIn {
+	0% {
+		opacity: 0;
+		transform: translateY(30px);
+	}
+	100% {
+		opacity: 1;
+	}
+}
+
+@media screen and (max-width: 767px) {
+/* （ここにモバイル用スタイルを記述） */
+ul.youtubeList li {
+	width: 100%;
+}
+}
+

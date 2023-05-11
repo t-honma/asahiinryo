@@ -352,6 +352,17 @@
     top: 35px;
     right: 15px;
   }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap p.caption {
+    color: #000;
+    text-align: center;
+    font-size: 9px;
+    line-height: 1.5;
+    position: absolute;
+    margin: auto;
+    top: 15px;
+    left: 0;
+    right: -120px;
+  }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.mizu h3 {
     top: 30px;
     left: 18px;
@@ -367,7 +378,7 @@
     top: 330px;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.jurokucha h3 {
-    top: 38px;
+    top: 43px;
     left: 22px;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.jurokucha h3 img {
@@ -375,11 +386,11 @@
     height: auto;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.mugicha h3 {
-    top: 35px;
-    left: 30px;
+    top: 55px;
+    left: 15px;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.mugicha h3 img {
-    width: 82px;
+    width: 114px;
     height: auto;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.calpis h3 {
@@ -389,6 +400,9 @@
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.calpis h3 img {
     width: 100px;
     height: auto;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.calpis .products_004_01 {
+    top: 55px;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.calpis .products_004_02 {
     top: 194px;
@@ -437,6 +451,36 @@
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.rokujo h3 img {
     width: 110px;
     height: auto;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.wakoucha h3 {
+    top: 38px;
+    left: 24px;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.wakoucha h3 img {
+    width: 98px;
+    height: auto;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.wakoucha .new {
+    position: absolute;
+    width: 61px;
+    height: auto;
+    top: -12px;
+    left: -10px;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.earlgrey h3 {
+    top: 48px;
+    left: 20px;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.earlgrey h3 img {
+    width: 106px;
+    height: auto;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.earlgrey .new {
+    position: absolute;
+    width: 61px;
+    height: auto;
+    top: -12px;
+    left: -10px;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.large {
     background-image: url(../img/frame_large_sp.png);
@@ -865,7 +909,7 @@
   #labelless .contents .inner section.lineup .lineup_container {
     position: relative;
     width: 845px;
-    height: 1555px;
+    height: 1800px;
     margin: 0 auto;
   }
   #labelless .contents .inner section.lineup .lineup_container a {
@@ -893,6 +937,17 @@
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap .products {
     width: 210px;
     height: auto;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap p.caption {
+    color: #000;
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.5;
+    position: absolute;
+    margin: auto;
+    top: 27px;
+    left: 0;
+    right: 38px;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.mizu {
     top: 0;
@@ -926,11 +981,11 @@
     left: 0;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.jurokucha h3 {
-    top: 53px;
-    left: 31px;
+    top: 58px;
+    left: 30px;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.jurokucha h3 img {
-    width: 148px;
+    width: 152px;
     height: auto;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.jurokucha .products {
@@ -946,11 +1001,11 @@
     right: 0;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.mugicha h3 {
-    top: 46px;
-    left: 40px;
+    top: 75px;
+    left: 20px;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.mugicha h3 img {
-    width: 113px;
+    width: 162px;
     height: auto;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.mugicha .products {
@@ -1011,7 +1066,7 @@
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.ryokucha {
     top: 1060px;
-    left: 0;
+    right: 0;
     pointer-events: none;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.ryokucha h3 {
@@ -1031,8 +1086,8 @@
     bottom: 36px;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.rooibostea {
-    top: 1060px;
-    right: 0;
+    top: 1324px;
+    left: 0;
     pointer-events: none;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.rooibostea h3 {
@@ -1061,7 +1116,7 @@
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.rokujo {
     top: 1324px;
-    left: 0;
+    right: 0;
     pointer-events: none;
   }
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.rokujo h3 {
@@ -1079,6 +1134,51 @@
   #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.rokujo .products.products_008_01 {
     left: 186px;
     bottom: 36px;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.wakoucha {
+    top: 1060px;
+    left: 0;
+    pointer-events: none;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.wakoucha h3 {
+    top: 56px;
+    left: 36px;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.wakoucha h3 img {
+    width: 125px;
+    height: auto;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.wakoucha .products {
+    position: absolute;
+    height: auto;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.wakoucha .products.products_009_01 {
+    left: 186px;
+    bottom: 36px;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.earlgrey {
+    top: 1588px;
+    left: 0;
+    pointer-events: none;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.earlgrey h3 {
+    top: 64px;
+    left: 30px;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.earlgrey h3 img {
+    width: 143px;
+    height: auto;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.earlgrey .products {
+    position: absolute;
+    height: auto;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a .lineup_wrap.earlgrey .products.products_010_01 {
+    left: 186px;
+    bottom: 36px;
+  }
+  #labelless .contents .inner section.lineup .lineup_container a:hover .lineup_wrap p.caption {
+    opacity: 0.6;
   }
   #labelless .contents .inner section .btn_difference {
     display: block;
@@ -1154,5 +1254,197 @@
   }
   #labelless .bottomlink .sns_wrap ul.sns li:last-child {
     margin: 0 0 0 0;
+  }
+}
+/* カード */
+ul.youtubeList {
+  padding: 0;
+  margin: 0;
+  border: none;
+  list-style: none;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 25px;
+}
+
+ul.youtubeList li {
+  width: 47%;
+}
+
+ul.youtubeList li a {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  height: 100%;
+  border-radius: 2px;
+  background: #fff;
+  -webkit-box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.12), 0 2px 3px 0 rgba(0, 0, 0, 0.22);
+          box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.12), 0 2px 3px 0 rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  -webkit-transition: 0.2s ease-in-out;
+  transition: 0.2s ease-in-out;
+}
+
+ul.youtubeList li a:hover {
+  -webkit-box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.15), 0 0 5px rgba(0, 0, 0, 0.1);
+          box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.15), 0 0 5px rgba(0, 0, 0, 0.1);
+  -webkit-transform: translateY(-4px);
+          transform: translateY(-4px);
+  text-decoration: none;
+}
+
+ul.youtubeList li a:hover:before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+ul.youtubeList li a:hover:after {
+  content: "\f03d";
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  font-size: 2rem;
+  position: absolute;
+  top: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  left: 50%;
+  color: #FFF;
+}
+
+ul.youtubeList li a img {
+  border-radius: 2px 2px 0 0;
+}
+
+ul.youtubeList li a p {
+  margin: 0;
+  text-decoration: none;
+  color: #313131;
+  padding: 10px 20px;
+  line-height: 1.6;
+}
+
+/* modal */
+.ed-modal {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  z-index: 9999;
+}
+
+div#modalOverlay {
+  width: 100%;
+  height: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  cursor: pointer;
+}
+
+.ed-closeModal {
+  position: absolute;
+  top: -50px;
+  right: 5px;
+  cursor: pointer;
+  width: 1.4rem;
+  height: 1.4rem;
+  opacity: 0.5;
+}
+
+.ed-closeModal::before, .ed-closeModal::after {
+  content: "";
+  width: 35px;
+  height: 2px;
+  background: #fff;
+  position: absolute;
+  top: 0;
+  -webkit-transform: rotate(45deg);
+          transform: rotate(45deg);
+  -webkit-transform-origin: top left;
+          transform-origin: top left;
+}
+
+.ed-closeModal::before {
+  left: 0;
+}
+
+.ed-closeModal::after {
+  right: 0;
+  -webkit-transform: rotate(-45deg);
+          transform: rotate(-45deg);
+  -webkit-transform-origin: top right;
+          transform-origin: top right;
+}
+
+.modalContent {
+  width: 100%;
+  max-width: 800px;
+  margin: auto;
+  position: relative;
+}
+
+.video {
+  width: 100%;
+  position: relative;
+  height: 0;
+  padding-bottom: 56.25%;
+  overflow: hidden;
+  -webkit-filter: drop-shadow(0px 2px 5px #313131);
+          filter: drop-shadow(0px 2px 5px #313131);
+  -webkit-animation: fadeIn 1.2s ease 0s 1 normal;
+          animation: fadeIn 1.2s ease 0s 1 normal;
+}
+
+.video iframe {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+}
+
+@-webkit-keyframes fadeIn {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateY(30px);
+            transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateY(30px);
+            transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@media screen and (max-width: 767px) {
+  /* （ここにモバイル用スタイルを記述） */
+  ul.youtubeList li {
+    width: 100%;
   }
 }
