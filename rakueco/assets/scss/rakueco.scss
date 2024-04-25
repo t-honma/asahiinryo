@@ -1,0 +1,1454 @@
+@import "mq";
+
+#loader-bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0px;
+  left: 0px;
+  background: #fff;
+  z-index: 10;
+}
+#loader {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  margin-top: -100px;
+  margin-left: -100px;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+#rakueco{
+    display: none;
+    font-family: YakuHanJP,'Noto Sans JP', sans-serif;
+    .inner{
+        position: relative;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+    p{
+        font-weight: 500;
+    }
+
+    a img{
+        transition: 0.3s;
+    }
+    a:hover img{
+        opacity:0.6;
+    }
+
+    #mainvisual{
+        position: relative;
+        @include sp{
+            background-image: url(../images/mv_bg_sp.jpg);
+            background-repeat: no-repeat;
+            -webkit-background-size: 100% get_vw(1480);
+            background-size: 100% get_vw(1480);
+            width: 100%;
+            height: get_vw(1480);
+        }
+        @include pc{
+            background-color: #b0d9ec;
+        }
+        .inner{
+            @include pc{
+                width: 960px;
+                height: 930px;
+            }
+            h1{
+                position: absolute;
+                @include sp{
+                    width: get_vw(443);
+                    top: 10.5vw;
+                    left: 19vw;
+                }
+                @include pc{
+                    width: 381px;
+                    top: 100px;
+                    left: 271px;
+                }
+            }
+            p.copy{
+                position: absolute;
+                @include sp{
+                    width: get_vw(554);
+                    top: 125.5vw;
+                    left: 15.5vw;
+                }
+                @include pc{
+                    width: 477px;
+                    left: 258px;
+                    top: 487px;
+                }
+            }
+            .eco{
+                position: absolute;
+                @include sp{
+                    width: 24vw;
+                    top: 55.5vw;
+                    left: 73vw;
+                }
+                @include pc{
+                    width: 155px;
+                    top: 34px;
+                    left: 628px;
+                }
+            }
+            .tudukuma{
+                position: absolute;
+                @include sp{
+                    width: get_vw(347);
+                    top: 67vw;
+                    left: 6vw;
+                }
+                @include pc{
+                    width: 304px;
+                    top: 69px;
+                    left: -73px;
+                }
+            }
+            .ecokuma{
+                position: absolute;
+                @include sp{
+                    width: 36.5vw;
+                    top: 80.5vw;
+                    left: 59vw;
+                }
+                @include pc{
+                    width: 242px;
+                    top: 163px;
+                    left: 736px;
+                }
+            }
+            p.serif{
+                display: none;
+                position: absolute;
+                z-index: 3;
+                @include sp{
+
+                }
+                @include pc{
+                    pointer-events:none;
+                    animation-name:zoomInAnime;
+                    animation-duration:0.3s;
+                    animation-fill-mode:forwards;
+                }
+                @keyframes zoomInAnime{
+                  from {
+                    transform: scale(0.5);
+                    opacity:0;
+                  }
+                  to {
+                      transform: scale(1);
+                      opacity:1;
+                  }
+                }
+            }
+            .serif_001_pc{
+                @include sp{
+                    display: none;
+                }
+                @include pc{
+                    width: 832px;
+                    top: 185px;
+                    left: 50px;
+                    transform-origin: top left;
+                }
+            }
+            .serif_002_pc{
+                @include sp{
+                    display: none;
+                }
+                @include pc{
+                    width: 875px;
+                    top: 185px;
+                    left: 50px;
+                    transform-origin: top right;
+                }
+            }
+            .tudukuma:hover + .serif_001_pc{
+                @include pc{
+                    display: block !important;
+                }
+            }
+            .ecokuma:hover + .serif_002_pc{
+                @include pc{
+                    display: block !important;
+                }
+            }
+
+
+            .serif_001_sp{
+                @include sp{
+                    top: 42vw;
+                    width: 95vw;
+                    margin: auto;
+                    left: 0;
+                    right: 0;
+                    &.visible{
+                        display: block;
+                    }
+                }
+                @include pc{
+                    display: none !important;
+                }
+            }
+            .serif_002_sp{
+                @include sp{
+                    top: 42vw;
+                    width: 95vw;
+                    margin: auto;
+                    left: 0;
+                    right: 0;
+                    &.visible{
+                        display: block;
+                    }
+                }
+                @include pc{
+                    display: none !important;
+                }
+            }
+
+
+            .bottle{
+                position: absolute;
+                @include sp{
+
+                }
+                &.bottle_001{
+                    @include sp{
+                        top: 120vw;
+                        left: 2vw;
+                        width: 9vw;
+                    }
+                    @include pc{
+                        width: 64px;
+                        top: 481px;
+                        left: 124px;
+                    }
+                }
+                &.bottle_002{
+                    @include sp{
+                        width: 12vw;
+                        top: 144vw;
+                        left: 0vw;
+                    }
+                    @include pc{
+                        width: 83px;
+                        top: 655px;
+                        left: 82px;
+                    }
+                }
+                &.bottle_003{
+                    @include sp{
+                        width: 7vw;
+                        top: 171vw;
+                        left: 3vw;
+                    }
+                    @include pc{
+                        width: 50px;
+                        top: 747px;
+                        left: 173px;
+                    }
+                }
+                &.bottle_004{
+                    @include sp{
+                        width: 11.0vw;
+                        top: 122vw;
+                        right: 10vw;
+                    }
+                    @include pc{
+                        width: 77px;
+                        top: 452px;
+                        left: 696px;
+                    }
+                }
+                &.bottle_005{
+                    @include sp{
+                        width: 9.8vw;
+                        top: 146vw;
+                        right: 2vw;
+                    }
+                    @include pc{
+                        width: 69px;
+                        top: 538px;
+                        left: 804px;
+                        z-index: 1;
+                    }
+                }
+                &.bottle_006{
+                    @include sp{
+                        width: 13vw;
+                        top: 166vw;
+                        right: 11vw;
+                    }
+                    @include pc{
+                        width: 90px;
+                        top: 613px;
+                        left: 768px;
+                        z-index: 2;
+                    }
+                }
+                &.bottle_007{
+                    @include sp{
+                        width: 7.5vw;
+                        top: 178vw;
+                        right: 26vw;
+                    }
+                    @include pc{
+                        top: 777px;
+                        left: 676px;
+                        width: 51px;
+                    }
+                }
+            }
+        }
+        &:after{
+            @include pc{
+                content:"";
+                background-image: url(../images/mv_after_bg.jpg);
+                background-repeat: no-repeat;
+                -webkit-background-size: 100% 48px;
+                background-size: 100% 48px;
+                position: relative;
+                display: block;
+                width: 100%;
+                height: 48px;
+            }
+        }
+    }
+
+    section{
+        position: relative;
+        .inner{
+            h2{
+                position: relative;
+                .shoulder{
+                    position: absolute;
+                    margin:auto;
+                    left: 0;
+                    right:0;
+                }
+            }
+            p{
+                color: #1d4294;
+                font-weight: 600;
+                text-align: left;
+                @include sp{
+                    font-size: get_vw(25);
+                    line-height: 1.6;
+                }
+                @include pc{
+                    font-size: 20px;
+                    line-height: 1.5;
+                }
+                &.small{
+                    font-weight: normal;
+                    @include sp{
+                        font-size: get_vw(15);
+                    }
+                    @include pc{
+                        font-size: 15px;
+
+                    }
+                }
+                .large_150{
+                    font-size: 150%;
+                    line-height: 0.5;
+                    margin: 0 0.2em;
+                }
+
+            }
+            .txt-right{
+                text-align: right;
+            }
+            .text_wrap{
+                @include sp{
+                    margin-top: get_vw(60);
+                }
+                @include pc{
+                    position: relative;
+                    margin-top: 100px;
+                    padding-left:458px;
+                    width: 100%;
+                }
+                p{
+                    @include pc{
+                        letter-spacing: 0.08em;
+                        text-align: justify;
+                    }
+                }
+                .small{
+                    margin-top: 1em;
+                }
+            }
+        }
+        &.ecolabel{
+            background-color: #d8ebf3;
+            @include sp{
+                padding: 18vw 0 0 0;
+            }
+            @include pc{
+                padding: 95px 0 0 0;
+            }
+            .inner{
+                @include sp{
+                    width: get_vw(640);
+                    margin:0 auto get_vw(90) auto;
+                }
+                @include pc{
+                    width: 960px;
+                    margin-bottom: 75px;
+                }
+                h2{
+                    .shoulder{
+                        height: auto;
+                        @include sp{
+                            width: get_vw(247);
+                            top: -12vw;
+                            left: -58vw;
+                        }
+                        @include pc{
+                            width: 232px;
+                            left: -874px;
+                            top: -53px;
+                            transform: rotate(-5deg);
+                        }
+                    }
+                    .title{
+                        height: auto;
+                        @include sp{
+                            width: get_vw(640);
+                        }
+                        @include pc{
+                            width: 850px;
+                        }
+                    }
+                    .badge{
+                        position: absolute;
+                        @include sp{
+                            width: get_vw(126);
+                            height: auto;
+                            right: -2vw;
+                            top: -18vw;
+                        }
+                        @include pc{
+                            width: 127px;
+                            height: auto;
+                            top: -38px;
+                            right: -90px;
+                        }
+                    }
+                }
+                .text_wrap{
+                    @include sp{
+                        margin-top: 5vw;
+                    }
+                    @include pc{
+                        margin-top: 93px;
+                        padding-left:450px;
+                    }
+                    p{
+                        .co2{
+                            font-size: 90%;
+                            position: relative;
+                            top:0.2em;
+                        }
+                    }
+                    .illust_001{
+                        @include sp{
+                            width: 54vw;
+                            margin: 0 auto 7vw 17vw;
+                        }
+                        @include pc{
+                            position: absolute;
+                            width: 354px;
+                            top:-24px;
+                            left: 45px;
+                        }
+                    }
+                    .illust_002{
+                        @include sp{
+                            width: 62vw;
+                            margin: 3vw auto 0 auto;
+                        }
+                        @include pc{
+                            margin: 42px auto 0 15px;
+                            width: 424px;
+                        }
+                    }
+                }
+                ul.products{
+                    @include sp{
+                        margin:0 auto;
+                        width: 66vw;
+                    }
+                    @include pc{
+                        display: flex;
+                        justify-content: space-between;
+                        margin:55px auto 0 auto;
+                        width: 860px;
+                    }
+                    li{
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        @include sp{
+                            background-image:url(../images/frame_simple_pc.png);
+                            -webkit-background-size: 66vw auto;
+                            background-size: 66vw auto;
+                            margin-top: get_vw(35);
+                            height: get_vw(315);
+                        }
+                        @include pc{
+                            background-image:url(../images/frame_simple_pc.png);
+                            -webkit-background-size: 414px auto;
+                            background-size: 414px auto;
+                            width: 414px;
+                            height: 264px;
+                        }
+                        a{
+                            display: block;
+                            @include sp{
+                                width: 61vw;
+                                height: auto;
+                            }
+                            @include pc{
+                                width: 390px;
+                                height: 235px;
+                            }
+                        }
+                    }
+                }
+                .small{
+                    @include sp{
+                        margin: 1em 10vw 0;
+                    }
+                    @include pc{
+                        margin: 1em 50px 0;
+                    }
+                }
+            }
+            &:after{
+                content:"";
+                background-repeat: no-repeat;
+                display: block;
+                position: relative;
+                @include sp{
+                    background-image: url(../images/ecolabel_after_bg.jpg);
+                    -webkit-background-size: 100% get_vw(45);
+                    background-size: 100% get_vw(45);
+                    width: 100%;
+                    height: get_vw(45);
+                }
+                @include pc{
+                    background-image: url(../images/ecolabel_after_bg.jpg);
+                    -webkit-background-size: 100% 44px;
+                    background-size: 100% 44px;
+                    width: 100%;
+                    height: 44px;
+                }
+            }
+        }
+        &.labelless{
+            @include sp{
+                padding:18vw 0 0 0;
+            }
+            @include pc{
+                padding: 100px 0 0 0;
+            }
+            .inner{
+                @include sp{
+                    width: get_vw(640);
+                    margin:0 auto get_vw(90) auto;
+                }
+                @include pc{
+                    width: 960px;
+                    margin-bottom: 100px;
+                }
+                h2{
+                    .shoulder{
+                        height: auto;
+                        @include sp{
+                            width: 33vw;
+                            top: -11vw;
+                            left: -53vw;
+                        }
+                        @include pc{
+                            width: 210px;
+                            left: -725px;
+                            top: -48px;
+                            transform: rotate(-5deg);
+                        }
+                    }
+                    .title{
+                        height: auto;
+                        @include sp{
+                            width: get_vw(423);
+                        }
+                        @include pc{
+                            width: 633px;
+                        }
+                    }
+                }
+                .text_wrap{
+                    @include sp{
+                        margin-top: 7vw;
+                    }
+                    @include pc{
+                        margin-top: 95px;
+                        padding-left: 445px;
+                        padding-right: 55px;
+                    }
+                    .illust{
+                        @include sp{
+                            width: 58vw;
+                            margin: 0 auto 7vw 15vw;
+                        }
+                        @include pc{
+                            position: absolute;
+                            width: 368px;
+                            top: -37px;
+                            left: 34px;
+                        }
+                    }
+                    .bottles{
+                        @include sp{
+                            width: 50vw;
+                            margin: 3vw auto;
+                        }
+                        @include pc{
+                            margin-top: 36px;
+                            width: 336px;
+                        }
+                    }
+                }
+                .lineup_container{
+                    position: relative;
+                    @include sp{
+                        margin:get_vw(67) auto 0 auto;
+                        width: get_vw(495);
+                    }
+                    @include pc{
+                        margin: 60px auto 0 auto ;
+                        width: 845px;
+                    }
+                    a{
+                        display: block;
+                        &.nolink{
+                            pointer-events: none;
+                        }
+                        .lineup_wrap{
+                            background-repeat: no-repeat;
+                            position: relative;
+                            @include sp{
+                                background-image: url(../images/frame_small_sp.png);
+                                background-size: 100% auto;
+                                background-repeat: no-repeat;
+                                min-height: 38.5vw;
+                                margin-bottom: 3.5vw;
+                            }
+                            @include pc{
+                                -webkit-background-size: contain;
+                                background-size: contain;
+                                /*position: absolute;*/
+                                display: flex;
+                                /*justify-content: center;*/
+                                align-items: center;
+                                margin-top: 30px;
+                                margin-left: 0;
+                                margin-right: auto;
+                            }
+                            .logo{
+                                position: absolute;
+                            }
+                            ul{
+                                @include pc{
+                                    display: flex;
+                                    justify-content: space-between;
+                                }
+                                li{
+                                    @include sp{
+                                        position: relative;
+                                        text-align: left;
+                                        &:last-child{
+                                            margin-bottom:0 !important;
+                                        }
+                                    }
+                                    img{
+                                        @include sp{
+                                            position: relative;
+                                            display: inline-block;
+                                            /*margin:0 auto;*/
+                                            width: auto;
+                                            height: 30vw;
+                                        }
+                                        @include pc{
+                                            width: auto;
+                                            height: 190px;
+                                        }
+                                    }
+                                }
+                            }
+
+                        }
+                        &.mizu{
+                            .lineup_wrap{
+                                @include sp{
+                                    background-image: url(../images/frame_xlarge_sp.png);
+                                    padding-bottom: 6.0vw;
+                                }
+                                @include pc{
+                                    background-image: url(../images/frame_large_pc.png);
+                                    width: 845px;
+                                    height: 242px;
+                                    margin-top: 0;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(151);
+                                        left: 5vw;
+                                        top: 7vw;
+                                    }
+                                    @include pc{
+                                        width: 147px;
+                                        left:37px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: 24vw;
+                                        padding:1.5vw 0 0 0;
+                                    }
+                                    @include pc{
+                                        margin-left: 205px;
+                                        width: 600px;
+                                    }
+                                    li{
+                                        @include sp{
+                                            margin-bottom: 3vw;
+                                            text-align: center;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        &.juroku{
+                            .lineup_wrap{
+                                @include pc{
+                                    background-image: url(../images/frame_small_sp.png);
+                                    width: 414px;
+                                    height: 242px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(80);
+                                        top: get_vw(45);
+                                        left: get_vw(76);
+                                    }
+                                    @include pc{
+                                        width: 69px;
+                                        left: 60px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(218);
+                                        padding-top: 3vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 183px;
+                                        width: auto;
+                                    }
+                                }
+                            }
+                        }
+                        &.mugicha{
+                            @include pc{
+                                position: absolute;
+                                top: 242px;
+                                right: 0;
+                            }
+                            .lineup_wrap{
+                                @include pc{
+                                    background-image: url(../images/frame_small_sp.png);
+                                    width: 414px;
+                                    height: 242px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(122);
+                                        top: get_vw(43);
+                                        left: get_vw(71);
+                                    }
+                                    @include pc{
+                                        width: 103px;
+                                        left: 57px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(228);
+                                        padding-top: 3vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 190px;
+                                        width: auto;
+                                    }
+                                }
+                            }
+                        }
+                        &.calpis{
+                            .lineup_wrap{
+                                @include sp{
+                                    background-image: url(../images/frame_large_sp.png);
+                                    height: 73vw;
+                                }
+                                @include pc{
+                                    background-image: url(../images/frame_large_pc.png);
+                                    width: 845px;
+                                    height: 242px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(154);
+                                        top: get_vw(115);
+                                        left: get_vw(40);
+                                    }
+                                    @include pc{
+                                        width: 156px;
+                                        left:60px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(230);
+                                        padding-top: 5.5vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 296px;
+                                        width: 470px;
+                                    }
+                                }
+                                .date{
+                                    position: absolute;
+                                    @include sp{
+                                        width: get_vw(120);
+                                        left: 0;
+                                        top: get_vw(20);
+                                    }
+                                    @include pc{
+                                        width: 106px;
+                                        left: 0;
+                                        top: 15px;
+                                    }
+                                }
+                                .small{
+                                    color: #000;
+                                    @include sp{
+                                        font-size: 2.2vw;
+                                        position: absolute;
+                                        top: 2vw;
+                                        left: 20vw;
+                                    }
+                                    @include pc{
+                                        font-size: 10px;
+                                        position: absolute;
+                                        left: 45px;
+                                        top: 180px;
+                                    }
+                                }
+                            }
+                        }
+                        &.wilkinson{
+                            .lineup_wrap{
+                                @include sp{
+                                    background-image: url(../images/frame_large_sp.png);
+                                    height: 73vw;
+                                }
+                                @include pc{
+                                    background-image: url(../images/frame_large_pc.png);
+                                    width: 845px;
+                                    height: 242px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(154);
+                                        top: get_vw(82);
+                                        left: get_vw(37);
+                                    }
+                                    @include pc{
+                                        width: 176px;
+                                        left:50px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(221);
+                                        padding-top: 2vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 296px;
+                                        width: 470px;
+                                    }
+                                    li{
+                                        &:first-child{
+                                            @include sp{
+                                                margin-bottom:2vw;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        &.sou{
+                            .lineup_wrap{
+                                @include pc{
+                                    background-image: url(../images/frame_small_sp.png);
+                                    width: 414px;
+                                    height: 242px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(123);
+                                        top: get_vw(76);
+                                        left: get_vw(56);
+                                    }
+                                    @include pc{
+                                        width: 103px;
+                                        left: 47px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(229);
+                                        padding-top: 3vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 190px;
+                                        width: auto;
+                                    }
+                                }
+                            }
+                        }
+                        &.wakocha{
+                            .lineup_wrap{
+                                @include pc{
+                                    background-image: url(../images/frame_small_sp.png);
+                                    width: 414px;
+                                    height: 242px;
+                                    position: absolute;
+                                    right: 0;
+                                    top: 1058px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(161);
+                                        top: get_vw(102);
+                                        left: get_vw(42);
+                                    }
+                                    @include pc{
+                                        width: 134px;
+                                        left: 35px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(228);
+                                        padding-top: 3vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 190px;
+                                        width: auto;
+                                    }
+                                }
+                            }
+                        }
+                        &.ryokucha{
+                            .lineup_wrap{
+                                @include pc{
+                                    background-image: url(../images/frame_small_sp.png);
+                                    width: 414px;
+                                    height: 242px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(148);
+                                        top: get_vw(72);
+                                        left: get_vw(41);
+                                    }
+                                    @include pc{
+                                        width: 124px;
+                                        left: 35px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(228);
+                                        padding-top: 3vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 190px;
+                                        width: auto;
+                                    }
+                                }
+                            }
+                        }
+                        &.rooibos{
+                            .lineup_wrap{
+                                @include pc{
+                                    background-image: url(../images/frame_small_sp.png);
+                                    width: 414px;
+                                    height: 242px;
+                                    position: absolute;
+                                    right: 0;
+                                    top: 1330px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(170);
+                                        top: 11vw;
+                                        left: get_vw(37);
+                                    }
+                                    @include pc{
+                                        width: 143px;
+                                        left: 30px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(228);
+                                        padding-top: 3vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 190px;
+                                        width: auto;
+                                    }
+                                }
+                            }
+                        }
+                        &.rokujo{
+                            .lineup_wrap{
+                                @include pc{
+                                    background-image: url(../images/frame_small_sp.png);
+                                    width: 414px;
+                                    height: 242px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(178);
+                                        top: get_vw(64);
+                                        left: 3.8vw;
+                                    }
+                                    @include pc{
+                                        width: 154px;
+                                        left: 23px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(228);
+                                        padding-top: 3vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 190px;
+                                        width: auto;
+                                    }
+                                }
+                            }
+                        }
+                        &.earlgrey{
+                            .lineup_wrap{
+                                @include pc{
+                                    background-image: url(../images/frame_small_sp.png);
+                                    width: 414px;
+                                    height: 242px;
+                                    position: absolute;
+                                    right: 0;
+                                    top: 1602px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(175);
+                                        top: get_vw(91);
+                                        left: get_vw(30);
+                                    }
+                                    @include pc{
+                                        width: 143px;
+                                        left: 25px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(219);
+                                        padding-top: 3vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 190px;
+                                        width: auto;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                .shop{
+                    @include sp{
+                        margin-top: get_vw(90);
+                    }
+                    @include pc{
+                        margin-top: 75px;
+                    }
+                    h3{
+                        @include sp{
+                            width: get_vw(625);
+                        }
+                        @include pc{
+                            width: 596px;
+                        }
+
+                    }
+                    ul{
+                        @include pc{
+                            margin-top: 60px;
+                        }
+                        li{
+                            @include pc{
+                                position: relative;
+                                display: inline-block;
+                                vertical-align: middle;
+                            }
+                            a{
+                                display: block;
+                                img{
+                                    width: 100%;
+                                    height:auto;
+                                }
+                            }
+                            &.amazon{
+                                @include sp{
+                                    padding:get_vw(50) 0;
+                                }
+                                a{
+                                    @include sp{
+                                        width: get_vw(232);
+                                    }
+                                    @include pc{
+                                        width: 153px;
+                                        margin:0 55px 0 0;
+                                    }
+                                    img{
+                                    }
+                                }
+                            }
+                            &.rakuten{
+                                position: relative;
+                                @include sp{
+                                    padding:get_vw(50) 0;
+                                }
+                                a{
+                                    @include sp{
+                                        width: get_vw(275);
+                                    }
+                                    @include pc{
+                                        margin:0 55px;
+                                        width: 183px;
+                                    }
+                                    img{
+                                    }
+                                }
+                                &:before,
+                                &:after{
+                                    content:"";
+                                    position: absolute;
+                                    background-color: #9fd9f6;
+                                    @include sp{
+                                        width: get_vw(374);
+                                        height: 1px;
+                                        margin:auto;
+                                        left:0;
+                                        right:0;
+                                    }
+                                    @include pc{
+                                        width: 1px;
+                                        height:55px;
+                                        top:10px;
+                                    }
+                                }
+                                &:before{
+                                    @include sp{
+                                        top:0;
+                                    }
+                                    @include pc{
+                                        left:0;
+                                    }
+                                }
+                                &:after{
+                                    @include sp{
+                                        bottom:0;
+                                    }
+                                    @include pc{
+                                        right:0;
+                                    }
+                                }
+                            }
+                            &.lohaco{
+                                @include sp{
+                                    padding-top:get_vw(50);
+                                }
+                                a{
+                                    @include sp{
+                                        width: get_vw(374);
+                                    }
+                                    @include pc{
+                                        margin:0 0 0 55px;
+                                        width:248px;
+                                    }
+                                    img{
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            &:after{
+                content:"";
+                background-repeat: no-repeat;
+                display: block;
+                position: relative;
+                @include sp{
+                    background-image: url(../images/labelless_after_bg_sp.jpg);
+                    -webkit-background-size: get_vw(750) get_vw(47);
+                    background-size: get_vw(750) get_vw(47);
+                    width: 100%;
+                    height: get_vw(47);
+                }
+                @include pc{
+                    background-image: url(../images/labelless_after_bg.jpg);
+                    -webkit-background-size: 100% 45px;
+                    background-size: 100% 45px;
+                    width: 100%;
+                    height: 45px;
+                }
+            }
+        }
+        &.movie{
+            background-color: #b1daec;
+            @include sp{
+                padding-top: 11.5vw;
+                padding-bottom: 16vw;
+            }
+            @include pc{
+                padding-top: 113px;
+                padding-bottom: 150px;
+            }
+            .inner{
+                @include pc{
+                    width: 885px;
+                }
+                h2{
+                    @include sp{
+                        width: get_vw(193);
+                        margin-bottom: 12vw;
+                    }
+                    @include pc{
+                        margin-bottom: 90px;
+                        width: 168px;
+                    }
+                    img{}
+                }
+                ul.youtube{
+                    @include sp{
+                        margin-bottom: 11vw;
+                    }
+                    @include pc{
+                        display: flex;
+                        justify-content: space-between;
+                        width: 885px;
+                        margin: 0 auto 55px;
+                    }
+                    li{
+                        a{
+                            display: block;
+                            @include sp{
+                                width: get_vw(406);
+                            }
+                            @include pc{
+                                width: 406px;
+                            }
+                        }
+                        &:first-child{
+                            @include sp{
+                                margin-bottom: 8vw;
+                            }
+                        }
+                        &:last-child{
+                        }
+
+                    }
+                }
+                a{
+                    display: block;
+                    
+                    &.btn_youtube{
+                        @include sp{
+                            width: 72vw;
+                        }
+                        @include pc{
+                            width: 538px;
+                        }
+                    }
+                    img{
+                        width: 100%;
+                        height:auto;
+                    }
+                }
+                .illust{
+                    position: absolute;
+                    &.illust_001{
+                        @include sp{
+                            width: 22vw;
+                            top: -9vw;
+                            left: 8vw;
+                        }
+                        @include pc{
+                            width: 165px;
+                            height: auto;
+                            top: -55px;
+                            left: 70px;
+                        }
+                    }
+                    &.illust_002{
+                        @include sp{
+                            width: 24vw;
+                            top: -9.5vw;
+                            right: 4.5vw;
+                        }
+                        @include pc{
+                            width: 187px;
+                            height: auto;
+                            top: -64px;
+                            right: 45px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    /* animation */
+    .fadeInDown {
+        -webkit-animation-fill-mode:both;
+        -ms-animation-fill-mode:both;
+        animation-fill-mode:both;
+        -webkit-animation-duration:1s;
+        -ms-animation-duration:1s;
+        animation-duration:1s;
+        -webkit-animation-name: fadeInDown;
+        animation-name: fadeInDown;
+        visibility: visible !important;
+    }
+    @-webkit-keyframes fadeInDown {
+        0% { opacity: 0; -webkit-transform: translateY(20px); }
+        100% { opacity: 1; -webkit-transform: translateY(0); }
+    }
+    @keyframes fadeInDown {
+        0% { opacity: 0; -webkit-transform: translateY(20px); -ms-transform: translateY(20px); transform: translateY(20px); }
+        100% { opacity: 1; -webkit-transform: translateY(0); -ms-transform: translateY(0); transform: translateY(0); }
+    }
+}
+
+/* 共通パーツ */
+.bottomlink{
+    @include sp{
+        background-image: url(/oishiimizu/sp/assets/images/common/bg_gradation_sp.png);
+        -webkit-background-size: cover;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        padding: 40px 0 0 0;
+    }
+    @include pc{
+        background-image: url(/oishiimizu/sp/assets/images/common/footerlink_bg.png);
+        background-repeat: no-repeat;
+        background-position: center top;
+        background-color: #b1daec;
+        position: relative;
+        margin-top: -75px;
+        padding: 110px 0 0 0;
+        background-size: auto;
+    }
+    ul.brand{
+        @include sp{
+            font-size: 0;
+            width: get_vw(600);
+            margin: 0 auto;
+            padding: 0 0 40px 0;
+        }
+        @include pc{
+            font-size: 0;
+            text-align: center;
+            margin:0 auto 45px auto;
+            width:1080px;
+            display:flex;
+            justify-content: space-between;
+        }
+        li{
+            list-style: none;
+            @include sp{
+                display: block;
+                margin: 0 0 15px 0;
+                &:last-child{
+                    margin:0 0 0 0;
+                }
+            }
+            a{
+                display:block;
+                img{
+                    @include sp{
+                        width: 100%;
+                        height: auto;
+                    }
+                    @include pc{
+                        // width: 345px;
+                        width: 260px;
+                        height: auto;
+                    }
+                }
+            }
+        }
+    }
+    .sns_wrap{
+        background-color: #fff;
+        padding: 30px 0 50px 0;
+        p{
+            color: #1d4291;
+            font-size: 20px;
+            font-weight:500;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        ul.sns{
+            font-size: 0;
+            text-align: center;
+            li{
+                display: inline-block;
+                list-style: none;
+                margin: 0 40px 0 0;
+                &:last-child{
+                    margin:0 0 0 0;
+                }
+                a{
+                    img{}
+                }
+            }
+        }
+    }
+}

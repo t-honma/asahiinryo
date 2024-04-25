@@ -232,7 +232,7 @@
   left: -80px;
 }
 #long .bottomlink {
-  background-image: url(/oishiimizu/sp/img/common/footerlink_bg.png);
+  background-image: url(/oishiimizu/sp/assets/images/common/footerlink_bg.png);
   background-repeat: no-repeat;
   background-position: center top;
   position: relative;
@@ -258,7 +258,7 @@
   display: block;
 }
 #long .bottomlink ul.brand li a img {
-  width: 261px;
+  width: 345px;
   height: auto;
 }
 #long .bottomlink .sns_wrap {

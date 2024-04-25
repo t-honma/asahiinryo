@@ -259,7 +259,7 @@
 
 	/* 共通パーツ */
 	.bottomlink{
-		background-image: url(/oishiimizu/sp/img/common/footerlink_bg.png);
+		background-image: url(/oishiimizu/sp/assets/images/common/footerlink_bg.png);
 		background-repeat: no-repeat;
 		background-position: center top;
 		position: relative;
@@ -277,7 +277,8 @@
 				a{
 					display:block;
 					img{
-						width: 261px;
+						// width: 261px;
+						width: 345px;
 						height: auto;
 					}
 				}
