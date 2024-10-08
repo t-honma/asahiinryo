@@ -65,6 +65,58 @@ body{
         }
     }
 
+    .btn_pfas{
+        border:2px solid #1e4294;
+        color:#1e4294;
+        display:block;
+        margin-left:auto;
+        margin-right: auto;
+        text-align: center;
+        line-height: 1;
+        letter-spacing: 0.2em;
+        font-weight: 600;
+        transition: 0.3s;
+        @include sp{
+            border-radius: get_vw(20);
+            margin: 10vw 7vw 4vw 7vw;
+            padding:3.5vw 0 5vw 0;
+        }
+        @include pc{
+            border-radius: 10px;
+            font-size: 20px;
+            margin-top: 50px;
+            padding: 1.2em 0;
+            width: 950px;
+        }
+        span{
+            display:inline-block;
+            position:relative;
+            &:after{
+                content:"";
+                background-image:url(../images/pfas_btn_arrow.png);
+                -webkit-background-size: 100% 100%;
+                background-size: 100% 100%;
+                display:inline-block;
+                position: relative;
+                @include sp{
+                    width: 5vw;
+                    height: 5vw;
+                    top: 1vw;
+                    left: 1vw;
+                }
+                @include pc{
+                    width: 22px;
+                    height: 22px;
+                    top: 4px;
+                    left: 5px;
+                }
+            }
+        }
+        &:hover{
+            opacity: 0.6;
+        }
+    }
+
     section{
         .inner{
             position: relative;
@@ -89,7 +141,7 @@ body{
         }
         &.sec_01{
             @include pc{
-                padding-top: 60px;
+                padding-top: 90px;
             }
             .inner{
                 @include sp{
@@ -1159,6 +1211,78 @@ body{
             }
         }
     }
+    &.pfas{
+        @include pc{
+            background-color: #cfedff;
+        }
+        header{
+            background: rgb(30,66,147);
+            background: linear-gradient(90deg, rgba(30,66,147,1) 0%, rgba(0,199,255,1) 100%);
+            @include sp{
+                width: 100%;
+                height:get_vw(70);
+            }
+            @include pc{
+                width: 100%;
+                height:100px;
+            }
+        }
+        section{
+            background-color: #fff;
+            box-sizing: border-box;
+            @include sp{
+                margin:0 get_vw(55);
+                padding:get_vw(70) 0 get_vw(120) 0;
+            }
+            @include pc{
+                margin: 0 auto;
+                padding:100px 80px 150px 80px;
+                width: 1050px;
+            }
+            .logo{
+                @include sp{
+                    width: get_vw(276);
+                    height:auto;
+                    margin:0 auto get_vw(70) auto;
+                }
+                @include pc{
+                    display:none;
+                }
+            }
+            h1{
+                color:#1e4294;
+                font-weight:500;
+                text-align: center;
+                @include sp{
+                    font-size: get_vw(48);
+                    margin-bottom: get_vw(65);
+                }
+                @include pc{
+                    font-size: 34px;
+                    margin-bottom: 85px;
+                }
+            }
+            p{
+                text-align: justify;
+                @include sp{
+                    font-size: get_vw(26);
+                    line-height:1.7;
+                    margin-bottom: get_vw(60);
+                }
+                @include pc{
+                    font-size: 20px;
+                    line-height:1.7;
+                    margin-bottom: 85px;
+                }
+            }
+            .products{
+                @include sp{
+                    width: get_vw(558);
+                    height:auto;
+                }
+            }
+        }
+    }
 }
 
 /* animation */
@@ -1197,7 +1321,7 @@ body{
         background-repeat: no-repeat;
         background-position: center top;
         position: relative;
-        margin-top: -50px;
+        margin-top: -80px;
         padding: 110px 0 0 0;
     }
     ul.brand{
@@ -1252,15 +1376,27 @@ body{
         ul.sns{
             font-size: 0;
             text-align: center;
+            @include sp{
+                display:flex;
+                justify-content:space-between;
+                margin:0 get_vw(50);
+            }
             li{
                 display: inline-block;
                 list-style: none;
-                margin: 0 40px 0 0;
+                @include pc{
+                    margin: 0 40px 0 0;
+                }
                 &:last-child{
                     margin:0 0 0 0;
                 }
                 a{
-                    img{}
+                    img{
+                        @include sp{
+                            width: get_vw(116);
+                            height:auto;
+                        }
+                    }
                 }
             }
         }

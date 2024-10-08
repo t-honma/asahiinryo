@@ -233,6 +233,9 @@
 			ul.sns{
 				font-size: 0;
 				text-align: center;
+				display:flex;
+				justify-content:space-between;
+				margin: 0 6.6666666667vw;
 				li{
 					display: inline-block;
 					list-style: none;
@@ -241,7 +244,10 @@
 						margin:0 0 0 0;
 					}
 					a{
-						img{}
+						img{
+							width: 15.4666666667vw;
+							height:auto;
+						}
 					}
 				}
 			}

@@ -1438,15 +1438,27 @@
         ul.sns{
             font-size: 0;
             text-align: center;
+            @include sp{
+                display:flex;
+                justify-content:space-between;
+                margin:0 get_vw(50);
+            }
             li{
                 display: inline-block;
                 list-style: none;
-                margin: 0 40px 0 0;
+                @include pc{
+                    margin: 0 40px 0 0;
+                }
                 &:last-child{
                     margin:0 0 0 0;
                 }
                 a{
-                    img{}
+                    img{
+                        @include sp{
+                            width: get_vw(116);
+                            height:auto;
+                        }
+                    }
                 }
             }
         }

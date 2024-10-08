@@ -5,7 +5,7 @@
   background-size: 100% auto;
   background-repeat: repeat-y;
   font-size: 62.5%;
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: "Noto Sans JP", sans-serif;
   max-width: 100%;
   text-align: left;
   /* animation */
@@ -98,7 +98,6 @@
   background-image: url(../img/knowledge_bg_top.png), url(../img/knowledge_bg_bottom.png), url(../img/knowledge_bg_body.png);
   background-repeat: no-repeat, no-repeat, repeat-y;
   background-position: center top, center bottom, center;
-  -webkit-background-size: 100% auto;
   background-size: 100% auto;
   position: relative;
   margin-bottom: 50px;
@@ -111,7 +110,7 @@
   text-align: center;
 }
 #long section.knowledge .inner .catch {
-  font-size: 1.0em;
+  font-size: 1em;
   font-weight: 500;
   text-align: center;
   margin-bottom: 30px;
@@ -183,7 +182,6 @@
 }
 #long .bottomlink {
   background-image: url(../img/bg_gradation_002.png);
-  -webkit-background-size: cover;
   background-size: cover;
   background-position: center;
   position: relative;
@@ -215,6 +213,9 @@
 #long .bottomlink .sns_wrap ul.sns {
   font-size: 0;
   text-align: center;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 6.6666666667vw;
 }
 #long .bottomlink .sns_wrap ul.sns li {
   display: inline-block;
@@ -224,38 +225,23 @@
 #long .bottomlink .sns_wrap ul.sns li:last-child {
   margin: 0 0 0 0;
 }
+#long .bottomlink .sns_wrap ul.sns li a img {
+  width: 15.4666666667vw;
+  height: auto;
+}
 #long .fadeInDown {
-  -webkit-animation-fill-mode: both;
-  -ms-animation-fill-mode: both;
   animation-fill-mode: both;
-  -webkit-animation-duration: 1s;
-  -ms-animation-duration: 1s;
   animation-duration: 1s;
-  -webkit-animation-name: fadeInDown;
   animation-name: fadeInDown;
   visibility: visible !important;
-}
-@-webkit-keyframes fadeInDown {
-  0% {
-    opacity: 0;
-    -webkit-transform: translateY(20px);
-  }
-  100% {
-    opacity: 1;
-    -webkit-transform: translateY(0);
-  }
 }
 @keyframes fadeInDown {
   0% {
     opacity: 0;
-    -webkit-transform: translateY(20px);
-    -ms-transform: translateY(20px);
     transform: translateY(20px);
   }
   100% {
     opacity: 1;
-    -webkit-transform: translateY(0);
-    -ms-transform: translateY(0);
     transform: translateY(0);
   }
 }
