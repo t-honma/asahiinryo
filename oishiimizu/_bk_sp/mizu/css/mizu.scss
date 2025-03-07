@@ -1,0 +1,336 @@
+#mizu{
+	font-family: 'Noto Sans JP', sans-serif;
+	margin: 0 auto;
+	text-align:left;
+	h1,h2,h3,p,ul,li{
+		margin: 0;
+		padding: 0;
+	}
+	h1,h2{
+		line-height: 1;
+	}
+	.mainvisual{
+		background-image: url(../img/main_visual.jpg);
+		background-repeat: no-repeat;
+		background-position: center;
+		min-width: 950px;
+		height: 598px;
+		margin: 0 auto;
+		position: relative;
+		h1{
+			position: absolute;
+			top: -365px;
+			left: -523px;
+			bottom: 0;
+			right: 0;
+			margin: auto;
+			width: 351px;
+			height: 205px;
+		}
+	}
+
+	a:hover img{
+		opacity: 0.7;
+	}
+
+	section{
+		&.intro{
+			color: #085c9d;
+			padding: 50px 0 90px 0;
+			.inner{
+				width: 880px;
+				margin: 0 auto;
+				position: relative;
+				h2{
+					font-size:50px;
+					font-weight: 500;
+					margin-bottom: 40px;
+					letter-spacing: 0.2em;
+				}
+				p{
+					font-size: 20px;
+					font-weight: 500;
+					line-height: 2.5;
+					letter-spacing: 0.15em;
+				}
+			}
+		}
+		&.reason{
+			background-image: url(../img/bg_gradation_001.png);
+			background-repeat: repeat-y;
+			background-position: center;
+			color: #ffffff;
+			position: relative;
+			padding: 165px 0 165px 0;
+			.top{
+				background-image: url(../img/bg_wave_001.png);
+				background-repeat: no-repeat;
+				background-size: 100% 50px;
+				position: absolute;
+				top: 0;
+				width: 100%;
+				height: 50px;
+
+			}
+			.bottom{
+				background-image: url(../img/bg_wave_002.png);
+				background-repeat: no-repeat;
+				background-size: 100% 70px;
+				position: absolute;
+				bottom: 0;
+				width: 100%;
+				height: 70px;
+
+			}
+			.inner{
+				width: 800px;
+				margin: 0 auto;
+				position: relative;
+				.icon{
+					position: absolute;
+					width: 265px;
+					height: 155px;
+					line-height: 1;
+					left: 0;
+					right: 0;
+					margin: auto;
+					top: -190px;
+				}
+				h2{
+					font-size:50px;
+					font-weight: 500;
+					margin-bottom: 50px;
+					letter-spacing: 0.05em;
+					ruby{
+						position: relative;
+						rt{
+							font-size: 17px;
+							font-weight: normal;
+							padding:0 1em;
+							position: relative;
+							top: -.5em;
+							transform: translateY(-.5em);
+						}
+					}
+				}
+				p{
+					font-size: 20px;
+					font-weight: 500;
+					line-height: 2.5;
+					text-align: justify;
+					text-justify: inter-ideograph;
+					width: 480px;
+				}
+				.illust{
+					position: absolute;
+					top: 130px;
+					right: -40px;
+				}
+			}
+		}
+		&.lineup{
+			margin-bottom: 50px;
+			.inner{
+				width: 880px;
+				margin: 0 auto;
+				padding: 70px 0 0 0;
+				position: relative;
+				.icon{
+					position: absolute;
+					width: 105px;
+					height: 156px;
+					line-height: 1;
+					left: 0;
+					right: 0;
+					margin: auto;
+					top: -110px;
+				}
+				h2{
+					color: #085c9d;
+					font-size: 45px;
+					font-weight: 500;
+					text-align: center;
+					margin-bottom: 60px;
+					letter-spacing: 0.07em;
+				}
+
+				.lineup_wrap{
+					position: relative;
+					.lineup_box{
+						position: relative;
+						h3{
+							text-align: center;
+							margin-bottom: 10px;
+						}
+						ul{
+							font-size: 0;
+							text-align: center;
+							margin-bottom: 25px;
+							li{
+								display: inline-block;
+								list-style: none;
+								text-align: center;
+								margin: 0 30px 0 0;
+								&:last-child{
+									margin:0 0 0 0;
+								}
+								.name{
+									font-size: 13px;
+									font-weight: 700;
+									span{
+										display:block;
+										font-weight: normal;
+									}
+								}
+							}
+						}
+						&.fuji{
+							width: 398px;
+							margin-bottom: 70px;
+							ul{
+								li{
+									.name{
+										margin-top: 10px;
+									}
+								}
+							}
+						}
+						&.rokkou{
+							width: 398px;
+							position: absolute;
+							top: 0;
+							right: 0;
+							ul{
+								li{
+									.name{
+										margin-top: 10px;
+									}
+								}
+							}
+						}
+						&.vanadium{
+							width: 970px;
+							h3{
+								position: absolute;
+								width: 296px;
+								height: 133px;
+								top: 0;
+								left: 125px;
+							}
+							ul{
+								margin-bottom: 40px;
+							}
+						}
+					}
+				}
+			}
+			.point{
+				border:1px solid #009fe8;
+				box-sizing: border-box;
+				color: #009fe8;
+				margin:0 auto 30px auto;
+				padding: 30px;
+				position: relative;
+				width: 960px;
+				p{
+					font-size: 14px;
+					text-align: justify;
+					text-justify: inter-ideograph;
+					width: 525px;
+					line-height: 2;
+					&.title{
+						font-size: 18px;
+						font-weight: 500;
+						margin-bottom: 30px;
+					}
+				}
+				.illust{
+					position: absolute;
+					top: 30px;
+					right: 30px;
+
+				}
+			}
+			a{
+				display:block;
+				margin: 0 auto;
+				width: 398px;
+			}
+		}
+	}
+
+	/* 共通パーツ */
+	.bottomlink{
+		background-image: url(/oishiimizu/sp/img/common/footerlink_bg.png);
+		background-repeat: no-repeat;
+		background-position: center top;
+		position: relative;
+		margin-top: -50px;
+		padding: 110px 0 0 0;
+		ul.brand{
+			font-size: 0;
+			text-align: center;
+			margin:0 auto 45px auto;
+			width:1080px;
+			display:flex;
+			justify-content: space-between;
+			li{
+				list-style: none;
+				a{
+					display:block;
+					img{
+						width: 261px;
+						height: auto;
+					}
+				}
+			}
+		}
+		.sns_wrap{
+			background-color: #fff;
+			padding: 30px 0 50px 0;
+			p{
+				color: #1d4291;
+				font-size: 20px;
+				font-weight:500;
+				margin-bottom: 30px;
+				text-align: center;
+			}
+			ul.sns{
+				font-size: 0;
+				text-align: center;
+				li{
+					display: inline-block;
+					list-style: none;
+					margin: 0 40px 0 0;
+					&:last-child{
+						margin:0 0 0 0;
+					}
+					a{
+						img{}
+					}
+				}
+			}
+		}
+	}
+
+	/* animation */
+	.fadeInDown {
+		-webkit-animation-fill-mode:both;
+		-ms-animation-fill-mode:both;
+		animation-fill-mode:both;
+		-webkit-animation-duration:1s;
+		-ms-animation-duration:1s;
+		animation-duration:1s;
+		-webkit-animation-name: fadeInDown;
+		animation-name: fadeInDown;
+		visibility: visible !important;
+	}
+	@-webkit-keyframes fadeInDown {
+		0% { opacity: 0; -webkit-transform: translateY(20px); }
+		100% { opacity: 1; -webkit-transform: translateY(0); }
+	}
+	@keyframes fadeInDown {
+		0% { opacity: 0; -webkit-transform: translateY(20px); -ms-transform: translateY(20px); transform: translateY(20px); }
+		100% { opacity: 1; -webkit-transform: translateY(0); -ms-transform: translateY(0); transform: translateY(0); }
+	}
+}

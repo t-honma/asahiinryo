@@ -819,7 +819,7 @@
                                 .logo{
                                     @include sp{
                                         width: get_vw(154);
-                                        top: get_vw(115);
+                                        top: 10.9vw;
                                         left: get_vw(40);
                                     }
                                     @include pc{
@@ -830,11 +830,18 @@
                                 ul{
                                     @include sp{
                                         margin-left: get_vw(230);
-                                        padding-top: 5.5vw;
+                                        padding-top: 2.5vw;
                                     }
                                     @include pc{
                                         margin-left: 296px;
                                         width: 470px;
+                                    }
+                                    li{
+                                        &:first-child{
+                                            @include sp{
+                                                margin-bottom:2vw;
+                                            }
+                                        }
                                     }
                                 }
                                 .date{
@@ -938,7 +945,7 @@
                                 }
                             }
                         }
-                        &.wakocha{
+                        &.ryokucha{
                             .lineup_wrap{
                                 @include pc{
                                     background-image: url(../images/frame_small_sp.png);
@@ -1257,10 +1264,10 @@
                 h2{
                     @include sp{
                         width: get_vw(193);
-                        margin-bottom: 12vw;
+                        margin-bottom: 16vw;
                     }
                     @include pc{
-                        margin-bottom: 90px;
+                        margin-bottom: 130px;
                         width: 168px;
                     }
                     img{}
@@ -1300,10 +1307,10 @@
                     
                     &.btn_youtube{
                         @include sp{
-                            width: 72vw;
+                            width: 74vw;
                         }
                         @include pc{
-                            width: 538px;
+                            width: 699px;
                         }
                     }
                     img{

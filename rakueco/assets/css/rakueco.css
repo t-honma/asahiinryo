@@ -62,6 +62,7 @@
   font-weight: 500;
 }
 #rakueco a img {
+  -webkit-transition: 0.3s;
   transition: 0.3s;
 }
 #rakueco a:hover img {
@@ -183,18 +184,35 @@
 @media (min-width: 769px) {
   #rakueco #mainvisual .inner p.serif {
     pointer-events: none;
-    animation-name: zoomInAnime;
-    animation-duration: 0.3s;
-    animation-fill-mode: forwards;
+    -webkit-animation-name: zoomInAnime;
+            animation-name: zoomInAnime;
+    -webkit-animation-duration: 0.3s;
+            animation-duration: 0.3s;
+    -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+  }
+}
+@-webkit-keyframes zoomInAnime {
+  from {
+    -webkit-transform: scale(0.5);
+            transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    opacity: 1;
   }
 }
 @keyframes zoomInAnime {
   from {
-    transform: scale(0.5);
+    -webkit-transform: scale(0.5);
+            transform: scale(0.5);
     opacity: 0;
   }
   to {
-    transform: scale(1);
+    -webkit-transform: scale(1);
+            transform: scale(1);
     opacity: 1;
   }
 }
@@ -208,7 +226,8 @@
     width: 832px;
     top: 185px;
     left: 50px;
-    transform-origin: top left;
+    -webkit-transform-origin: top left;
+            transform-origin: top left;
   }
 }
 @media (max-width: 768px) {
@@ -221,7 +240,8 @@
     width: 875px;
     top: 185px;
     left: 50px;
-    transform-origin: top right;
+    -webkit-transform-origin: top right;
+            transform-origin: top right;
   }
 }
 @media (min-width: 769px) {
@@ -495,7 +515,8 @@
     width: 232px;
     left: -874px;
     top: -53px;
-    transform: rotate(-5deg);
+    -webkit-transform: rotate(-5deg);
+            transform: rotate(-5deg);
   }
 }
 #rakueco section.ecolabel .inner h2 .title {
@@ -580,16 +601,26 @@
 }
 @media (min-width: 769px) {
   #rakueco section.ecolabel .inner ul.products {
+    display: -webkit-box;
+    display: -ms-flexbox;
     display: flex;
-    justify-content: space-between;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
     margin: 55px auto 0 auto;
     width: 860px;
   }
 }
 #rakueco section.ecolabel .inner ul.products li {
+  display: -webkit-box;
+  display: -ms-flexbox;
   display: flex;
-  justify-content: center;
-  align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
 }
 @media (max-width: 768px) {
   #rakueco section.ecolabel .inner ul.products li {
@@ -691,7 +722,8 @@
     width: 210px;
     left: -725px;
     top: -48px;
-    transform: rotate(-5deg);
+    -webkit-transform: rotate(-5deg);
+            transform: rotate(-5deg);
   }
 }
 #rakueco section.labelless .inner h2 .title {
@@ -783,9 +815,13 @@
   #rakueco section.labelless .inner .lineup_container a .lineup_wrap {
     background-size: contain;
     /*position: absolute;*/
+    display: -webkit-box;
+    display: -ms-flexbox;
     display: flex;
     /*justify-content: center;*/
-    align-items: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
     margin-top: 30px;
     margin-left: 0;
     margin-right: auto;
@@ -796,8 +832,12 @@
 }
 @media (min-width: 769px) {
   #rakueco section.labelless .inner .lineup_container a .lineup_wrap ul {
+    display: -webkit-box;
+    display: -ms-flexbox;
     display: flex;
-    justify-content: space-between;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
   }
 }
 @media (max-width: 768px) {
@@ -956,7 +996,7 @@
 @media (max-width: 768px) {
   #rakueco section.labelless .inner .lineup_container a.calpis .lineup_wrap .logo {
     width: 20.5333333333vw;
-    top: 15.3333333333vw;
+    top: 10.9vw;
     left: 5.3333333333vw;
   }
 }
@@ -969,13 +1009,18 @@
 @media (max-width: 768px) {
   #rakueco section.labelless .inner .lineup_container a.calpis .lineup_wrap ul {
     margin-left: 30.6666666667vw;
-    padding-top: 5.5vw;
+    padding-top: 2.5vw;
   }
 }
 @media (min-width: 769px) {
   #rakueco section.labelless .inner .lineup_container a.calpis .lineup_wrap ul {
     margin-left: 296px;
     width: 470px;
+  }
+}
+@media (max-width: 768px) {
+  #rakueco section.labelless .inner .lineup_container a.calpis .lineup_wrap ul li:first-child {
+    margin-bottom: 2vw;
   }
 }
 #rakueco section.labelless .inner .lineup_container a.calpis .lineup_wrap .date {
@@ -1090,7 +1135,7 @@
   }
 }
 @media (min-width: 769px) {
-  #rakueco section.labelless .inner .lineup_container a.wakocha .lineup_wrap {
+  #rakueco section.labelless .inner .lineup_container a.ryokucha .lineup_wrap {
     background-image: url(../images/frame_small_sp.png);
     width: 414px;
     height: 242px;
@@ -1100,26 +1145,26 @@
   }
 }
 @media (max-width: 768px) {
-  #rakueco section.labelless .inner .lineup_container a.wakocha .lineup_wrap .logo {
+  #rakueco section.labelless .inner .lineup_container a.ryokucha .lineup_wrap .logo {
     width: 21.4666666667vw;
     top: 13.6vw;
     left: 5.6vw;
   }
 }
 @media (min-width: 769px) {
-  #rakueco section.labelless .inner .lineup_container a.wakocha .lineup_wrap .logo {
+  #rakueco section.labelless .inner .lineup_container a.ryokucha .lineup_wrap .logo {
     width: 134px;
     left: 35px;
   }
 }
 @media (max-width: 768px) {
-  #rakueco section.labelless .inner .lineup_container a.wakocha .lineup_wrap ul {
+  #rakueco section.labelless .inner .lineup_container a.ryokucha .lineup_wrap ul {
     margin-left: 30.4vw;
     padding-top: 3vw;
   }
 }
 @media (min-width: 769px) {
-  #rakueco section.labelless .inner .lineup_container a.wakocha .lineup_wrap ul {
+  #rakueco section.labelless .inner .lineup_container a.ryokucha .lineup_wrap ul {
     margin-left: 190px;
     width: auto;
   }
@@ -1434,12 +1479,12 @@
 @media (max-width: 768px) {
   #rakueco section.movie .inner h2 {
     width: 25.7333333333vw;
-    margin-bottom: 12vw;
+    margin-bottom: 16vw;
   }
 }
 @media (min-width: 769px) {
   #rakueco section.movie .inner h2 {
-    margin-bottom: 90px;
+    margin-bottom: 130px;
     width: 168px;
   }
 }
@@ -1450,8 +1495,12 @@
 }
 @media (min-width: 769px) {
   #rakueco section.movie .inner ul.youtube {
+    display: -webkit-box;
+    display: -ms-flexbox;
     display: flex;
-    justify-content: space-between;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
     width: 885px;
     margin: 0 auto 55px;
   }
@@ -1479,12 +1528,12 @@
 }
 @media (max-width: 768px) {
   #rakueco section.movie .inner a.btn_youtube {
-    width: 72vw;
+    width: 74vw;
   }
 }
 @media (min-width: 769px) {
   #rakueco section.movie .inner a.btn_youtube {
-    width: 538px;
+    width: 699px;
   }
 }
 #rakueco section.movie .inner a img {
@@ -1525,18 +1574,33 @@
   }
 }
 #rakueco .fadeInDown {
+  -webkit-animation-fill-mode: both;
   animation-fill-mode: both;
+  -webkit-animation-duration: 1s;
   animation-duration: 1s;
+  -webkit-animation-name: fadeInDown;
   animation-name: fadeInDown;
   visibility: visible !important;
+}
+@-webkit-keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+  }
 }
 @keyframes fadeInDown {
   0% {
     opacity: 0;
+    -webkit-transform: translateY(20px);
     transform: translateY(20px);
   }
   100% {
     opacity: 1;
+    -webkit-transform: translateY(0);
     transform: translateY(0);
   }
 }
@@ -1577,8 +1641,12 @@
     text-align: center;
     margin: 0 auto 45px auto;
     width: 1080px;
+    display: -webkit-box;
+    display: -ms-flexbox;
     display: flex;
-    justify-content: space-between;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
   }
 }
 .bottomlink ul.brand li {
@@ -1625,8 +1693,12 @@
 }
 @media (max-width: 768px) {
   .bottomlink .sns_wrap ul.sns {
+    display: -webkit-box;
+    display: -ms-flexbox;
     display: flex;
-    justify-content: space-between;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
     margin: 0 6.6666666667vw;
   }
 }
