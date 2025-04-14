@@ -50,13 +50,17 @@
   font-weight: 400;
   width: 100%;
 }
+@media (max-width: 768px) {
+  #oishiimizu {
+    overflow-x: hidden;
+  }
+}
 #oishiimizu p {
   font-weight: 700;
   letter-spacing: 0.08em;
 }
 #oishiimizu a img {
   opacity: 1;
-  -webkit-transition: 0.5s;
   transition: 0.5s;
 }
 #oishiimizu a:hover img {
@@ -142,12 +146,8 @@
   margin: auto;
   left: 0;
   right: 0;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  justify-content: space-between;
 }
 @media (max-width: 768px) {
   #oishiimizu .mainvisual .slick-dots {
@@ -199,49 +199,54 @@
     width: 1120px;
   }
 }
-#oishiimizu section .inner a.pfas {
+@media (min-width: 769px) {
+  #oishiimizu section .inner .top_link {
+    width: 1120px;
+    margin: 0 auto;
+  }
+}
+#oishiimizu section .inner .top_link a.btn {
   color: #fff;
   display: block;
   font-weight: 700;
   margin: 0 auto;
   line-height: 1;
-  letter-spacing: 0.1em;
-  position: relative;
+  letter-spacing: 0.05em;
   text-align: center;
 }
 @media (max-width: 768px) {
-  #oishiimizu section .inner a.pfas {
+  #oishiimizu section .inner .top_link a.btn {
+    position: relative;
     border: 0.5333333333vw solid #fff;
-    border-radius: 50px;
+    border-radius: 3.7333333333vw;
     font-size: 3.2vw;
-    width: 48vw;
+    width: 65.3333333333vw;
     padding: 0.5em 0;
     left: -4vw;
   }
 }
 @media (min-width: 769px) {
-  #oishiimizu section .inner a.pfas {
+  #oishiimizu section .inner .top_link a.btn {
+    position: absolute;
     border: 4px solid #fff;
-    border-radius: 50px;
+    border-radius: 28px;
     font-size: 24px;
-    width: 365px;
+    width: 465px;
+    margin: 0;
     padding: 12px 0 14px 0;
-    -webkit-transition: 0.5s;
     transition: 0.5s;
-    left: -30px;
   }
 }
-#oishiimizu section .inner a.pfas:after {
+#oishiimizu section .inner .top_link a.btn:after {
   content: "";
   display: block;
   background-image: url(../images/pfas_arrow@2x.png);
   background-size: contain;
   position: absolute;
-  -webkit-transition: 0.5s;
   transition: 0.5s;
 }
 @media (max-width: 768px) {
-  #oishiimizu section .inner a.pfas:after {
+  #oishiimizu section .inner .top_link a.btn:after {
     width: 7.6vw;
     height: 7.6vw;
     top: -0.5vw;
@@ -249,19 +254,52 @@
   }
 }
 @media (min-width: 769px) {
-  #oishiimizu section .inner a.pfas:after {
+  #oishiimizu section .inner .top_link a.btn:after {
     width: 57px;
     height: 57px;
     right: -73px;
     top: -5px;
   }
 }
-#oishiimizu section .inner a.pfas:hover {
-  background-color: #fff;
-  color: #4D9AD6;
+@media (min-width: 769px) {
+  #oishiimizu section .inner .top_link a.btn:hover {
+    background-color: #fff;
+    color: #4D9AD6;
+  }
+  #oishiimizu section .inner .top_link a.btn:hover:after {
+    right: -83px;
+  }
 }
-#oishiimizu section .inner a.pfas:hover:after {
-  right: -83px;
+@media (min-width: 769px) {
+  #oishiimizu section .inner .top_link a.btn:nth-of-type(1) {
+    left: 0;
+    top: 24px;
+  }
+}
+#oishiimizu section .inner .top_link a.btn:nth-of-type(2) {
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  #oishiimizu section .inner .top_link a.btn:nth-of-type(2) {
+    margin-top: 9vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section .inner .top_link a.btn:nth-of-type(2) {
+    right: 0;
+    top: 0;
+    right: 68px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section .inner .top_link a.btn:nth-of-type(2):after {
+    top: 2.5vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section .inner .top_link a.btn:nth-of-type(2):after {
+    top: 20px;
+  }
 }
 #oishiimizu section .inner h2 {
   position: relative;
@@ -272,9 +310,7 @@
 }
 #oishiimizu section .inner h2 p {
   opacity: 0;
-  -webkit-transform: translate(0, 50%);
-          transform: translate(0, 50%);
-  -webkit-transition: 1s;
+  transform: translate(0, 50%);
   transition: 1s;
   text-align: left;
   margin: 0 !important;
@@ -295,19 +331,16 @@
   background-size: contain;
   position: absolute;
   opacity: 0;
-  -webkit-transition: 1.5s;
   transition: 1.5s;
 }
 @media (max-width: 768px) {
   #oishiimizu section .inner h2:after {
-    -webkit-animation: verticalSP 1s ease-in-out infinite alternate;
-            animation: verticalSP 1s ease-in-out infinite alternate;
+    animation: verticalSP 1s ease-in-out infinite alternate;
   }
 }
 @media (min-width: 769px) {
   #oishiimizu section .inner h2:after {
-    -webkit-animation: verticalPC 1s ease-in-out infinite alternate;
-            animation: verticalPC 1s ease-in-out infinite alternate;
+    animation: verticalPC 1s ease-in-out infinite alternate;
   }
 }
 @media (max-width: 768px) {
@@ -323,50 +356,25 @@
 }
 #oishiimizu section .inner h2.is-active p {
   opacity: 1;
-  -webkit-transform: translate(0, 0);
-          transform: translate(0, 0);
+  transform: translate(0, 0);
 }
 #oishiimizu section .inner h2.is-active:after {
   opacity: 1;
 }
-@-webkit-keyframes verticalSP {
-  0% {
-    -webkit-transform: translateY(-3px);
-            transform: translateY(-3px);
-  }
-  100% {
-    -webkit-transform: translateY(0px);
-            transform: translateY(0px);
-  }
-}
 @keyframes verticalSP {
   0% {
-    -webkit-transform: translateY(-3px);
-            transform: translateY(-3px);
+    transform: translateY(-3px);
   }
   100% {
-    -webkit-transform: translateY(0px);
-            transform: translateY(0px);
-  }
-}
-@-webkit-keyframes verticalPC {
-  0% {
-    -webkit-transform: translateY(-5px);
-            transform: translateY(-5px);
-  }
-  100% {
-    -webkit-transform: translateY(0px);
-            transform: translateY(0px);
+    transform: translateY(0px);
   }
 }
 @keyframes verticalPC {
   0% {
-    -webkit-transform: translateY(-5px);
-            transform: translateY(-5px);
+    transform: translateY(-5px);
   }
   100% {
-    -webkit-transform: translateY(0px);
-            transform: translateY(0px);
+    transform: translateY(0px);
   }
 }
 #oishiimizu section .drop_animation {
@@ -374,8 +382,7 @@
   overflow: hidden;
   opacity: 0;
   position: absolute;
-  -webkit-animation: drop 4s ease-in infinite forwards;
-          animation: drop 4s ease-in infinite forwards;
+  animation: drop 4s ease-in infinite forwards;
   top: 0;
 }
 #oishiimizu section .drop_animation img {
@@ -419,43 +426,20 @@
     height: 194px;
   }
 }
-@-webkit-keyframes drop {
-  0% {
-    -webkit-transform: translateY(0px);
-            transform: translateY(0px);
-    opacity: 0;
-  }
-  60% {
-    -webkit-transform: translateY(0px);
-            transform: translateY(0px);
-    opacity: 0;
-  }
-  80% {
-    opacity: 1;
-  }
-  100% {
-    -webkit-transform: translateY(100px);
-            transform: translateY(100px);
-    opacity: 0;
-  }
-}
 @keyframes drop {
   0% {
-    -webkit-transform: translateY(0px);
-            transform: translateY(0px);
+    transform: translateY(0px);
     opacity: 0;
   }
   60% {
-    -webkit-transform: translateY(0px);
-            transform: translateY(0px);
+    transform: translateY(0px);
     opacity: 0;
   }
   80% {
     opacity: 1;
   }
   100% {
-    -webkit-transform: translateY(100px);
-            transform: translateY(100px);
+    transform: translateY(100px);
     opacity: 0;
   }
 }
@@ -541,7 +525,7 @@
 }
 @media (max-width: 768px) {
   #oishiimizu section.intro .inner .inner_wrap_001 {
-    padding-top: 9vw;
+    padding-top: 13vw;
   }
 }
 @media (min-width: 769px) {
@@ -608,7 +592,7 @@
 }
 @media (max-width: 768px) {
   #oishiimizu section.intro .inner .inner_wrap_001 .badge {
-    top: 35vw;
+    top: 56vw;
     right: 11.3333333333vw;
   }
 }
@@ -628,9 +612,7 @@
   position: absolute;
   margin: auto;
   opacity: 0;
-  -webkit-transform: rotate(-50deg);
-          transform: rotate(-50deg);
-  -webkit-transition: 1s;
+  transform: rotate(-50deg);
   transition: 1s;
 }
 @media (max-width: 768px) {
@@ -638,8 +620,7 @@
     width: 23.2vw;
     top: -3.5vw;
     left: -1vw;
-    -webkit-transform-origin: 12vw 14.5vw;
-            transform-origin: 12vw 14.5vw;
+    transform-origin: 12vw 14.5vw;
   }
 }
 @media (min-width: 769px) {
@@ -647,8 +628,7 @@
     width: 246px;
     top: -38px;
     left: -12px;
-    -webkit-transform-origin: 118px 158px;
-            transform-origin: 118px 158px;
+    transform-origin: 118px 158px;
   }
 }
 #oishiimizu section.intro .inner .inner_wrap_001 .badge .copy img {
@@ -657,8 +637,7 @@
 }
 #oishiimizu section.intro .inner .inner_wrap_001 .badge.is-active .copy {
   opacity: 1;
-  -webkit-transform: rotate(0);
-          transform: rotate(0);
+  transform: rotate(0);
 }
 @media (max-width: 768px) {
   #oishiimizu section.intro .inner .inner_wrap_002 {
@@ -855,26 +834,6 @@
     top: -450px;
   }
 }
-@-webkit-keyframes arrowAnimeSP {
-  0% {
-    opacity: 0;
-  }
-  15% {
-    opacity: 0;
-    bottom: 36.9333333333vw;
-  }
-  30% {
-    opacity: 1;
-    bottom: 36.9333333333vw;
-  }
-  50% {
-    bottom: 0;
-  }
-  100% {
-    opacity: 1;
-    bottom: 0;
-  }
-}
 @keyframes arrowAnimeSP {
   0% {
     opacity: 0;
@@ -893,26 +852,6 @@
   100% {
     opacity: 1;
     bottom: 0;
-  }
-}
-@-webkit-keyframes arrowAnimePC {
-  0% {
-    opacity: 0;
-  }
-  15% {
-    opacity: 0;
-    top: -450px;
-  }
-  30% {
-    opacity: 1;
-    top: -425px;
-  }
-  50% {
-    top: 0;
-  }
-  100% {
-    opacity: 1;
-    top: 0;
   }
 }
 @keyframes arrowAnimePC {
@@ -936,25 +875,7 @@
   }
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .strata .step {
-  -webkit-animation: waterAnime 12s infinite;
-          animation: waterAnime 12s infinite;
-}
-@-webkit-keyframes waterAnime {
-  0% {
-    opacity: 0;
-  }
-  10% {
-    opacity: 1;
-  }
-  30% {
-    opacity: 1;
-  }
-  40% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 0;
-  }
+  animation: waterAnime 12s infinite;
 }
 @keyframes waterAnime {
   0% {
@@ -975,151 +896,70 @@
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .strata .step_002 {
   background-image: url(../images/animation/anime_002@2x.png);
-  -webkit-animation-delay: 1.5s;
-          animation-delay: 1.5s;
+  animation-delay: 1.5s;
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .strata .step_003 {
   background-image: url(../images/animation/anime_003@2x.png);
-  -webkit-animation-delay: 3s;
-          animation-delay: 3s;
+  animation-delay: 3s;
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .strata .step_004 {
   background-image: url(../images/animation/anime_004@2x.png);
-  -webkit-animation-delay: 4.5s;
-          animation-delay: 4.5s;
+  animation-delay: 4.5s;
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .strata .step_005 {
   background-image: url(../images/animation/anime_005@2x.png);
-  -webkit-animation-delay: 6s;
-          animation-delay: 6s;
+  animation-delay: 6s;
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .strata .step_006 {
   background-image: url(../images/animation/anime_006@2x.png);
-  -webkit-animation-delay: 7.5s;
-          animation-delay: 7.5s;
+  animation-delay: 7.5s;
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .strata .bottle img {
-  -webkit-animation: shake 12s infinite;
-          animation: shake 12s infinite;
-}
-@-webkit-keyframes shake {
-  0% {
-    -webkit-transform: rotate(5deg);
-            transform: rotate(5deg);
-    opacity: 0;
-  }
-  10% {
-    -webkit-transform: rotate(-5deg);
-            transform: rotate(-5deg);
-  }
-  20% {
-    -webkit-transform: rotate(5deg);
-            transform: rotate(5deg);
-  }
-  30% {
-    -webkit-transform: rotate(-5deg);
-            transform: rotate(-5deg);
-  }
-  40% {
-    -webkit-transform: rotate(5deg);
-            transform: rotate(5deg);
-  }
-  50% {
-    -webkit-transform: rotate(-5deg);
-            transform: rotate(-5deg);
-  }
-  60% {
-    -webkit-transform: rotate(5deg);
-            transform: rotate(5deg);
-  }
-  70% {
-    -webkit-transform: rotate(-5deg);
-            transform: rotate(-5deg);
-  }
-  75% {
-    opacity: 0;
-  }
-  80% {
-    -webkit-transform: rotateZ(5deg);
-            transform: rotateZ(5deg);
-  }
-  90% {
-    -webkit-transform: rotate(-5deg);
-            transform: rotate(-5deg);
-    opacity: 1;
-  }
-  100% {
-    opacity: 0;
-    -webkit-transform: rotateZ(5deg);
-            transform: rotateZ(5deg);
-  }
+  animation: shake 12s infinite;
 }
 @keyframes shake {
   0% {
-    -webkit-transform: rotate(5deg);
-            transform: rotate(5deg);
+    transform: rotate(5deg);
     opacity: 0;
   }
   10% {
-    -webkit-transform: rotate(-5deg);
-            transform: rotate(-5deg);
+    transform: rotate(-5deg);
   }
   20% {
-    -webkit-transform: rotate(5deg);
-            transform: rotate(5deg);
+    transform: rotate(5deg);
   }
   30% {
-    -webkit-transform: rotate(-5deg);
-            transform: rotate(-5deg);
+    transform: rotate(-5deg);
   }
   40% {
-    -webkit-transform: rotate(5deg);
-            transform: rotate(5deg);
+    transform: rotate(5deg);
   }
   50% {
-    -webkit-transform: rotate(-5deg);
-            transform: rotate(-5deg);
+    transform: rotate(-5deg);
   }
   60% {
-    -webkit-transform: rotate(5deg);
-            transform: rotate(5deg);
+    transform: rotate(5deg);
   }
   70% {
-    -webkit-transform: rotate(-5deg);
-            transform: rotate(-5deg);
+    transform: rotate(-5deg);
   }
   75% {
     opacity: 0;
   }
   80% {
-    -webkit-transform: rotateZ(5deg);
-            transform: rotateZ(5deg);
+    transform: rotateZ(5deg);
   }
   90% {
-    -webkit-transform: rotate(-5deg);
-            transform: rotate(-5deg);
+    transform: rotate(-5deg);
     opacity: 1;
   }
   100% {
     opacity: 0;
-    -webkit-transform: rotateZ(5deg);
-            transform: rotateZ(5deg);
+    transform: rotateZ(5deg);
   }
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .explanation .step {
-  -webkit-animation: textAnime 12s forwards;
-          animation: textAnime 12s forwards;
-}
-@-webkit-keyframes textAnime {
-  0% {
-    opacity: 0;
-  } /* 非表示のタイミング */
-  5% {
-    opacity: 1;
-  } /* 表示されるタイミング */
-  100% {
-    opacity: 1;
-  }
+  animation: textAnime 12s forwards;
 }
 @keyframes textAnime {
   0% {
@@ -1134,33 +974,27 @@
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .explanation .step_101 {
   background-image: url(../images/animation/anime_101@2x.png);
-  -webkit-animation-delay: 1.5s;
-          animation-delay: 1.5s;
+  animation-delay: 1.5s;
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .explanation .step_102 {
   background-image: url(../images/animation/anime_102@2x.png);
-  -webkit-animation-delay: 3s;
-          animation-delay: 3s;
+  animation-delay: 3s;
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .explanation .step_103 {
   background-image: url(../images/animation/anime_103@2x.png);
-  -webkit-animation-delay: 6s;
-          animation-delay: 6s;
+  animation-delay: 6s;
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .explanation .arrow img {
-  -webkit-animation-delay: 2s;
-          animation-delay: 2s;
+  animation-delay: 2s;
 }
 @media (max-width: 768px) {
   #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .explanation .arrow img {
-    -webkit-animation: arrowAnimeSP 12s forwards;
-            animation: arrowAnimeSP 12s forwards;
+    animation: arrowAnimeSP 12s forwards;
   }
 }
 @media (min-width: 769px) {
   #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap.is-active .explanation .arrow img {
-    -webkit-animation: arrowAnimePC 12s forwards;
-            animation: arrowAnimePC 12s forwards;
+    animation: arrowAnimePC 12s forwards;
   }
 }
 @media (max-width: 768px) {
@@ -1320,7 +1154,6 @@
   text-align: center;
   border-radius: 50px;
   line-height: 1;
-  -webkit-transition: 0.5s;
   transition: 0.5s;
 }
 @media (max-width: 768px) {
@@ -1676,8 +1509,10 @@
   #oishiimizu section.lineup .inner .lineup_container .vana_txt {
     border-radius: 20px;
     margin-top: 100px;
-    padding: 70px 65px;
-    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 50px;
+    width: 900px;
   }
 }
 @media (max-width: 768px) {
@@ -1688,7 +1523,7 @@
 }
 @media (min-width: 769px) {
   #oishiimizu section.lineup .inner .lineup_container .vana_txt h4 {
-    font-size: 25px;
+    font-size: 20px;
     line-height: 1.4;
   }
 }
@@ -1702,10 +1537,11 @@
 }
 @media (min-width: 769px) {
   #oishiimizu section.lineup .inner .lineup_container .vana_txt p {
-    font-size: 18px;
+    font-size: 14px;
     line-height: 1.5;
     margin-top: 1em;
-    width: 520px;
+    width: 420px;
+    text-align: justify;
   }
 }
 @media (max-width: 768px) {
@@ -1717,8 +1553,164 @@
 @media (min-width: 769px) {
   #oishiimizu section.lineup .inner .lineup_container .vana_txt .illust {
     position: absolute;
-    top: 70px;
-    right: 65px;
+    top: 50px;
+    right: 55px;
+    width: 345px;
+    height: auto;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link {
+    margin-top: 18.6666666667vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link {
+    margin: 135px auto 0 auto;
+    width: 900px;
+  }
+}
+#oishiimizu section.lineup .inner .shop_link h3 {
+  font-weight: 700;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link h3 {
+    font-size: 4.6666666667vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link h3 {
+    font-size: 38px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link ul {
+    margin-top: 6vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul {
+    margin-top: 60px;
+  }
+}
+#oishiimizu section.lineup .inner .shop_link ul li {
+  position: relative;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link ul li {
+    padding: 6vw 0;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li {
+    display: inline-block;
+    vertical-align: middle;
+  }
+}
+#oishiimizu section.lineup .inner .shop_link ul li a {
+  display: block;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link ul li a {
+    margin: 0 auto;
+  }
+}
+#oishiimizu section.lineup .inner .shop_link ul li a img {
+  width: 100%;
+  height: auto;
+  transition: 0.5s;
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li a:hover img {
+    opacity: 0.6;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:first-child {
+    padding: 0 55px 0 0;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:first-child a {
+    width: 34.4vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:first-child a {
+    width: 169px;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2) {
+    padding: 0 60px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2) a {
+    width: 40.2666666667vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2) a {
+    width: 201px;
+  }
+}
+#oishiimizu section.lineup .inner .shop_link ul li:nth-child(2):before, #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2):after {
+  content: "";
+  background-color: #b1d8f4;
+  display: block;
+  position: absolute;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2):before, #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2):after {
+    width: 44vw;
+    height: 1px;
+    margin: auto;
+    right: 0;
+    left: 0;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2):before, #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2):after {
+    width: 1px;
+    height: 60px;
+    top: 12px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2):before {
+    top: 0;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2):before {
+    left: 0;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2)::after {
+    bottom: 0;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(2)::after {
+    right: 0;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(3) {
+    padding: 0 0 0 60px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(3) a {
+    width: 54.9333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .shop_link ul li:nth-child(3) a {
+    width: 273px;
   }
 }
 @media (max-width: 768px) {
@@ -1734,8 +1726,7 @@
   }
 }
 #oishiimizu section.lineup .drop_002 {
-  -webkit-animation-delay: 0.8s;
-          animation-delay: 0.8s;
+  animation-delay: 0.8s;
 }
 @media (max-width: 768px) {
   #oishiimizu section.lineup .drop_002 {
@@ -1750,8 +1741,7 @@
   }
 }
 #oishiimizu section.lineup .drop_003 {
-  -webkit-animation-delay: 1.5s;
-          animation-delay: 1.5s;
+  animation-delay: 1.5s;
 }
 @media (max-width: 768px) {
   #oishiimizu section.lineup .drop_003 {
@@ -1766,8 +1756,7 @@
   }
 }
 #oishiimizu section.lineup .drop_004 {
-  -webkit-animation-delay: 0s;
-          animation-delay: 0s;
+  animation-delay: 0s;
 }
 @media (max-width: 768px) {
   #oishiimizu section.lineup .drop_004 {
@@ -1906,8 +1895,7 @@
 #oishiimizu section.point .inner .initiatives_container .initiatives_wrap .initiatives_box {
   position: relative;
   margin: 0 auto;
-  -webkit-box-sizing: border-box;
-          box-sizing: border-box;
+  box-sizing: border-box;
   background-color: #fff;
 }
 @media (max-width: 768px) {
@@ -2029,7 +2017,6 @@
   text-align: center;
   border-radius: 50px;
   line-height: 1;
-  -webkit-transition: 0.5s;
   transition: 0.5s;
 }
 @media (max-width: 768px) {
@@ -2055,12 +2042,8 @@
   color: #fff;
 }
 #oishiimizu section.point .inner .initiatives_container .initiatives_wrap .initiatives_box .text_wrap {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  justify-content: space-between;
 }
 @media (max-width: 768px) {
   #oishiimizu section.point .inner .initiatives_container .initiatives_wrap .initiatives_box .text_wrap .text_wrap_inner {
@@ -2099,8 +2082,6 @@
   height: auto;
 }
 #oishiimizu section.point .inner .initiatives_container .initiatives_wrap .slick-track {
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
 }
 #oishiimizu section.point .inner .initiatives_container .initiatives_wrap .slick-slide {
@@ -2184,8 +2165,7 @@
 }
 @media (min-width: 769px) {
   #oishiimizu section.point .drop_002 {
-    -webkit-animation-delay: 0.8s;
-            animation-delay: 0.8s;
+    animation-delay: 0.8s;
     top: 800px;
     left: 120px;
   }
@@ -2315,14 +2295,12 @@
   #oishiimizu section.cm .drop_001 {
     top: -50px;
     left: 60px;
-    -webkit-animation-delay: 0.5s;
-            animation-delay: 0.5s;
+    animation-delay: 0.5s;
   }
 }
 @media (max-width: 768px) {
   #oishiimizu section.cm .drop_002 {
-    -webkit-animation-delay: 0.75s;
-            animation-delay: 0.75s;
+    animation-delay: 0.75s;
     top: -5vw;
     right: 10vw;
   }
@@ -2379,12 +2357,8 @@
 }
 @media (min-width: 769px) {
   #oishiimizu section.links .inner ul.brand {
-    display: -webkit-box;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: justify;
-        -ms-flex-pack: justify;
-            justify-content: space-between;
+    justify-content: space-between;
     width: 830px;
   }
 }
@@ -2456,12 +2430,8 @@
 #oishiimizu section.links .inner .sns_wrap ul.sns {
   text-align: center;
   margin: 0 auto;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-      -ms-flex-pack: justify;
-          justify-content: space-between;
+  justify-content: space-between;
 }
 @media (max-width: 768px) {
   #oishiimizu section.links .inner .sns_wrap ul.sns {
@@ -2492,9 +2462,235 @@
   width: 100%;
   height: auto;
 }
+#oishiimizu section.lemon {
+  background-position: center;
+  background-repeat: no-repeat;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon {
+    background-image: url(../images/lemon_mv_sp.png);
+    background-size: 100vw auto;
+    background-position: center top;
+    margin-top: -12vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon {
+    background-image: url(../images/lemon_mv.png);
+    background-size: auto 1701px;
+    margin-top: -88px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner {
+    height: 267.4666666667vw;
+    padding-top: 12vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner {
+    height: 1701px;
+    padding-top: 250px;
+  }
+}
+#oishiimizu section.lemon .inner h2 {
+  color: #1c4295;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner h2 {
+    padding-top: 20vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner h2 {
+    margin-bottom: 250px;
+  }
+}
+#oishiimizu section.lemon .inner h2 p {
+  text-align: center;
+}
+#oishiimizu section.lemon .inner h2:after {
+  background-image: url(../images/h_bline_007@2x.png);
+  margin: auto;
+  left: 0;
+  right: 0;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner h2:after {
+    bottom: -7vw;
+    width: 65.4666666667vw;
+    height: 4.5333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner h2:after {
+    left: 70px;
+    bottom: -55px;
+    width: 679px;
+    height: 47px;
+  }
+}
+#oishiimizu section.lemon .inner .copy {
+  position: absolute;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner .copy.new {
+    width: 17.8666666667vw;
+    height: auto;
+    top: 72vw;
+    left: 13vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner .copy.new {
+    width: 151px;
+    height: auto;
+    top: 467px;
+    left: 330px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner .copy.copy_001 {
+    top: 117vw;
+    left: 14.8vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner .copy.copy_001 {
+    top: 636px;
+    left: 70px;
+  }
+}
+#oishiimizu section.lemon .inner .copy.copy_001 img {
+  height: auto;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner .copy.copy_001 img {
+    width: 8.9333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner .copy.copy_001 img {
+    width: 86px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner .copy.copy_002 {
+    top: 60vw;
+    left: 73.3333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner .copy.copy_002 {
+    top: 630px;
+    left: 657px;
+  }
+}
+#oishiimizu section.lemon .inner .copy.copy_002 img {
+  height: auto;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner .copy.copy_002 img {
+    width: 14.6666666667vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner .copy.copy_002 img {
+    width: 432px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner .copy.copy_003 {
+    top: 187vw;
+    left: 22.5vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner .copy.copy_003 {
+    top: 865px;
+    left: 657px;
+  }
+}
+#oishiimizu section.lemon .inner .copy.copy_003 img {
+  height: auto;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner .copy.copy_003 img {
+    width: 60.5333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner .copy.copy_003 img {
+    width: 451px;
+  }
+}
+#oishiimizu section.lemon .inner a.btn {
+  color: #1c4295;
+  display: block;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1;
+  position: absolute;
+  margin: auto;
+  left: 0;
+  right: 0;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner a.btn {
+    border: 2px solid #1c4295;
+    border-radius: 50px;
+    width: 37.3333333333vw;
+    font-size: 3.2vw;
+    top: 235vw;
+    padding: 0.6em 0;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner a.btn {
+    border: 3px solid #1c4295;
+    border-radius: 50px;
+    width: 275px;
+    font-size: 24px;
+    padding: 0.7em 0;
+    top: 1395px;
+    transition: 0.5s;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner a.btn:hover {
+    background-color: #1c4295;
+    color: #fff;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .drop_001 {
+    top: -10vw;
+    left: 10vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .drop_001 {
+    top: -20px;
+    left: 30px;
+  }
+}
+#oishiimizu section.lemon .drop_002 {
+  animation-delay: 0.8s;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .drop_002 {
+    top: 0;
+    right: 10vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .drop_002 {
+    top: -30px;
+    right: 30px;
+  }
+}
 #oishiimizu .fade-in {
   opacity: 0;
-  -webkit-transition: 1s;
   transition: 1s;
 }
 #oishiimizu .fade-in.is-active {

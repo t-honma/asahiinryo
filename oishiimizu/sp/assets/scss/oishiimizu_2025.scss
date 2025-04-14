@@ -27,6 +27,9 @@
 	font-family: YakuHanJP, "Zen Kaku Gothic New", serif;
 	font-weight: 400;
 	width: 100%;
+	@include sp{
+		overflow-x: hidden;
+	}
 
 	p{
 		font-weight: 700;
@@ -159,61 +162,102 @@
 			@include pc{
 				width: 1120px;
 			}
-
-			a.pfas{
-				color:#fff;
-				display: block;
-				font-weight: 700;
-				margin: 0 auto;
-				line-height: 1;
-				letter-spacing: 0.1em;
-				position: relative;
-				text-align: center;
-				@include sp{
-					border:get_vw(4) solid #fff;
-					border-radius: 50px;
-					font-size: get_vw(24);
-					width: get_vw(360);
-					padding:0.5em 0;
-					left: -4vw;
-				}
+			.top_link{
 				@include pc{
-					border:4px solid #fff;
-					border-radius: 50px;
-					font-size: 24px;
-					width: 365px;
-					padding: 12px 0 14px 0;
-					transition: 0.5s;
-					left: -30px;
+					// display: flex;
+					// justify-content: space-between;
+					width: 1120px;
+					margin: 0 auto;
 				}
-				&:after{
-					content:"";
+				a.btn{
+					color:#fff;
 					display: block;
-					background-image: url(../images/pfas_arrow@2x.png);
-					background-size: contain;
-					position: absolute;
-					transition: 0.5s;
+					font-weight: 700;
+					margin: 0 auto;
+					line-height: 1;
+					letter-spacing: 0.05em;
+					text-align: center;
 					@include sp{
-						width: get_vw(57);
-						height: get_vw(57);
-						top: -0.5vw;
-        				right: -10vw;
+						position: relative;
+						border:get_vw(4) solid #fff;
+						border-radius: get_vw(28);
+						font-size: get_vw(24);
+						width: get_vw(490);
+						padding:0.5em 0;
+						left: -4vw;
 					}
 					@include pc{
-						width: 57px;
-						height: 57px;
-						right: -73px;
-						top: -5px;
+						position: absolute;
+						border:4px solid #fff;
+						border-radius: 28px;
+						font-size: 24px;
+						width: 465px;
+						margin:0;
+						padding: 12px 0 14px 0;
+						transition: 0.5s;
+						
+					}
+					&:after{
+						content:"";
+						display: block;
+						background-image: url(../images/pfas_arrow@2x.png);
+						background-size: contain;
+						position: absolute;
+						transition: 0.5s;
+						@include sp{
+							width: get_vw(57);
+							height: get_vw(57);
+							top: -0.5vw;
+							right: -10vw;
+						}
+						@include pc{
+							width: 57px;
+							height: 57px;
+							right: -73px;
+							top: -5px;
+
+						}
+					}
+					&:hover{
+						@include pc{
+							background-color: #fff;
+							color:#4D9AD6;
+							&:after{
+								right: -83px;
+							}
+						}
+					}
+					&:nth-of-type(1){
+						@include pc{
+							left: 0;
+							top: 24px;
+						}
 
 					}
-				}
-				&:hover{
-					background-color: #fff;
-					color:#4D9AD6;
-					&:after{
-						right: -83px;
+					&:nth-of-type(2){
+						line-height: 1.5;
+						@include sp{
+							margin-top: 9vw;
+						}
+						@include pc{
+							right:0;
+							top: 0;
+							right:68px;
+						}
+						&:after{
+							@include sp{
+								top: 2.5vw;
+							}
+							@include pc{
+								top: 20px;
+							}
+						}
 					}
 				}
+			}
+
+			a.pfas{
+				
 			}
 			h2{
 				position: relative;
@@ -415,7 +459,7 @@
 				}
 				.inner_wrap_001{
 					@include sp{
-						padding-top: 9.0vw;
+						padding-top: 13vw;
 					}
 					@include pc{
 						margin-left: 80px;
@@ -467,7 +511,7 @@
 					.badge{
 						position: absolute;
 						@include sp{
-							top: 35vw;
+							top: 56vw;
 							right: get_vw(85);
 						}
 						@include pc{
@@ -1323,8 +1367,10 @@
 						@include pc{
 							border-radius: 20px;
 							margin-top: 100px;
-							padding:70px 65px;
-							width:100%;
+							margin-left: auto;
+							margin-right: auto;
+							padding:50px;
+							width:900px;
 						}
 						h4{
 							@include sp{
@@ -1332,7 +1378,7 @@
 								line-height: 1.4;
 							}
 							@include pc{
-								font-size: 25px;
+								font-size: 20px;
 								line-height: 1.4;
 							}
 						}
@@ -1344,10 +1390,11 @@
 								text-align: justify;
 							}
 							@include pc{
-								font-size: 18px;
+								font-size: 14px;
 								line-height: 1.5;
 								margin-top: 1em;
-								width: 520px;
+								width: 420px;
+								text-align: justify;
 							}
 						}
 						.illust{
@@ -1357,8 +1404,141 @@
 							}
 							@include pc{
 								position: absolute;
-								top:70px;
-								right: 65px;
+								top:50px;
+								right: 55px;
+								width: 345px;
+								height: auto;
+							}
+						}
+					}
+				}
+				.shop_link{
+					@include sp{
+						margin-top: get_vw(140);
+					}
+					@include pc{
+						margin: 135px auto 0 auto;
+						width: 900px;
+					}
+					h3{
+						font-weight: 700;
+						text-align: center;
+						@include sp{
+							font-size: get_vw(35);
+						}
+						@include pc{
+							font-size: 38px;
+						}
+					}
+					ul{
+						@include sp{
+							margin-top: get_vw(45);
+						}
+						@include pc{
+							margin-top: 60px;
+						}
+						li{
+							position: relative;
+							@include sp{
+								padding: get_vw(45) 0;
+							}
+							@include pc{
+								display: inline-block;
+								vertical-align: middle;
+							}
+							a{
+								display: block;
+								@include sp{
+									margin: 0 auto;
+								}
+								img{
+									width: 100%;
+									height: auto;
+									transition: 0.5s;
+								}
+								&:hover{
+									@include pc{
+										img{
+											opacity: 0.6;
+										}
+									}
+								}
+							}
+							&:first-child{
+								@include pc{
+									padding: 0 55px 0 0;
+								}
+								a{
+									@include sp{
+										width: get_vw(258);
+									}
+									@include pc{
+										width: 169px;
+									}
+								}
+							}
+							&:nth-child(2){
+								@include pc{
+									padding: 0 60px;
+									// border-left: 1px solid #000;
+									// border-right: 1px solid #000;
+								}
+								a{
+									@include sp{
+										width: get_vw(302);
+									}
+									@include pc{
+										width: 201px;
+									}
+								}
+								&:before,
+								&:after{
+									content: "";
+									background-color: #b1d8f4;
+									display: block;
+									position: absolute;
+									@include sp{
+										width: get_vw(330);
+										height: 1px;
+										margin: auto;
+										right: 0;
+										left: 0;
+									}
+									@include pc{
+										width: 1px;
+										height: 60px;
+										top: 12px;
+									}
+								}
+								&:before{
+									@include sp{
+										top: 0;
+									}
+									@include pc{
+										left: 0;
+									}
+								}
+								&::after{
+									@include sp{
+										bottom: 0;
+									}
+									@include pc{
+										right: 0;
+									}
+								}
+							}
+							&:nth-child(3){
+								@include pc{
+									padding: 0 0 0 60px;
+								}
+								a{
+									@include sp{
+										width: get_vw(412);
+									}
+									@include pc{
+										width: 273px;
+									}
+								}
 							}
 						}
 					}
@@ -1978,6 +2158,192 @@
 							}
 						}
 					}
+				}
+			}
+		}
+		&.lemon{
+			background-position: center;
+			background-repeat: no-repeat;
+			@include sp{
+				background-image: url(../images/lemon_mv_sp.png);
+				background-size: get_vw(750) auto;
+				background-position: center top;
+				margin-top: -12vw;
+			}
+			@include pc{
+				background-image: url(../images/lemon_mv.png);
+				background-size: auto 1701px;
+				margin-top: -88px;
+			}
+			.inner{
+				@include sp{
+					height: get_vw(2006);
+					padding-top: 12vw;
+				}
+				@include pc{
+					height: 1701px;
+					padding-top: 250px;
+				}
+				h2{
+					color: $blueColor;
+					@include sp{
+						padding-top: get_vw(150);
+					}
+					@include pc{
+						margin-bottom: 250px;
+					}
+
+					p{
+						text-align: center;
+					}
+					&:after{
+						background-image: url(../images/h_bline_007@2x.png);
+						margin:auto;
+						left:0;
+						right: 0;
+						@include sp{
+							bottom:-7vw;
+							width: get_vw(491);
+							height: get_vw(34);
+						}
+						@include pc{
+							left: 70px;
+							bottom:-55px;
+							width: 679px;
+							height: 47px;
+						}
+					}
+				}
+
+				.copy{
+					position: absolute;
+					&.new{
+						@include sp{
+							width: get_vw(134);
+							height: auto;
+							top: 72vw;
+							left: 13vw;
+						}
+						@include pc{
+							width: 151px;
+							height: auto;
+							top: 467px;
+							left: 330px;
+						}
+					}
+					&.copy_001{
+						@include sp{
+							top: 117vw;
+							left: get_vw(111);
+						}
+						@include pc{
+							top: 636px;
+							left : 70px;
+						}
+						img{
+							height: auto;
+							@include sp{
+								width: get_vw(67);
+							}
+							@include pc{
+								width: 86px;
+							}
+						}
+					}
+					&.copy_002{
+						@include sp{
+							top: get_vw(450);
+							left: get_vw(550);
+						}
+						@include pc{
+							top: 630px;
+							left : 657px;
+						}
+						img{
+							height: auto;
+							@include sp{
+								width: get_vw(110);
+							}
+							@include pc{
+								width: 432px;
+							}
+						}
+					}
+					&.copy_003{
+						@include sp{
+							top: 187vw;
+							left: 22.5vw;
+						}
+						@include pc{
+							top: 865px;
+							left : 657px;
+						}
+						img{
+							height: auto;
+							@include sp{
+								width: get_vw(454);
+							}
+							@include pc{
+								width: 451px;
+							}
+						}
+					}
+				}
+
+				a.btn{
+					color: $blueColor;
+					display: block;
+					font-weight: 700;
+					text-align: center;
+					line-height: 1;
+					position: absolute;
+					margin: auto;
+					left: 0;
+					right: 0;
+					@include sp{
+						border: 2px solid $blueColor;
+						border-radius: 50px;
+						width: get_vw(280);
+						font-size: 3.2vw;
+						top: 235vw;
+						padding: 0.6em 0;
+					}
+					@include pc{
+						border: 3px solid $blueColor;
+						border-radius: 50px;
+						width: 275px;
+						font-size: 24px;
+						padding: 0.7em 0;
+						top: 1395px;
+						transition: 0.5s;
+					}
+					&:hover{
+						@include pc{
+							background-color: $blueColor;
+							color: #fff;
+						}
+					}
+				}
+			}
+			.drop_001{
+				@include sp{
+					top:-10vw;
+					left:get_vw(75);
+				}
+				@include pc{
+					top: -20px;
+					left: 30px;
+				}
+			}
+			.drop_002{
+				animation-delay: 0.8s;
+				@include sp{
+					top:0;
+					right:get_vw(75);
+				}
+				@include pc{
+					top: -30px;
+					right: 30px;
 				}
 			}
 		}
