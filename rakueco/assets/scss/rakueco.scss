@@ -308,6 +308,19 @@
                         width: 51px;
                     }
                 }
+                &.bottle_008{
+                    @include sp{
+                        width: 13vw;
+                        top: 166vw;
+                        right: 11vw;
+                    }
+                    @include pc{
+                        width: 90px;
+                        top: 613px;
+                        left: 768px;
+                        z-index: 2;
+                    }
+                }
             }
         }
         &:after{
@@ -626,7 +639,7 @@
                         }
                         @include pc{
                             margin-top: 36px;
-                            width: 336px;
+                            width: 335px;
                         }
                     }
                 }
@@ -700,6 +713,7 @@
 
                         }
                         &.mizu{
+                            @include pc{}
                             .lineup_wrap{
                                 @include sp{
                                     background-image: url(../images/frame_xlarge_sp.png);
@@ -741,6 +755,10 @@
                             }
                         }
                         &.juroku{
+                            @include pc{
+                                width: 414px;
+                                margin-left: -430px;
+                            }
                             .lineup_wrap{
                                 @include pc{
                                     background-image: url(../images/frame_small_sp.png);
@@ -916,6 +934,10 @@
                             }
                         }
                         &.sou{
+                            @include pc{
+                                width: 414px;
+                                margin-left: -430px;
+                            }
                             .lineup_wrap{
                                 @include pc{
                                     background-image: url(../images/frame_small_sp.png);
@@ -1014,10 +1036,8 @@
                                     background-image: url(../images/frame_small_sp.png);
                                     width: 414px;
                                     height: 242px;
-                                    position: absolute;
-                                    right: 0;
-                                    top: 1330px;
                                 }
+                                
                                 .logo{
                                     @include sp{
                                         width: get_vw(170);
@@ -1047,6 +1067,9 @@
                                     background-image: url(../images/frame_small_sp.png);
                                     width: 414px;
                                     height: 242px;
+                                    position: absolute;
+                                    right: 0;
+                                    top: 1330px;
                                 }
                                 .logo{
                                     @include sp{
@@ -1100,6 +1123,85 @@
                                     @include pc{
                                         margin-left: 190px;
                                         width: auto;
+                                    }
+                                }
+                            }
+                        }
+                        &.oolong{
+                            .lineup_wrap{
+                                @include pc{
+                                    background-image: url(../images/frame_small_sp.png);
+                                    width: 414px;
+                                    height: 242px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(175);
+                                        top: get_vw(91);
+                                        left: get_vw(30);
+                                    }
+                                    @include pc{
+                                        width: 144px;
+                                        left: 30px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(219);
+                                        padding-top: 3vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 190px;
+                                        width: auto;
+                                    }
+                                    li{
+                                        img{
+                                            @include pc{
+                                                position: relative;
+                                                top: -5px;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        &.houji{
+                            .lineup_wrap{
+                                @include pc{
+                                    background-image: url(../images/frame_small_sp.png);
+                                    width: 414px;
+                                    height: 242px;
+                                    position: absolute;
+                                    right: 0;
+                                    top: 1602px;
+                                }
+                                .logo{
+                                    @include sp{
+                                        width: get_vw(175);
+                                        top: get_vw(91);
+                                        left: get_vw(30);
+                                    }
+                                    @include pc{
+                                        width: 155px;
+                                        left: 21px;
+                                    }
+                                }
+                                ul{
+                                    @include sp{
+                                        margin-left: get_vw(219);
+                                        padding-top: 3vw;
+                                    }
+                                    @include pc{
+                                        margin-left: 190px;
+                                        width: auto;
+                                    }
+                                    li{
+                                        img{
+                                            @include pc{
+                                                position: relative;
+                                                top: -5px;
+                                            }
+                                        }
                                     }
                                 }
                             }
