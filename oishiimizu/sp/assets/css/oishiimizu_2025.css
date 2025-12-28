@@ -63,8 +63,10 @@
   opacity: 1;
   transition: 0.5s;
 }
-#oishiimizu a:hover img {
-  opacity: 0.8;
+@media (min-width: 769px) {
+  #oishiimizu a:hover img {
+    opacity: 0.8;
+  }
 }
 @media (max-width: 768px) {
   #oishiimizu .mainvisual {
@@ -264,7 +266,7 @@
 @media (min-width: 769px) {
   #oishiimizu section .inner .top_link a.btn:hover {
     background-color: #fff;
-    color: #4D9AD6;
+    color: #4d9ad6;
   }
   #oishiimizu section .inner .top_link a.btn:hover:after {
     right: -83px;
@@ -1150,6 +1152,7 @@
 }
 #oishiimizu section.lineup .inner .lineup_container .lineup_wrap a {
   display: block;
+  color: #1c4295;
   font-weight: 700;
   text-align: center;
   border-radius: 50px;
@@ -1174,9 +1177,11 @@
     width: 185px;
   }
 }
-#oishiimizu section.lineup .inner .lineup_container .lineup_wrap a:hover {
-  background-color: #1c4295;
-  color: #fff;
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap a:hover {
+    background-color: #1c4295;
+    color: #fff;
+  }
 }
 @media (max-width: 768px) {
   #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.fuji {
@@ -1463,7 +1468,7 @@
   }
 }
 #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.tyoukihozon_sp {
-  margin-top: 25.3333333333vw;
+  margin-top: 18vw;
 }
 #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.tyoukihozon_sp ul {
   text-align: center;
@@ -1471,6 +1476,69 @@
 #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.tyoukihozon_sp ul li .size500 {
   width: 14.9333333333vw;
   height: auto;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu {
+    margin-top: 28vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu {
+    margin-top: 190px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu h3 {
+    width: 65.8666666667vw;
+    margin-bottom: 7.3333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu h3 {
+    width: 316px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu ul {
+    margin: 0 auto;
+    width: 85.3333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu ul {
+    margin: 0 auto;
+    width: 410px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu ul li:last-child {
+    margin-left: 3vw;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu ul li .size475 {
+    width: 15.7333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu ul li .size475 {
+    width: 94px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu ul li .size275 {
+    width: 14.1333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu ul li .size275 {
+    width: 86px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lineup .inner .lineup_container .lineup_wrap.sayu ul a {
+    width: 38.6666666667vw;
+  }
 }
 #oishiimizu section.lineup .inner .lineup_container a.link_labelless {
   display: block;
@@ -2037,9 +2105,11 @@
     width: 230px;
   }
 }
-#oishiimizu section.point .inner .initiatives_container .initiatives_wrap .initiatives_box a:hover {
-  background-color: #1c4295;
-  color: #fff;
+@media (min-width: 769px) {
+  #oishiimizu section.point .inner .initiatives_container .initiatives_wrap .initiatives_box a:hover {
+    background-color: #1c4295;
+    color: #fff;
+  }
 }
 #oishiimizu section.point .inner .initiatives_container .initiatives_wrap .initiatives_box .text_wrap {
   display: flex;
@@ -2115,6 +2185,8 @@
     width: 27px;
     height: 50px;
   }
+}
+@media (min-width: 769px) and (min-width: 769px) {
   #oishiimizu section.point .inner .initiatives_container .initiatives_wrap .slick-prev:hover,
   #oishiimizu section.point .inner .initiatives_container .initiatives_wrap .slick-next:hover {
     cursor: pointer;
@@ -2477,19 +2549,19 @@
 @media (min-width: 769px) {
   #oishiimizu section.lemon {
     background-image: url(../images/lemon_mv.png);
-    background-size: auto 1701px;
+    background-size: 2000px auto;
     margin-top: -88px;
   }
 }
 @media (max-width: 768px) {
   #oishiimizu section.lemon .inner {
-    height: 267.4666666667vw;
+    height: 281vw;
     padding-top: 12vw;
   }
 }
 @media (min-width: 769px) {
   #oishiimizu section.lemon .inner {
-    height: 1701px;
+    height: 1470px;
     padding-top: 250px;
   }
 }
@@ -2557,7 +2629,7 @@
 }
 @media (min-width: 769px) {
   #oishiimizu section.lemon .inner .copy.copy_001 {
-    top: 636px;
+    top: 393px;
     left: 70px;
   }
 }
@@ -2582,7 +2654,7 @@
 }
 @media (min-width: 769px) {
   #oishiimizu section.lemon .inner .copy.copy_002 {
-    top: 630px;
+    top: 387px;
     left: 657px;
   }
 }
@@ -2607,7 +2679,7 @@
 }
 @media (min-width: 769px) {
   #oishiimizu section.lemon .inner .copy.copy_003 {
-    top: 865px;
+    top: 622px;
     left: 657px;
   }
 }
@@ -2622,6 +2694,29 @@
 @media (min-width: 769px) {
   #oishiimizu section.lemon .inner .copy.copy_003 img {
     width: 451px;
+  }
+}
+#oishiimizu section.lemon .inner .text {
+  position: absolute;
+}
+#oishiimizu section.lemon .inner .text img {
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.lemon .inner .text.text_001 {
+    width: 16.5333333333vw;
+    top: 234vw;
+    left: 0;
+    right: 0;
+    margin: auto;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.lemon .inner .text.text_001 {
+    width: 110px;
+    top: 992px;
+    left: 807px;
   }
 }
 #oishiimizu section.lemon .inner a.btn {
@@ -2641,7 +2736,7 @@
     border-radius: 50px;
     width: 37.3333333333vw;
     font-size: 3.2vw;
-    top: 235vw;
+    top: 249vw;
     padding: 0.6em 0;
   }
 }
@@ -2652,7 +2747,7 @@
     width: 275px;
     font-size: 24px;
     padding: 0.7em 0;
-    top: 1395px;
+    top: 1150px;
     transition: 0.5s;
   }
 }
@@ -2687,6 +2782,116 @@
   #oishiimizu section.lemon .drop_002 {
     top: -30px;
     right: 30px;
+  }
+}
+#oishiimizu section.sayu {
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.sayu {
+    background-image: url(../images/sayu_bg_sp.png);
+    background-size: 100vw auto;
+    margin-top: -12vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.sayu {
+    background-image: url(../images/sayu_bg.png);
+    background-size: 2000px auto;
+    width: 100%;
+    margin-top: -90px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.sayu .inner {
+    width: 100%;
+    padding: 40vw 0 30vw 0;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.sayu .inner {
+    width: 1120px;
+    height: 1295px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.sayu .inner p {
+    position: relative;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.sayu .inner p {
+    position: absolute;
+  }
+}
+#oishiimizu section.sayu .inner p img {
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.sayu .inner p.title {
+    width: 65.4666666667vw;
+    margin-left: 30vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.sayu .inner p.title {
+    width: 379px;
+    left: 610px;
+    top: 252px;
+  }
+}
+@media (max-width: 768px) {
+  #oishiimizu section.sayu .inner p.label {
+    width: 73vw;
+    margin: 6vw auto 0 auto;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.sayu .inner p.label {
+    width: 516px;
+    top: 430px;
+    left: 50px;
+  }
+}
+#oishiimizu section.sayu .inner a.btn {
+  background-color: #fff;
+  color: #c1551e;
+  display: block;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1;
+  margin: auto;
+  left: 0;
+  right: 0;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.sayu .inner a.btn {
+    border: 2px solid #c1551e;
+    border-radius: 50px;
+    width: 37.3333333333vw;
+    font-size: 3.2vw;
+    margin-top: 9vw;
+    padding: 0.6em 0;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.sayu .inner a.btn {
+    position: absolute;
+    border: 3px solid #c1551e;
+    border-radius: 50px;
+    width: 275px;
+    font-size: 24px;
+    padding: 0.7em 0;
+    top: 994px;
+    transition: 0.5s;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.sayu .inner a.btn:hover {
+    background-color: #c1551e;
+    color: #fff;
   }
 }
 #oishiimizu .fade-in {
