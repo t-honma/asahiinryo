@@ -80,30 +80,6 @@
                 background-image: url(../images/mv_001@2x.jpg);
             }
         }
-        .mv_002 {
-            @include sp {
-                background-image: url(../images/mv_002_sp.jpg);
-            }
-            @include pc {
-                background-image: url(../images/mv_002@2x.jpg);
-            }
-        }
-        .mv_003 {
-            @include sp {
-                background-image: url(../images/mv_003_sp.jpg);
-            }
-            @include pc {
-                background-image: url(../images/mv_003@2x.jpg);
-            }
-        }
-        .mv_004 {
-            @include sp {
-                background-image: url(../images/mv_004_sp.jpg);
-            }
-            @include pc {
-                background-image: url(../images/mv_004@2x.jpg);
-            }
-        }
 
         .slick-slide {
             overflow: hidden;
@@ -1995,7 +1971,7 @@
             color: $blueColor;
             @include sp {
                 margin-top: get_vw(-45);
-                padding: 0 0 29vw 0;
+                padding: 0 0 43vw 0;
             }
             @include pc {
                 padding: 215px 0 0 0;
@@ -2029,7 +2005,7 @@
                         padding-top: get_vw(150);
                     }
                     @include pc {
-                        margin-bottom: 145px;
+                        margin-bottom: 220px;
                     }
 
                     p {
@@ -2062,6 +2038,17 @@
                         font-size: 25px;
                         line-height: 1;
                         margin-bottom: 100px;
+                    }
+                }
+                .cs {
+                    font-weight: 700;
+                    letter-spacing: 0.2em;
+                    @include sp {
+                        font-size: get_vw(51);
+                        margin-top: get_vw(360);
+                    }
+                    @include pc {
+                        font-size: 50px;
                     }
                 }
                 a.movie {
@@ -2117,7 +2104,7 @@
             @include pc {
                 background-image: url(../images/bg_001_pc@2x.png);
                 background-position: center top;
-                margin-top: 110px;
+                margin-top: 250px;
                 padding: 245px 0 125px 0;
                 text-align: center;
             }

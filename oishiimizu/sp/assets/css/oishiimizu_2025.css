@@ -108,36 +108,6 @@
     background-image: url(../images/mv_001@2x.jpg);
   }
 }
-@media (max-width: 768px) {
-  #oishiimizu .mainvisual .mv_002 {
-    background-image: url(../images/mv_002_sp.jpg);
-  }
-}
-@media (min-width: 769px) {
-  #oishiimizu .mainvisual .mv_002 {
-    background-image: url(../images/mv_002@2x.jpg);
-  }
-}
-@media (max-width: 768px) {
-  #oishiimizu .mainvisual .mv_003 {
-    background-image: url(../images/mv_003_sp.jpg);
-  }
-}
-@media (min-width: 769px) {
-  #oishiimizu .mainvisual .mv_003 {
-    background-image: url(../images/mv_003@2x.jpg);
-  }
-}
-@media (max-width: 768px) {
-  #oishiimizu .mainvisual .mv_004 {
-    background-image: url(../images/mv_004_sp.jpg);
-  }
-}
-@media (min-width: 769px) {
-  #oishiimizu .mainvisual .mv_004 {
-    background-image: url(../images/mv_004@2x.jpg);
-  }
-}
 #oishiimizu .mainvisual .slick-slide {
   overflow: hidden;
   width: 100%;
@@ -725,10 +695,6 @@
   background-image: url(../images/animation/anime_001@2x.png);
   background-repeat: no-repeat;
   background-size: contain;
-  /*.step_001{
-  	background-image: url(../images/animation/anime_001@2x.png);
-  	animation-delay: 0s;
-  }*/
 }
 @media (max-width: 768px) {
   #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap .strata {
@@ -749,6 +715,12 @@
   background-size: contain;
   position: absolute;
   opacity: 0; /* 初期状態で透明に */
+}
+#oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap .strata {
+  /*.step_001{
+  	background-image: url(../images/animation/anime_001@2x.png);
+  	animation-delay: 0s;
+  }*/
 }
 #oishiimizu section.intro .inner .inner_wrap_002 .animation_wrap .strata .bottle {
   position: absolute;
@@ -2249,7 +2221,7 @@
 @media (max-width: 768px) {
   #oishiimizu section.cm {
     margin-top: -6vw;
-    padding: 0 0 29vw 0;
+    padding: 0 0 43vw 0;
   }
 }
 @media (min-width: 769px) {
@@ -2293,7 +2265,7 @@
 }
 @media (min-width: 769px) {
   #oishiimizu section.cm .inner h2 {
-    margin-bottom: 145px;
+    margin-bottom: 220px;
   }
 }
 #oishiimizu section.cm .inner h2 p {
@@ -2333,6 +2305,21 @@
     font-size: 25px;
     line-height: 1;
     margin-bottom: 100px;
+  }
+}
+#oishiimizu section.cm .inner .cs {
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+@media (max-width: 768px) {
+  #oishiimizu section.cm .inner .cs {
+    font-size: 6.8vw;
+    margin-top: 48vw;
+  }
+}
+@media (min-width: 769px) {
+  #oishiimizu section.cm .inner .cs {
+    font-size: 50px;
   }
 }
 #oishiimizu section.cm .inner a.movie {
@@ -2398,7 +2385,7 @@
   #oishiimizu section.links {
     background-image: url(../images/bg_001_pc@2x.png);
     background-position: center top;
-    margin-top: 110px;
+    margin-top: 250px;
     padding: 245px 0 125px 0;
     text-align: center;
   }
