@@ -18,7 +18,7 @@
 	<meta property="og:description"
 	content="「アサヒおいしい水 天然水」オフィシャルサイト。おいしさのワケは深い地層でゆーっくりろ過されているから。いい日、いい水。">
 	<meta property="og:url" content="https://www.asahiinryo.co.jp/oishiimizu/sp/">
-	<meta property="og:image" content="https://www.asahiinryo.co.jp/oishiimizu/sp/assets/images/25mw_ogp.jpg">
+	<meta property="og:image" content="https://www.asahiinryo.co.jp/oishiimizu/sp/assets/images/26mw_ogp.jpg">
 	<meta property="og:site_name" content="アサヒ飲料">
 	<meta property="fb:app_id" content="319215734808985">
 	<!-- ============================ SNS OGP end ============================ -->
@@ -35,7 +35,7 @@
 <!-- 追加CSS-->
 <link rel="stylesheet" href="assets/css/reset.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/yakuhanjp@4.1.1/dist/css/yakuhanjp.css">
-<link rel="stylesheet" href="assets/css/slick.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 <link rel="stylesheet" href="assets/css/oishiimizu_2025.css">
 
 
@@ -59,19 +59,371 @@
 	<!-- loading -->
 	<div id="loader-bg">
 		<div id="loader">Now Loading</div>
-	  </div>
-
+	</div>
 
 	<div id="oishiimizu">
-
-		<div class="mainvisual">
-			<div class="mv_001"></div>
+		<div class="fixed_logo_wrap">
+			<a href="#oishiimizu"><img src="assets/images/fixed_logo@2x.jpg" alt="アサヒおいしい水" loading="lazy"></a>
 		</div>
-		<!--# <div class="mainvisual mv_slider">
-			<div class="mv_001"></div>
-		</div> #-->
+		<div class="container">
 
-		<section class="intro">
+		<div class="mainvisual mv_slider swiper">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide mv_002">
+					<picture>
+						<source media="(max-width: 768px)" srcset="assets/images/mv_102_sp.jpg" />
+						<source media="(min-width: 769px)" srcset="assets/images/mv_102@2x.png" />
+						<img src="assets/images/mv_102@2x.png" alt="ラクにはがせる。ラクに暮らせる。シンプルecoラベル">
+					</picture>
+				</div>
+				<div class="swiper-slide mv_001">
+					<picture>
+						<source media="(max-width: 768px)" srcset="assets/images/mv_101_sp.jpg" />
+						<source media="(min-width: 769px)" srcset="assets/images/mv_101@2x.jpg" />
+						<img src="assets/images/mv_101@2x.jpg" alt="おいしいのは、地層でゆーっくりろ過されたから。">
+					</picture>
+				</div>
+				<div class="swiper-slide mv_003">
+					<picture>
+						<source media="(max-width: 768px)" srcset="assets/images/mv_103_new_sp.jpg" />
+						<source media="(min-width: 769px)" srcset="assets/images/mv_103_new@2x.jpg" />
+						<img src="assets/images/mv_103_new@2x.jpg" alt="スイスイ飲める、レモンスイー">
+					</picture>
+				</div>
+				<!--# NEWなし <div class="swiper-slide mv_003">
+					<picture>
+						<source media="(max-width: 768px)" srcset="assets/images/mv_103_sp.jpg" />
+						<source media="(min-width: 769px)" srcset="assets/images/mv_103@2x.jpg" />
+						<img src="assets/images/mv_103@2x.jpg" alt="スイスイ飲める、レモンスイー" loading="lazy">
+					</picture>
+				</div> #-->
+			</div>
+		</div>
+		<div class="mvpager_wrap">
+			<div class="swiper-pagination mv-pagination"></div>
+		</div>
+
+		<section class="campaign movie">
+			<div class="inner">
+				<a href="https://www.asahiinryo.co.jp/entertainment/campaign/oishiimizu/260414-261130/" class="btn"><img src="assets/images/campaign_btn_001@2x.png" alt="ラクを積むほどイイのも当たる！ラク実感キャンペーン　詳しくはこちら" loading="lazy"></a>
+
+				<div id="cm" class="movie">
+					<h2><img src="assets/images/movie_himg@2x.png" alt="MOVIE" loading="lazy"></h2>
+					<div class="movie_container">
+						<a href="#" class="js-yt-open movie_thumb thumb_001" data-youtube-id="R9kBYGQ6Grw">
+							<img src="assets/images/movie_thumb_001@2x.jpg" alt="オムニバスはがし編" loading="lazy">
+						</a>
+						<a href="#" class="js-yt-open movie_thumb thumb_002" data-youtube-id="S-KqyrLdDqE">
+							<img src="assets/images/movie_thumb_002@2x.jpg" alt="両手重たくてもはがし編" loading="lazy">
+						</a>
+						<a href="#" class="js-yt-open movie_thumb thumb_003" data-youtube-id="MFsbUPr1cCM">
+							<img src="assets/images/movie_thumb_003@2x.jpg" alt="ゴミ捨て間に合いはがし編" loading="lazy">
+						</a>
+					</div>
+				</div>
+
+			</div>
+
+		</section>
+
+		<section class="rakuwaza">
+			<h2><img src="assets/images/rakuwaza_himg@2x.png" alt="ラクワザ図鑑" loading="lazy"></h2>
+
+			<!--# youtube #-->
+			<div class="rakuwaza-slider photo-slider swiper">
+				<div class="swiper-wrapper">
+					<div class="slider_wrap swiper-slide">
+						<a href="#" class="js-yt-open" data-youtube-id="hhV08H9J2H0">
+							<img src="assets/images/rakuwaza/016_thumb@2x.jpg" alt="" loading="lazy">
+						</a>
+						<p><img src="assets/images/rakuwaza/016_illust_title@2x.png" alt="#16 登山しながらはがし編" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<a href="#" class="js-yt-open" data-youtube-id="VF5PS4sWJaE">
+							<img src="assets/images/rakuwaza/017_thumb@2x.jpg" alt="" loading="lazy">
+						</a>
+						<p><img src="assets/images/rakuwaza/017_illust_title@2x.png" alt="#17 リモート会議中はがし編" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<a href="#" class="js-yt-open" data-youtube-id="p4sfkwDSPjQ">
+							<img src="assets/images/rakuwaza/018_thumb@2x.jpg" alt="" loading="lazy">
+						</a>
+						<p><img src="assets/images/rakuwaza/018_illust_title@2x.png" alt="#18 テレビ見ながらはがし編" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<a href="#" class="js-yt-open" data-youtube-id="S3TkHOHmDag">
+							<img src="assets/images/rakuwaza/019_thumb@2x.jpg" alt="" loading="lazy">
+						</a>
+						<p><img src="assets/images/rakuwaza/019_illust_title@2x.png" alt="#19 ジェットコースター乗る前はがし編" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<a href="#" class="js-yt-open" data-youtube-id="G9HP5udzU2s">
+							<img src="assets/images/rakuwaza/020_thumb@2x.jpg" alt="" loading="lazy">
+						</a>
+						<p><img src="assets/images/rakuwaza/020_illust_title@2x.png" alt="#20 こども抱っこしながらはがし編" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<a href="#" class="js-yt-open" data-youtube-id="qIpiGITKAhs">
+							<img src="assets/images/rakuwaza/021_thumb@2x.jpg" alt="" loading="lazy">
+						</a>
+						<p><img src="assets/images/rakuwaza/021_illust_title@2x.png" alt="#21 ヨガポーズ決めながらはがし編" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<a href="#" class="js-yt-open" data-youtube-id="xk0AIcBImms">
+							<img src="assets/images/rakuwaza/022_thumb@2x.jpg" alt="" loading="lazy">
+						</a>
+						<p><img src="assets/images/rakuwaza/022_illust_title@2x.png" alt="#22 BBQ手袋したままはがし編" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<a href="#" class="js-yt-open" data-youtube-id="ATCfH2qDRhg">
+							<img src="assets/images/rakuwaza/023_thumb@2x.jpg" alt="" loading="lazy">
+						</a>
+						<p><img src="assets/images/rakuwaza/023_illust_title@2x.png" alt="#23 傘差したままはがし編" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<a href="#" class="js-yt-open" data-youtube-id="gXH7MTZfNIw">
+							<img src="assets/images/rakuwaza/024_thumb@2x.jpg" alt="" loading="lazy">
+						</a>
+						<p><img src="assets/images/rakuwaza/024_illust_title@2x.png" alt="#24 打ち上げ花火見ながらはがし編" loading="lazy"></p>
+					</div>
+				</div>
+				<!-- <div class="swiper-pagination"></div> -->
+
+				<div class="swiper-pager">
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+
+			<!--# イラスト #-->
+			<div class="rakuwaza-slider illust-slider swiper">
+				<div class="swiper-wrapper">
+					
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="1">
+							<img src="assets/images/rakuwaza/009_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/009_illust_title@2x.png" alt="#09 両手重たくてもはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="2">
+							<img src="assets/images/rakuwaza/010_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/010_illust_title@2x.png" alt="#10 釣りしながらはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="3">
+							<img src="assets/images/rakuwaza/011_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/011_illust_title@2x.png" alt="#11 スカイダイビングはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="4">
+							<img src="assets/images/rakuwaza/012_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/012_illust_title@2x.png" alt="#12 観戦汗だくはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="5">
+							<img src="assets/images/rakuwaza/013_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/013_illust_title@2x.png" alt="#13 刑事張り込み中はがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="6">
+							<img src="assets/images/rakuwaza/014_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/014_illust_title@2x.png" alt="#14 スケボージャンプはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="7">
+							<img src="assets/images/rakuwaza/015_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/015_illust_title@2x.png" alt="#15 ボーリング指疲れはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="8">
+							<img src="assets/images/rakuwaza/016_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/016_illust_title@2x.png" alt="#16 登山しながらはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="9">
+							<img src="assets/images/rakuwaza/017_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/017_illust_title@2x.png" alt="#17 リモート会議中はがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="10">
+							<img src="assets/images/rakuwaza/018_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/018_illust_title@2x.png" alt="#18 テレビ見ながらはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="11">
+							<img src="assets/images/rakuwaza/019_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/019_illust_title@2x.png" alt="#19 ジェットコースター乗る前はがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="12">
+							<img src="assets/images/rakuwaza/020_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/020_illust_title@2x.png" alt="#20 こども抱っこしながらはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="13">
+							<img src="assets/images/rakuwaza/021_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/021_illust_title@2x.png" alt="#21 ヨガポーズ決めながらはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="14">
+							<img src="assets/images/rakuwaza/022_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/022_illust_title@2x.png" alt="#22 BBQ手袋したままはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="15">
+							<img src="assets/images/rakuwaza/023_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/023_illust_title@2x.png" alt="#23 傘差したままはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="16">
+							<img src="assets/images/rakuwaza/024_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/024_illust_title@2x.png" alt="#24 打ち上げ花火見ながらはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="17">
+							<img src="assets/images/rakuwaza/025_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/025_illust_title@2x.png" alt="#25 ギターしながらはがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="18">
+							<img src="assets/images/rakuwaza/026_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/026_illust_title@2x.png" alt="#26 海水浴はがし" loading="lazy"></p>
+					</div>
+					<div class="slider_wrap swiper-slide">
+						<button class="modalOpen" data-modal="19">
+							<img src="assets/images/rakuwaza/027_illust@2x.png" alt="" loading="lazy">
+						</button>
+						<p><img src="assets/images/rakuwaza/027_illust_title@2x.png" alt="#27 キャンプファイヤーはがし" loading="lazy"></p>
+					</div>
+
+				</div>
+				<!-- <div class="swiper-pagination"></div> -->
+				<div class="swiper-pager">
+					<div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div>
+				</div>
+			</div>
+
+			<!-- イラストモーダル -->
+			<div class="illust-modal" id="illustModal">
+				<div class="illust-modal__overlay modalClose"></div>
+				<div class="illust-modal__content">
+					<button class="illust-modal__close modalClose" aria-label="閉じる">×</button>
+					<div id="illust-modal-swiper" class="swiper">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/009_illust_large@2x.png" alt="#09 両手重たくてもはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/010_illust_large@2x.png" alt="#10 釣りしながらはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/011_illust_large@2x.png" alt="#11 スカイダイビングはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/012_illust_large@2x.png" alt="#12 観戦汗だくはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/013_illust_large@2x.png" alt="#13 刑事張り込み中はがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/014_illust_large@2x.png" alt="#14 スケボージャンプはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/015_illust_large@2x.png" alt="#15 ボーリング指疲れはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/016_illust_large@2x.png" alt="#16 登山しながらはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/017_illust_large@2x.png" alt="#17 リモート会議中はがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/018_illust_large@2x.png" alt="#18 テレビ見ながらはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/019_illust_large@2x.png" alt="#19 ジェットコースター乗る前はがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/020_illust_large@2x.png" alt="#20 こども抱っこしながらはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/021_illust_large@2x.png" alt="#21 ヨガポーズ決めながらはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/022_illust_large@2x.png" alt="#22 BBQ手袋したままはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/023_illust_large@2x.png" alt="#23 傘差したままはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/024_illust_large@2x.png" alt="#24 打ち上げ花火見ながらはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/025_illust_large@2x.png" alt="#25 ギターしながらはがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/026_illust_large@2x.png" alt="#26 海水浴はがし" loading="lazy">
+							</div>
+							<div class="swiper-slide">
+								<img src="assets/images/rakuwaza/027_illust_large@2x.png" alt="#27 キャンプファイヤーはがし" loading="lazy">
+							</div>
+						</div>
+					</div>
+					<div class="swiper-button-prev illust-prev"></div>
+					<div class="swiper-button-next illust-next"></div>
+				</div>
+			</div>
+
+			<a href="./rakuwaza/" class="btn">
+				<img src="assets/images/campaign_btn_002@2x.png" alt="その他のラクワザはこちら" loading="lazy">
+			</a>
+		</section>
+
+		<section class="campaign entry">
+			<div class="outline">
+				<img src="assets/images/campaign_outline@2x.png" alt="ラクを積むほどイイもの当たる！ラク実感キャンペーン" loading="lazy">
+				<a href="https://www.asahiinryo.co.jp/entertainment/campaign/oishiimizu/260414-261130/" class="btn"">
+					<img src="assets/images/campaign_btn_003@2x.png" alt="詳しくはこちら" loading="lazy">
+				</a>
+			</div>
+		</section>
+
+		<section class="lemon2">
+			<div class="inner">
+				<img src="assets/images/lemon2_mv_sp.jpg" class="disp_sp" alt="" loading="lazy">
+				<a href="https://www.asahiinryo.co.jp/products/water/oishiimizu_lemonsui/" class="btn">詳細はこちら</a>
+			</div>
+		</section>
+
+		<section class="sayu">
+			<div class="inner">
+				<p class="title"><img src="assets/images/sayu_mainImage@2x.png" alt="まろやかな味わい　天然水でつくった白湯" width="379" height="618" loading="lazy"></p>
+				<p class="label"><img src="assets/images/sayu_label@2x.png" alt="一年中いつでも保温ラベルであったか長持ち、やさしい手触り　※PET475mlのみ" width="516" height="322" loading="lazy"></p>
+				<a href="https://www.asahiinryo.co.jp/products/water/oishiimizu_sayu/" class="btn">詳細はこちら</a>
+
+			</div>
+		</section>
+
+		<section class="introduction">
 			<div class="inner">
 
 				<div class="top_link">
@@ -82,8 +434,8 @@
 
 				<div class="inner_wrap inner_wrap_001">
 					<h1 class="badge">
-						<p class="copy"><img src="assets/images/badge_copy@2x.png" height="83" width="246" alt="いい日、いい水。"></p>
-						<img src="assets/images/badge_logo@2x.png" height="238" width="238" alt="アサヒおいしい水" class="logo">
+						<p class="copy"><img src="assets/images/badge_copy@2x.png" height="83" width="246" alt="いい日、いい水。" loading="lazy"></p>
+						<img src="assets/images/badge_logo@2x.png" height="238" width="238" alt="アサヒおいしい水" class="logo" loading="lazy">
 					</h1>
 					<h2><p>いい日、いい水。</p></h2>
 					<p class="fade-in">
@@ -128,7 +480,7 @@
 							<div class="step step_006"></div>
 
 							<div class="bottle">
-								<img src="assets/images/animation/anime_007@2x.png" alt="">
+								<img src="assets/images/animation/anime_007@2x.png" alt="" loading="lazy">
 							</div>
 						</div>
 
@@ -138,7 +490,7 @@
 							<div class="step step_103"></div>
 
 							<div class="arrow">
-								<img src="assets/images/animation/arrow@2x.png" alt="">
+								<img src="assets/images/animation/arrow@2x.png" alt="" loading="lazy">
 							</div>
 						</div>
 					</div>
@@ -157,14 +509,6 @@
 
 		</section>
 
-		<section class="sayu">
-			<div class="inner">
-				<p class="title"><img src="assets/images/sayu_mainImage@2x.png" alt="まろやかな味わい　天然水でつくった白湯" width="379" height="618"></p>
-				<p class="label"><img src="assets/images/sayu_label@2x.png" alt="保温ラベルであったか長持ち、やさしい手触り　※PET475mlのみ" width="516" height="322"></p>
-				<a href="https://www.asahiinryo.co.jp/products/water/oishiimizu_sayu/" class="btn">詳細はこちら</a>
-
-			</div>
-		</section>
 
 		<section class="lineup">
 			<div class="inner">
@@ -174,14 +518,14 @@
 					
 					<!-- 富士山 -->
 					<div class="lineup_wrap fuji fade-in">
-						<h3><img src="assets/images/lineup_fujisan_logo@2x.png"  alt="アサヒ おいしい水 天然水 富士山"></h3>
+						<h3><img src="assets/images/lineup_fujisan_logo@2x.png"  alt="アサヒ おいしい水 天然水 富士山" loading="lazy"></h3>
 						<ul>
 							<li>
-								<img src="assets/images/lineup_fujisan_600@2x.png" width="79" height="244" alt="アサヒ おいしい水 天然水 富士山 PET 600ml" class="size600">
+								<img src="assets/images/lineup_fujisan_600.jpg" alt="アサヒ おいしい水 天然水 富士山 PET 600ml" class="size600" loading="lazy">
 								<p class="name">アサヒ おいしい水 <br class="disp_sp">天然水<br>富士山<span>PET 600ml</span></p>
 							</li>
 							<li>
-								<img src="assets/images/lineup_fujisan_2000@2x.png" width="120" height="358" alt="アサヒ おいしい水 天然水 富士山 PET 2L" class="size2L">
+								<img src="assets/images/lineup_fujisan_2000.jpg" alt="アサヒ おいしい水 天然水 富士山 PET 2L" class="size2L" loading="lazy">
 								<p class="name">アサヒ おいしい水 <br class="disp_sp">天然水<br> 富士山<span>PET 2L</span></p>
 							</li>
 						</ul>
@@ -190,14 +534,14 @@
 
 					<!-- 六甲 -->
 					<div class="lineup_wrap rokkou fade-in">
-						<h3><img src="assets/images/lineup_rokkou_logo@2x.png" alt="アサヒ おいしい水 天然水 六甲"></h3>
+						<h3><img src="assets/images/lineup_rokkou_logo@2x.png" alt="アサヒ おいしい水 天然水 六甲" loading="lazy"></h3>
 						<ul>
 							<li>
-								<img src="assets/images/lineup_rokkou_600@2x.png" alt="アサヒ おいしい水 天然水 六甲 PET 600ml" width="79" height="244" class="size600">
+								<img src="assets/images/lineup_rokkou_600.jpg" alt="アサヒ おいしい水 天然水 六甲 PET 600ml" class="size600" loading="lazy">
 								<p class="name">アサヒ おいしい水 <br class="disp_sp">天然水<br>六甲<span>PET 600ml</span></p>
 							</li>
 							<li>
-								<img src="assets/images/lineup_rokkou_2000@2x.png" width="120" height="359" alt="アサヒ おいしい水 天然水 六甲 PET 2L" class="size2L">
+								<img src="assets/images/lineup_rokkou_2000.jpg" alt="アサヒ おいしい水 天然水 六甲 PET 2L" class="size2L" loading="lazy">
 								<p class="name">アサヒ おいしい水 <br class="disp_sp">天然水<br>六甲<span>PET 2L</span></p>
 							</li>
 						</ul>
@@ -208,28 +552,28 @@
 					<div class="lineup_wrap labelless fade-in">
 						<ul>
 							<li>
-								<img src="assets/images/lineup_simple_600@2x.png" height="254" width="83" alt="アサヒ おいしい水 天然水 シンプルecoラベル 富士山／六甲 PET 600ml" class="size600_simple">
+								<img src="assets/images/lineup_simple_600.jpg" alt="アサヒ おいしい水 天然水 シンプルecoラベル 富士山／六甲 PET 600ml" class="size600_simple" loading="lazy">
 								<p class="name">アサヒ おいしい水 天然水<br>シンプルecoラベル<br>富士山／六甲<span>PET 600ml</span></p>
 								<a href="https://www.asahiinryo.co.jp/products/water/oishiimizu_fujisan_ecolabel/">商品詳細はこちら</a>
 							</li>
 							<li class="disp_pc">
-								<img src="assets/images/lineup_less_600@2x.png" height="254" width="82" alt="アサヒ おいしい水 天然水 ラベルレスボトル PET 600ml" class="size600">
+								<img src="assets/images/lineup_less_600@2x.png" height="255" width="83" alt="アサヒ おいしい水 天然水 ラベルレスボトル PET 600ml" class="size600" loading="lazy">
 								<p class="name">アサヒ おいしい水 天然水<br>ラベルレスボトル<span>PET 600ml</span>&nbsp;</p>
 								<a href="https://www.asahiinryo.co.jp/products/water/oishiimizu_labelless/">商品詳細はこちら</a>
 							</li>
 							<li class="disp_pc">
-								<img src="assets/images/lineup_less_2000@2x.png" height="367" width="123" alt="アサヒ おいしい水 天然水 ラベルレスボトル PET 2L" class="size2L">
+								<img src="assets/images/lineup_less_2000@2x.png" alt="アサヒ おいしい水 天然水 ラベルレスボトル PET 2L" class="size2L" loading="lazy">
 								<p class="name">アサヒ おいしい水 天然水<br>ラベルレスボトル<span>PET 2L</span>&nbsp;</p>
 								<a href="https://www.asahiinryo.co.jp/products/water/oishiimizu_labelless/2CMA1.html">商品詳細はこちら</a>
 							</li>
 
 							<li class="disp_sp">
-								<img src="assets/images/lineup_less_600-2000_sp.png" height="402" width="252" alt="アサヒ おいしい水 天然水 ラベルレスボトル PET 600ml / PET 2L" class="labelless_sp">
+								<img src="assets/images/lineup_less_600-2000_sp.png" height="402" width="252" alt="アサヒ おいしい水 天然水 ラベルレスボトル PET 600ml / PET 2L" class="labelless_sp" loading="lazy">
 								<p class="name">アサヒ おいしい水 天然水<br>ラベルレスボトル<span>PET 600ml / PET 2L</span>&nbsp;</p>
 								<a href="https://www.asahiinryo.co.jp/products/water/oishiimizu_labelless/">商品詳細はこちら</a>
 							</li>
 							<li class="disp_pc">
-								<img src="assets/images/lineup_chouki_500@2x.png" height="258" width="84" alt="アサヒ おいしい水 天然水 長期保存水（防災備蓄用） PET 500ml" class="size500_tyouki">
+								<img src="assets/images/lineup_chouki_500@2x.png" height="258" width="84" alt="アサヒ おいしい水 天然水 長期保存水（防災備蓄用） PET 500ml" class="size500_tyouki" loading="lazy">
 								<p class="name">アサヒ おいしい水 天然水<br>長期保存水（防災備蓄用）<span>PET 500ml</span>&nbsp;</p>
 								<a href="https://www.asahiinryo.co.jp/products/water/oisgiimizu-tyoukihozon/">商品詳細はこちら</a>
 							</li>
@@ -237,14 +581,14 @@
 					</div>
 
 					<a href="/rakueco/" class="link_labelless fade-in">
-						<img src="assets/images/bnr_labelless@2x.png"  alt="ラベルでできちゃう ラク＆エコ　詳しくはこちら" width="715" height="214">
+						<img src="assets/images/bnr_labelless@2x.png"  alt="ラベルでできちゃう ラク＆エコ　詳しくはこちら" width="715" height="214" loading="lazy">
 					</a>
 
 					<!--# SP：長期保存水 #-->
 					<div class="lineup_wrap tyoukihozon_sp disp_sp fade-in">
 						<ul>
 							<li>
-								<img src="assets/images/lineup_chouki_500@2x.png" height="323" width="105" alt="アサヒ おいしい水 天然水 長期保存水（防災備蓄用） PET 500ml" class="size500">
+								<img src="assets/images/lineup_chouki_500@2x.png" height="323" width="105" alt="アサヒ おいしい水 天然水 長期保存水（防災備蓄用） PET 500ml" class="size500" loading="lazy">
 								<p class="name">アサヒ おいしい水 天然水<br>長期保存水（防災備蓄用）<span>PET 500ml</span>&nbsp;</p>
 								<a href="https://www.asahiinryo.co.jp/products/water/oisgiimizu-tyoukihozon/">商品詳細はこちら</a>
 							</li>
@@ -253,17 +597,17 @@
 
 					<!--# 白湯 #-->
 					<div class="lineup_wrap sayu fade-in">
-						<h3><img src="assets/images/lineup_sayu_logo@2x.png" alt="アサヒ おいしい水 天然水 白湯" width="316" height="146"></h3>
+						<h3><img src="assets/images/lineup_sayu_logo@2x.png" alt="アサヒ おいしい水 天然水 白湯" width="316" height="146" loading="lazy"></h3>
 						<ul>
 							<li>
-								<img src="assets/images/lineup_sayu_475ml@2x.png" alt="" width="94" height="230" class="size475">
+								<img src="assets/images/lineup_sayu_475ml@2x.png" alt="" width="94" height="230" class="size475" loading="lazy">
 								<p class="name">
 									アサヒ おいしい水 天然水<br>白湯<br>PET 475ml
 								</p>
 								<a href="https://www.asahiinryo.co.jp/products/water/oishiimizu_sayu/">商品詳細はこちら</a>
 							</li>
 							<li>
-								<img src="assets/images/lineup_sayu_275ml@2x.png" alt="" width="86" height="179" class="size275">
+								<img src="assets/images/lineup_sayu_275ml@2x.png" alt="" width="86" height="179" class="size275" loading="lazy">
 								<p class="name">
 									アサヒ おいしい水 天然水<br>白湯<br>PET 275ml
 								</p>
@@ -273,20 +617,20 @@
 
 					</div>
 
-					<!-- バナジウム -->
+					<!--# バナジウム #-->
 					<div class="lineup_wrap vanadium fade-in">
-						<h3><img src="assets/images/lineup_vana_logo@2x.png" alt="アサヒ おいしい水 天然水 富士山のバナジウム天然水"></h3>
+						<h3><img src="assets/images/lineup_vana_logo@2x.png" alt="アサヒ おいしい水 天然水 富士山のバナジウム天然水" loading="lazy"></h3>
 						<ul>
 							<li>
-								<img src="assets/images/lineup_vana_350@2x.png" width="77" height="185" alt="アサヒ おいしい水 天然水 富士山のバナジウム天然水 PET 350ml" class="size350">
+								<img src="assets/images/lineup_vana_350@2x.png" width="77" height="185" alt="アサヒ おいしい水 天然水 富士山のバナジウム天然水 PET 350ml" class="size350" loading="lazy">
 								<p class="name">アサヒ おいしい水 <br class="disp_sp">天然水<br>富士山の<br class="disp_sp">バナジウム天然水<span>PET 350ml</span></p>
 							</li>
 							<li>
-								<img src="assets/images/lineup_vana_600@2x.png" width="82" height="252" alt="アサヒ おいしい水 天然水 富士山のバナジウム天然水 PET 600ml" class="size600">
+								<img src="assets/images/lineup_vana_600@2x.png" width="82" height="252" alt="アサヒ おいしい水 天然水 富士山のバナジウム天然水 PET 600ml" class="size600" loading="lazy">
 								<p class="name">アサヒ おいしい水 <br class="disp_sp">天然水<br>富士山の<br class="disp_sp">バナジウム天然水<span>PET 600ml</span></p>
 							</li>
 							<li>
-								<img src="assets/images/lineup_vana_2000@2x.png" width="122" height="364" alt="アサヒ おいしい水 天然水 富士山のバナジウム天然水 PET 2L" class="size2L">
+								<img src="assets/images/lineup_vana_2000@2x.png" width="122" height="364" alt="アサヒ おいしい水 天然水 富士山のバナジウム天然水 PET 2L" class="size2L" loading="lazy">
 								<p class="name">アサヒ おいしい水 <br class="disp_sp">天然水<br>富士山の<br class="disp_sp">バナジウム天然水<span>PET 2L</span></p>
 							</li>
 						</ul>
@@ -298,33 +642,54 @@
 						<p>
 							天然ミネラルバナジウムとは、地中や海中に含まれているミネラル成分のことです。富士山の岩石は、「バナジウム」が豊富に含まれた玄武岩が主体となっており、富士山に降った雨や雪が、玄武岩に浸透していく過程で「バナジウム」を溶かし込んでいると考えられています。世界各国の研究者たちが、「バナジウム」について、様々な研究を続けています。
 						</p>
-						<img src="assets/images/lineup_illust_vana@2x.png" height="284" width="433"  alt="イメージ図" class="illust">
+						<img src="assets/images/lineup_illust_vana@2x.png" height="284" width="433"  alt="イメージ図" class="illust" loading="lazy">
+					</div>
+
+					<!--# その他 #-->
+					<div class="lineup_wrap others fade-in">
+						<ul>
+							<li>
+								<img src="assets/images/lineup_lemon_600.jpg" alt="アサヒ おいしい水 天然水　レモン水　PET 600ml" class="lemon_600 size600" loading="lazy">
+								<p class="name">
+									アサヒ おいしい水 天然水<br>レモン水<br>PET 600ml
+								</p>
+								<a href="https://www.asahiinryo.co.jp/products/water/oishiimizu_lemonsui/">商品詳細はこちら</a>
+							</li>
+							<li>
+								<img src="assets/images/lineup_pink_600.jpg" alt="アサヒ おいしい水 天然水　ピングレソルティ　PET 600ml" class="pink_600 size600" loading="lazy">
+								<p class="name">
+									アサヒ おいしい水 天然水<br>ピングレソルティ<br>PET 600ml
+								</p>
+								<a href="https://www.asahiinryo.co.jp/products/water/oishiimizu_pingresalty/">商品詳細はこちら</a>
+							</li>
+						</ul>
+
 					</div>
 				</div>
 
 				<div class="shop_link">
 					<h3>こちらからお求めいただけます</h3>
 					<ul>
-						<li><a href="https://www.amazon.co.jp/stores/page/6905AE28-6610-4E63-B962-FED2AB2DA476" target="_blank"><img src="assets/images/shop_amazon.png" alt=""></a></li>
-						<li><a href="https://search.rakuten.co.jp/search/mall/?f=0&mk=r24drkkcasahiinryowater20250303" target="_blank"><img src="assets/images/shop_rakuten.png" alt=""></a></li>
-						<li><a href="https://lohaco.yahoo.co.jp/search?p=%E3%82%A2%E3%82%B5%E3%83%92%20%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E6%B0%B4%E5%A4%A9%E7%84%B6%E6%B0%B4" target="_blank"><img src="assets/images/shop_lohaco.png" alt=""></a></li>
+						<li><a href="https://www.amazon.co.jp/stores/page/6905AE28-6610-4E63-B962-FED2AB2DA476" target="_blank"><img src="assets/images/shop_amazon.png" alt="こちらで販売中 Amazon" loading="lazy"></a></li>
+						<li><a href="https://search.rakuten.co.jp/search/mall/?f=0&mk=drkasahisoftdrinksdeliciouswater20260415" target="_blank"><img src="assets/images/shop_rakuten.png" alt="Rakuten24 ドリンク館" loading="lazy"></a></li>
+						<li><a href="https://lohaco.yahoo.co.jp/search?p=%E3%82%A2%E3%82%B5%E3%83%92%20%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E6%B0%B4%E5%A4%A9%E7%84%B6%E6%B0%B4" target="_blank"><img src="assets/images/shop_lohaco.png" alt="LOHACO" loading="lazy"></a></li>
 					</ul>
 				</div>
 			</div>
 
 			<div class="drop_animation drop_a drop_001">
-				<img src="assets/images/drops_001@2x.png" alt="" width="70" height="337">
+				<img src="assets/images/drops_001@2x.png" alt="" width="70" height="337" loading="lazy">
 			</div>
 			<div class="drop_animation drop_b drop_002">
-				<img src="assets/images/drops_002@2x.png" alt="" width="58" height="187">
+				<img src="assets/images/drops_002@2x.png" alt="" width="58" height="187" loading="lazy">
 			</div>
 
 			<div class="drop_animation drop_b drop_003">
-				<img src="assets/images/drops_002@2x.png" alt="" width="58" height="187">
+				<img src="assets/images/drops_002@2x.png" alt="" width="58" height="187" loading="lazy">
 			</div>
 
 			<div class="drop_animation drop_b drop_004">
-				<img src="assets/images/drops_002@2x.png" alt="" width="58" height="187">
+				<img src="assets/images/drops_002@2x.png" alt="" width="58" height="187" loading="lazy">
 			</div>
 			
 			
@@ -339,118 +704,176 @@
 					</p>
 				</h2>
 
-				<img src="assets/images/point_illust_main@2x.png" height="375" width="954" alt="" class="illust fade-in">
+				<img src="assets/images/point_illust_main@2x.png" height="375" width="954" alt="" class="illust fade-in" loading="lazy">
 
 				<p class="lead fade-in">「アサヒおいしい水 天然水」の、<br class="disp_sp">工夫や取り組みをご紹介します。</p>
 
 				<div class="initiatives_container fade-in">
 					<h3>もっと使いやすく安心な水へ</h3>
-					<div class="initiatives_wrap slider">
-						<div class="initiatives_box">
-							<h4><span>ラクラク持ち運びできる、段ボール。</span>やさしい持ち手
-							</h4>
-							<img src="assets/images/point_illust_001@2x.png" width="569" height="350" alt="">
-							<p>運ぶ時に手に負担がかからないように、ケースの持ち手の穴のカタチをひと工夫。天面と底面に切り込みを入れ、開けやすく畳みやすい構造にしました。</p>
-						</div>
+					<div class="initiatives_wrap slider swiper">
+						<div class="swiper-wrapper">
+							<div class="initiatives_box swiper-slide">
+								<h4><span>手にした瞬間から続く、ぬくもりを。</span>あったか長持ち保温ラベル
+								</h4>
+								<img src="assets/images/point_illust_007@2x.png" width="569" height="350" alt="" loading="lazy">
+								<p>体の内側からそっと温めてくれる「アサヒ おいしい水 天然水 白湯」。あたたかさをより長く保つために、不織布でできた「あったか長持ち保温ラベル」を採用しました。<br>そんな細かやな気遣いが、日々の「ちょっとしたひと息」や体のいたわる時間をさりげなく支えます。</p>
+							</div>
 
-						<div class="initiatives_box">
-							<h4><span>いざという時のために、６年安心な「おいしい水」。</span>長期保存水<span class="text70">（防災備蓄用）</span>
-							</h4>
-							<img src="assets/images/point_illust_002@2x.png" width="569" height="350" alt="">
-							<p>中味はアサヒ おいしい水 天然水のまま。ボトルの素材を厚くするだけで、賞味期限を製造から６年に。ご家族の安心を長く支えます。</p>
-							<a href="https://www.asahiinryo.co.jp/oishiimizu/sp/tyoukihozon">詳しくはこちら</a>
-						</div>
+							<div class="initiatives_box swiper-slide">
+								<h4><span>いざという時のために、６年安心な「おいしい水」。</span>長期保存水<span class="text70">（防災備蓄用）</span>
+								</h4>
+								<img src="assets/images/point_illust_002@2x.png" width="569" height="350" alt="" loading="lazy">
+								<p>中味はアサヒ おいしい水 天然水のまま。ボトルの素材を厚くするだけで、賞味期限を製造から６年に。ご家族の安心を長く支えます。</p>
+								<a href="https://www.asahiinryo.co.jp/oishiimizu/sp/tyoukihozon">詳しくはこちら</a>
+							</div>
 
-						<div class="initiatives_box">
-							<h4><span>つぶしやすい、持ちやすい、注ぎやすい。</span>らくエコボトル<span class="text50">（2Lペットボトル）</span></h4>
-							<img src="assets/images/point_illust_003@2x.png" width="569" height="350" alt="">
-							<div class="text_wrap">
-								<div class="text_wrap_inner">
-									<p>重い2Lペットボトルでも、くぼみをつかめば子どもや女性でも持ちやすく、コップに注ぐ時もラク。</p>
-								</div>
-								<div class="text_wrap_inner">
-									<p>くぼみがあるからつぶしやすく、下から丸めれば簡単に小さくなります。かさばらないので、ラク。</p>
-									<img src="assets/images/point_illust_003-2@2x.png" width="242" height="58" alt="">
+							<div class="initiatives_box swiper-slide">
+								<h4><span>つぶしやすい、持ちやすい、注ぎやすい。</span>らくエコボトル<span class="text50">（2Lペットボトル）</span></h4>
+								<img src="assets/images/point_illust_003@2x.png" width="569" height="350" alt="" loading="lazy">
+								<div class="text_wrap">
+									<div class="text_wrap_inner">
+										<p>重い2Lペットボトルでも、くぼみをつかめば子どもや女性でも持ちやすく、コップに注ぐ時もラク。</p>
+									</div>
+									<div class="text_wrap_inner">
+										<p>くぼみがあるからつぶしやすく、下から丸めれば簡単に小さくなります。かさばらないので、ラク。</p>
+										<img src="assets/images/point_illust_003-2@2x.png" width="242" height="58" alt="" loading="lazy">
+									</div>
 								</div>
 							</div>
+
+							<div class="initiatives_box swiper-slide">
+								<h4><span>手にした瞬間から続く、ぬくもりを。</span>あったか長持ち保温ラベル
+								</h4>
+								<img src="assets/images/point_illust_007@2x.png" width="569" height="350" alt="" loading="lazy">
+								<p>そんな細やかな気遣いが、日々の「ちょっとひと息」や体をいたわる時間をさりげなく支えます。</p>
+							</div>
+
+							<div class="initiatives_box swiper-slide">
+								<h4><span>いざという時のために、６年安心な「おいしい水」。</span>長期保存水<span class="text70">（防災備蓄用）</span>
+								</h4>
+								<img src="assets/images/point_illust_002@2x.png" width="569" height="350" alt="" loading="lazy">
+								<p>中味はアサヒ おいしい水 天然水のまま。ボトルの素材を厚くするだけで、賞味期限を製造から６年に。ご家族の安心を長く支えます。</p>
+								<a href="https://www.asahiinryo.co.jp/oishiimizu/sp/tyoukihozon">詳しくはこちら</a>
+							</div>
+
+							<div class="initiatives_box swiper-slide">
+								<h4><span>つぶしやすい、持ちやすい、注ぎやすい。</span>らくエコボトル<span class="text50">（2Lペットボトル）</span></h4>
+								<img src="assets/images/point_illust_003@2x.png" width="569" height="350" alt="" loading="lazy">
+								<div class="text_wrap">
+									<div class="text_wrap_inner">
+										<p>重い2Lペットボトルでも、くぼみをつかめば子どもや女性でも持ちやすく、コップに注ぐ時もラク。</p>
+									</div>
+									<div class="text_wrap_inner">
+										<p>くぼみがあるからつぶしやすく、下から丸めれば簡単に小さくなります。かさばらないので、ラク。</p>
+										<img src="assets/images/point_illust_003-2@2x.png" width="242" height="58" alt="" loading="lazy">
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="pager">
+							<div class="swiper-button-prev swiper-button-black"></div>
+							<div class="swiper-button-next swiper-button-white"></div>
 						</div>
 					</div>
 				</div>
 
 				<div class="initiatives_container fade-in">
 					<h3>未来への取り組み</h3>
-					<div class="initiatives_wrap slider">
-						<div class="initiatives_box">
-							<h4 class="small"><span>サステナブルな社会を目指して。</span>リサイクル素材、バイオ由来の素材等を使用
-							</h4>
-							<img src="assets/images/point_illust_004@2x.png" width="569" height="350" alt="">
-							<p>商品のラベルには、環境負荷低減のために、植物由来原料を一部使用したバイオマスインキを使用しています。</p>
-						</div>
+					<div class="initiatives_wrap slider swiper">
+						<div class="swiper-wrapper">
+							<div class="initiatives_box swiper-slide">
+								<h4 class="small"><span>サステナブルな社会を目指して。</span>リサイクル素材、バイオ由来の素材等を使用
+								</h4>
+								<img src="assets/images/point_illust_004@2x.png" width="569" height="350" alt="" loading="lazy">
+								<p>商品のラベルには、環境負荷低減のために、植物由来原料を一部使用したバイオマスインキを使用しています。</p>
+							</div>
 
-						<div class="initiatives_box">
-							<h4><span>ラベルを省資源化</span>シンプルecoラベル
-							</h4>
-							<img src="assets/images/point_illust_005@2x.png" width="569" height="350" alt="">
-							<p>ラベル面積を最小化することで、通常品と比べて、CO2を約63%削減。</p>
-						</div>
+							<div class="initiatives_box swiper-slide">
+								<h4><span>ラベルを省資源化</span>シンプルecoラベル
+								</h4>
+								<img src="assets/images/point_illust_005@2x.png" width="569" height="350" alt="" loading="lazy">
+								<p>ラベル面積を最小化することで、通常品と比べて、CO2を約63%削減。</p>
+							</div>
 
-						<div class="initiatives_box">
-							<h4><span>手間は省いて、ラクしてエコ。</span>ラベルレスボトル
-							</h4>
-							<img src="assets/images/point_illust_006@2x.png" width="569" height="350" alt="">
-							<p>ラベルがないから、環境にやさしい。ラベルをはがす手間なく分別がラクだから、人にもやさしい。</p>
-							<a href="/rakueco/">詳しくはこちら</a>
+							<div class="initiatives_box swiper-slide">
+								<h4><span>手間は省いて、ラクしてエコ。</span>ラベルレスボトル
+								</h4>
+								<img src="assets/images/point_illust_006@2x.png" width="569" height="350" alt="" loading="lazy">
+								<p>ラベルがないから、環境にやさしい。ラベルをはがす手間なく分別がラクだから、人にもやさしい。</p>
+								<a href="/rakueco/">詳しくはこちら</a>
+							</div>
+
+							<div class="initiatives_box swiper-slide">
+								<h4 class="small"><span>サステナブルな社会を目指して。</span>リサイクル素材、バイオ由来の素材等を使用
+								</h4>
+								<img src="assets/images/point_illust_004@2x.png" width="569" height="350" alt="" loading="lazy">
+								<p>商品のラベルには、環境負荷低減のために、植物由来原料を一部使用したバイオマスインキを使用しています。</p>
+							</div>
+
+							<div class="initiatives_box swiper-slide">
+								<h4><span>ラベルを省資源化</span>シンプルecoラベル
+								</h4>
+								<img src="assets/images/point_illust_005@2x.png" width="569" height="350" alt="" loading="lazy">
+								<p>ラベル面積を最小化することで、通常品と比べて、CO2を約63%削減。</p>
+							</div>
+
+							<div class="initiatives_box swiper-slide">
+								<h4><span>手間は省いて、ラクしてエコ。</span>ラベルレスボトル
+								</h4>
+								<img src="assets/images/point_illust_006@2x.png" width="569" height="350" alt="" loading="lazy">
+								<p>ラベルがないから、環境にやさしい。ラベルをはがす手間なく分別がラクだから、人にもやさしい。</p>
+								<a href="/rakueco/">詳しくはこちら</a>
+							</div>
+						</div>
+						<div class="pager">
+							<div class="swiper-button-prev swiper-button-black"></div>
+							<div class="swiper-button-next swiper-button-white"></div>
 						</div>
 					</div>
 				</div>
 			</div>
 
-			<div class="drop_animation drop_c drop_001">
-				<img src="assets/images/drops_003@2x.png" alt="" width="70" height="337">
-			</div>
-			<div class="drop_animation drop_d drop_002">
-				<img src="assets/images/drops_004@2x.png" alt="" width="61" height="194">
-			</div>
-		</section>
-
-		<section class="cm">
-			<div class="inner">
-				<h2><p>CMギャラリー</p></h2>
-				<p class="cs">Coming Soon</p>
-			</div>
-			<div class="drop_animation drop_a drop_001">
-				<img src="assets/images/drops_001@2x.png" alt="" width="70" height="337">
-			</div>
-			<div class="drop_animation drop_b drop_002">
-				<img src="assets/images/drops_002@2x.png" alt="" width="58" height="187">
-			</div>
-		</section>
-
-		<section class="links">
-			<div class="inner fade-in">
+			<div class="inner links fade-in">
 				<ul class="brand">
-					<li><a href="/rakueco/"><img src="/oishiimizu/sp/assets/images/common/bnr_rakueco.png" width="297" height="187" alt="ラベルでできちゃうラク＆エコ"></a></li>
-					<li><a href="/oishiimizu/sp/tyoukihozon/"><img src="/oishiimizu/sp/assets/images/common/bnr_longtime.png" width="297" height="187" alt="アサヒ おいしい水 長期保存水"></a></li>
-					<li><a href="/entertainment/asahiinryohistory/water/"><img src="https://www.asahiinryo.co.jp//oishiimizu/sp/assets/images/common/bnr_history.png" width="297" height="187" alt="アサヒ おいしい水 ブランド史"></a></li>
+					<li><a href="/rakueco/"><img src="/oishiimizu/sp/assets/images/common/bnr_rakueco.png" width="297" height="187" alt="ラベルでできちゃうラク＆エコ" loading="lazy"></a></li>
+					<li><a href="/oishiimizu/sp/tyoukihozon/"><img src="/oishiimizu/sp/assets/images/common/bnr_longtime.png" width="297" height="187" alt="アサヒ おいしい水 長期保存水" loading="lazy"></a></li>
+					<li><a href="https://www.asahiinryo.co.jp/entertainment/asahiinryohistory/water/"><img src="https://www.asahiinryo.co.jp//oishiimizu/sp/assets/images/common/bnr_history.png" width="297" height="187" alt="アサヒ おいしい水 ブランド史" loading="lazy"></a></li>
 				</ul>
 
 				<div class="sns_wrap">
 					<h2><p>アサヒ飲料 公式アカウント</p></h2>
 					<ul class="sns">
-						<!-- <li><a href="https://www.facebook.com/asahiinryo/" target="_blank"><img src="assets/images/sns_icon_facebook@2x.png" width="100" height="137" alt="アサヒ飲料公式Facebook"></a></li> -->
-						<li><a href="https://www.tiktok.com/@asahi_soft_drinks" target="_blank"><img src="assets/images/sns_icon_tictok@2x.png" width="100" height="137" alt="アサヒ飲料公式TicTok"></a></li>
-						<li><a href="https://twitter.com/asahiinryo_jp" target="_blank"><img src="assets/images/sns_icon_x@2x.png" width="100" height="137" alt="アサヒ飲料公式twitter"></a></li>
-						<li><a href="https://www.instagram.com/asahi_soft_drinks/" target="_blank"><img src="assets/images/sns_icon_instagram@2x.png" width="100" height="137" alt="アサヒ飲料公式Instagram"></a></li>
-						<li><a href="https://line.me/ti/p/%40asahiinryo" target="_blank"><img src="assets/images/sns_icon_line@2x.png" width="100" height="137" alt="アサヒ飲料公式LINE"></a></li>
+						<li><a href="https://www.tiktok.com/@asahi_soft_drinks" target="_blank"><img src="assets/images/sns_icon_tictok@2x.png" width="100" height="137" alt="アサヒ飲料公式TicTok" loading="lazy"></a></li>
+						<li><a href="https://twitter.com/asahiinryo_jp" target="_blank"><img src="assets/images/sns_icon_x@2x.png" width="100" height="137" alt="アサヒ飲料公式twitter" loading="lazy"></a></li>
+						<li><a href="https://www.instagram.com/asahi_soft_drinks/" target="_blank"><img src="assets/images/sns_icon_instagram@2x.png" width="100" height="137" alt="アサヒ飲料公式Instagram" loading="lazy"></a></li>
+						<li><a href="https://line.me/ti/p/%40asahiinryo" target="_blank"><img src="assets/images/sns_icon_line@2x.png" width="100" height="137" alt="アサヒ飲料公式LINE" loading="lazy"></a></li>
 					</ul>
 				</div>
 			</div>
+
+			<div class="drop_animation drop_c drop_001">
+				<img src="assets/images/drops_003@2x.png" alt="" width="70" height="337" loading="lazy">
+			</div>
+			<div class="drop_animation drop_d drop_002">
+				<img src="assets/images/drops_004@2x.png" alt="" width="61" height="194" loading="lazy">
+			</div>
 		</section>
 
+		</div>
+	</div>
 
-
-
-
+	<!-- ポップアップ（bodyの閉じタグ直前に置く） -->
+	<div class="yt-modal" id="ytModal">
+		<div class="yt-modal__overlay js-yt-close"></div>
+		<div class="yt-modal__inner">
+			<button class="yt-modal__close js-yt-close">×</button>
+			<div class="yt-modal__iframe-wrap">
+				<iframe id="ytIframe" src="" frameborder="0" allowfullscreen
+					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
+				</iframe>
+			</div>
+		</div>
 	</div>
 
 	<!--# ＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊---- コンテンツ ここまで ----＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊ #-->
@@ -505,8 +928,8 @@ alt="Asahi SOFT DRINKS" width="60" height="32" /></a></div>
 </PSP::Ignore>
 <!-- # ================== 必須フッター ここまで ==================== # -->
 <!-- 追加js -->
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="assets/js/slick.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script src="assets/js/oishiimizu_2025.js"></script>
 </body>
 

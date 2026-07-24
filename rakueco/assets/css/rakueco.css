@@ -47,7 +47,6 @@
 #rakueco {
   display: none;
   font-family: YakuHanJP, "Noto Sans JP", sans-serif;
-  /* animation */
 }
 #rakueco .inner {
   position: relative;
@@ -598,7 +597,7 @@
     display: flex;
     justify-content: space-between;
     margin: 55px auto 0 auto;
-    width: 860px;
+    width: 414px;
   }
 }
 #rakueco section.ecolabel .inner ul.products li {
@@ -645,6 +644,7 @@
 @media (min-width: 769px) {
   #rakueco section.ecolabel .inner .small {
     margin: 1em 50px 0;
+    width: 414px;
   }
 }
 #rakueco section.ecolabel:after {
@@ -1634,6 +1634,9 @@
     top: -64px;
     right: 45px;
   }
+}
+#rakueco {
+  /* animation */
 }
 #rakueco .fadeInDown {
   animation-fill-mode: both;

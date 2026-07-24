@@ -1,0 +1,624 @@
+@import "mq";
+
+#loader-bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0px;
+    left: 0px;
+    background: #fff;
+    z-index: 50;
+}
+#loader {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 200px;
+    height: 200px;
+    margin-top: -100px;
+    margin-left: -100px;
+    text-align: center;
+    color: #fff;
+    z-index: 2;
+}
+
+#rakuwaza {
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    a {
+        img {
+            @include pc {
+                opacity: 1;
+                transition: 0.5s;
+            }
+        }
+        &:hover img {
+            @include pc {
+                opacity: 0.7;
+            }
+        }
+    }
+    .container {
+        overflow-x: hidden;
+        .mainvisual {
+            background-color: #fff;
+            @include sp {
+                padding: get_vw(30) 0;
+            }
+            @include pc {
+                padding-top: 50px;
+                padding-bottom: 70px;
+            }
+            .upper {
+                background-repeat: no-repeat;
+                position: relative;
+                @include pc {
+                    background-image: url(../images/mv_manga@2x.png);
+                    background-size: 1132px auto;
+                    background-position: center top 13px;
+                }
+                h1 {
+                    @include sp {
+                        width: get_vw(670);
+                    }
+                    @include pc {
+                        width: 600px;
+                    }
+                }
+                .manga_sp {
+                    @include sp {
+                        margin: get_vw(25) auto 0 auto;
+                        width: get_vw(650);
+                    }
+                }
+            }
+            .lower {
+                @include sp {
+                    margin-top: get_vw(30);
+                }
+                p {
+                    display: block;
+                    @include pc {
+                        margin: 0 auto;
+                        width: 970px;
+                    }
+                }
+            }
+        }
+        section {
+            &.youtube {
+                @include sp {
+                    background-image: url(../images/slider_bg_sp.png);
+                    background-size: 100% auto;
+                    padding: get_vw(100) 0 get_vw(180) 0;
+                }
+                @include pc {
+                    background-image: url(../images/slider_bg.png);
+                    // margin-top: 70px;
+                    padding: 100px 0 200px 0;
+                }
+                .rakuwaza-slider {
+                    width: 100%;
+                    overflow: visible !important;
+
+                    .swiper-wrapper {
+                        align-items: flex-end; // 下揃え
+                    }
+                    .slider_wrap {
+                        @include sp {
+                            width: get_vw(530) !important;
+                            margin: 0 get_vw(15) !important;
+                        }
+                        @include pc {
+                            width: get_pcw(686) !important;
+                            margin: 0 20px !important;
+                        }
+
+                        a,
+                        button {
+                            display: block;
+                            transform: scale(0.9);
+                            transform-origin: bottom center;
+                            transition: transform 0.4s ease;
+                            // @include pc {
+                            //     transform: scale(0.9);
+                            //     transform-origin: bottom center;
+                            //     transition: transform 0.4s ease;
+                            // }
+                        }
+
+                        &.swiper-slide-active {
+                            @include pc {
+                                // margin: 0 40px !important;
+                            }
+                            a,
+                            button {
+                                transform: scale(1);
+                                // @include pc {
+                                //     transform: scale(1);
+                                // }
+                            }
+                        }
+
+                        p {
+                            @include sp {
+                                margin: get_vw(25) auto 0 auto;
+                                width: 100%;
+                            }
+                            @include pc {
+                                margin: 18px auto 0 auto;
+                                width: get_pcw(902);
+                                max-width: 100%;
+                                height: auto;
+                            }
+                        }
+                    }
+
+                    .swiper-pagination {
+                        display: none;
+                        @include sp {
+                            // position: absolute;
+                            // margin: auto;
+                            // top: auto;
+                            // bottom: -13vw;
+                            // left: 0;
+                            // right: 0;
+                            // width: 51vw;
+                        }
+                        @include pc {
+                            display: none;
+                            // background-color: #fff;
+                            // bottom: -85px;
+                            // width: 330px;
+                            // display: flex;
+                            // justify-content: center;
+                            // margin: auto;
+                            // left: 0;
+                            // right: 0;
+                            // padding: 8px 0;
+                        }
+                        .swiper-pagination-bullet {
+                            box-sizing: border-box;
+                            background-color: #1b3f8b;
+                            opacity: 1;
+                            @include sp {
+                                width: get_vw(15);
+                                height: get_vw(15);
+                                margin: 0 1.8vw;
+                            }
+                            @include pc {
+                                width: 15px;
+                                height: 15px;
+                                margin: 0 10px;
+                            }
+                            &.swiper-pagination-bullet-active {
+                                background-color: #fff;
+                                border: 3px solid #1b3f8b;
+                                @include sp {
+                                    border: 2px solid #1b3f8b;
+                                }
+                            }
+                        }
+                    }
+                    &.photo-slider-old {
+                        @include sp {
+                            margin-top: get_vw(110);
+                        }
+                        @include pc {
+                            margin-top: 130px;
+                        }
+                        // .slider_wrap {
+                        //     @include pc {
+                        //         margin: 0 10px !important;
+                        //         width: get_pcw(400) !important;
+                        //     }
+                        //     p {
+                        //         @include sp {
+                        //             margin: get_vw(25) auto 0 auto;
+                        //             width: get_vw(400);
+                        //         }
+                        //         @include pc {
+                        //             width: get_pcw(286);
+                        //             max-width: 100%;
+                        //             height: auto;
+                        //         }
+                        //     }
+                        // }
+                    }
+                }
+            }
+            &.illust {
+                position: relative;
+                @include sp {
+                    padding: get_vw(100) 0 get_vw(150) 0;
+                }
+                @include pc {
+                    padding: 145px 0 80px 0;
+                }
+                &:before {
+                    content: "";
+                    position: fixed; // ← 擬似要素をfixedにする
+                    top: 0;
+                    left: 0;
+                    width: 100vw;
+                    height: 100vh;
+                    background-size: cover;
+                    background-position: center;
+                    z-index: -1; // ← コンテンツの後ろに
+                    @include sp {
+                        background-image: url(../images/illust_bg_sp.png);
+                    }
+                    @include pc {
+                        background-image: url(../images/illust_bg.png);
+                    }
+                }
+                ul {
+                    margin: 0 auto;
+                    @include sp {
+                        width: get_vw(510);
+                    }
+                    @include pc {
+                        width: 718px;
+                    }
+                    li {
+                        @include sp {
+                            margin-top: get_vw(65);
+                        }
+                        @include pc {
+                            margin-top: 80px;
+                        }
+                        &::first-child {
+                            margin-top: 0;
+                        }
+                        &:last-child {
+                            @include sp {
+                                margin-top: get_vw(90);
+                            }
+                            @include pc {
+                                margin-top: 110px;
+                            }
+                            p {
+                                display: block;
+                                margin: 0 auto;
+                                @include sp {
+                                    width: get_vw(354);
+                                }
+                                @include pc {
+                                    width: 428px;
+                                }
+                            }
+                        }
+                    }
+                }
+                .btn {
+                    display: block;
+                    @include sp {
+                        margin: get_vw(110) auto 0 auto;
+                        width: get_vw(575);
+                    }
+                    @include pc {
+                        margin: 130px auto 0 auto;
+                        width: 636px;
+                    }
+                }
+            }
+            &.bottom_wrap {
+                @include sp {
+                    background-image: url(../../../assets/images/bg_001_sp.jpg);
+                    padding: 75px 0;
+                }
+                @include pc {
+                    background-image: url(../../../assets/images/bg_001_pc.jpg);
+                    padding: 75px 0;
+                }
+                .links {
+                    @include sp {
+                    }
+                    @include pc {
+                        width: 1100px;
+                    }
+                    h2 {
+                        p {
+                            text-align: center;
+                            @include pc {
+                                font-size: 34px !important;
+                            }
+                        }
+                        &:after {
+                        }
+                    }
+                    ul.brand {
+                        font-size: 0;
+                        text-align: center;
+                        margin: 0 auto;
+                        @include sp {
+                            margin: 0 auto;
+                            width: get_vw(600);
+                        }
+                        @include pc {
+                            display: flex;
+                            justify-content: space-between;
+                            width: 1100px;
+                        }
+                        li {
+                            list-style: none;
+                            @include sp {
+                                margin-bottom: get_vw(30);
+                            }
+                            &:last-child {
+                                @include sp {
+                                    margin-bottom: 0;
+                                }
+                            }
+                            a {
+                                display: block;
+                                @include pc {
+                                    width: 270px;
+                                }
+                                img {
+                                    width: 100%;
+                                    height: auto;
+                                }
+                            }
+                        }
+                    }
+                    .sns_wrap {
+                        @include sp {
+                            margin-top: get_vw(170);
+                        }
+                        @include pc {
+                            margin-top: 135px;
+                        }
+                        h2 {
+                            color: #fff;
+                            position: relative;
+                            .paragraph {
+                                display: block;
+                                line-height: 1.3;
+                            }
+                            @include sp {
+                                text-align: center;
+                            }
+                            &:after {
+                                content: "";
+                                background-repeat: no-repeat;
+                                background-size: contain;
+                                position: absolute;
+                                background-image: url(../../../assets/images/h_bline_006@2x.png);
+                                margin: auto;
+                                left: 0;
+                                right: 0;
+                                transition: 1.5s;
+                                @include sp {
+                                    bottom: -7vw;
+                                    width: 66vw;
+                                    height: 4.2vw;
+                                }
+                                @include pc {
+                                    width: 560px;
+                                    height: 36px;
+                                    bottom: -60px;
+                                }
+                                @include sp {
+                                    left: 0;
+                                }
+                                @include pc {
+                                    left: 0;
+                                    bottom: -70px;
+                                }
+
+                                // animation
+                                @include sp {
+                                    animation: verticalSP 1s ease-in-out infinite alternate;
+                                }
+                                @include pc {
+                                    animation: verticalPC 1s ease-in-out infinite alternate;
+                                }
+                                @keyframes verticalSP {
+                                    0% {
+                                        transform: translateY(-3px);
+                                    }
+                                    100% {
+                                        transform: translateY(0px);
+                                    }
+                                }
+                                @keyframes verticalPC {
+                                    0% {
+                                        transform: translateY(-5px);
+                                    }
+                                    100% {
+                                        transform: translateY(0px);
+                                    }
+                                }
+                            }
+                            p {
+                                margin: 0 !important;
+                                @include sp {
+                                    font-size: get_vw(37) !important;
+                                }
+                            }
+                        }
+                        ul.sns {
+                            text-align: center;
+                            margin: 0 auto;
+                            display: flex;
+                            justify-content: space-between;
+                            @include sp {
+                                margin-top: get_vw(135);
+                                width: get_vw(554);
+                            }
+                            @include pc {
+                                margin-top: 122px;
+                                width: 475px;
+                            }
+                            li {
+                                a {
+                                    display: block;
+                                    @include sp {
+                                        width: get_vw(100);
+                                    }
+                                    @include pc {
+                                        width: 86px;
+                                    }
+                                    img {
+                                        width: 100%;
+                                        height: auto;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Swier Option
+.rakuwaza-slider {
+    .swiper-pager {
+        position: absolute;
+        margin: auto;
+        left: 0;
+        right: 0;
+        @include sp {
+            width: get_vw(696);
+            top: 13.5vw;
+        }
+        @include pc {
+            width: 46vw;
+            // max-width: 95%;
+            top: 45%;
+        }
+    }
+    .swiper-button-prev,
+    .swiper-button-next {
+        position: absolute;
+        z-index: 10;
+        background-color: #fff;
+        border-radius: 50%;
+        margin: auto;
+        box-shadow: 0px 0px 15px -5px #a3a3a3;
+        @include sp {
+            width: get_vw(65);
+            height: get_vw(65);
+            top: auto;
+            bottom: -12vw;
+        }
+
+        @include pc {
+            // top: 50%;
+            // transform: translateY(-50%);
+            width: get_pcw(55);
+            height: get_pcw(55);
+        }
+        color: #1b3f8b;
+        &:after {
+            @include sp {
+                font-size: get_vw(24) !important;
+            }
+            @include pc {
+                font-size: 1.2vw !important;
+            }
+        }
+    }
+    .swiper-button-next {
+        right: 0;
+    }
+    .swiper-button-prev {
+        left: 0;
+    }
+    // &.photo-slider-old {
+    //     .swiper-pager {
+    //         @include pc {
+    //             width: 28vw;
+    //         }
+    //     }
+    // }
+}
+
+.yt-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    &.is-open {
+        display: block;
+    }
+
+    &__overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.8);
+        cursor: pointer;
+    }
+
+    &__inner {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: min(90%, 900px);
+    }
+
+    &__close {
+        position: absolute;
+        top: -40px;
+        right: 0;
+        color: #fff;
+        font-size: 28px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        line-height: 1;
+    }
+
+    &__iframe-wrap {
+        position: relative;
+        padding-top: 56.25%; // 16:9
+
+        iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+        }
+    }
+}
+
+// TOPへ戻るボタン
+#totop {
+    display: block;
+    position: fixed;
+    z-index: 100;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+    cursor: pointer;
+    @include sp {
+        right: get_vw(20);
+        bottom: get_vw(20);
+        width: get_vw(72);
+    }
+    @include pc {
+        right: 30px;
+        bottom: 20px;
+        width: 75px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    &.is-visible {
+        opacity: 1;
+        visibility: visible;
+    }
+}

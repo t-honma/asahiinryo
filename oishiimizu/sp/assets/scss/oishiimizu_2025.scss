@@ -1,6 +1,15 @@
 @import "mq";
 @import url("https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500;700;900&display=swap");
 
+html {
+    scroll-behavior: smooth;
+}
+img {
+    @include sp {
+        max-width: 100%;
+        height: auto;
+    }
+}
 #loader-bg {
     position: fixed;
     width: 100%;
@@ -8,7 +17,7 @@
     top: 0px;
     left: 0px;
     background: #fff;
-    z-index: 10;
+    z-index: 50;
 }
 #loader {
     position: fixed;
@@ -26,11 +35,7 @@
 #oishiimizu {
     font-family: YakuHanJP, "Zen Kaku Gothic New", serif;
     font-weight: 400;
-    width: 100%;
-    @include sp {
-        overflow-x: hidden;
-    }
-
+    width: 100vw;
     p {
         font-weight: 700;
         letter-spacing: 0.08em;
@@ -49,43 +54,114 @@
         }
     }
 
+    .fixed_logo_wrap {
+        background-color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        top: 0;
+        left: 0;
+        position: fixed;
+        width: 100vw;
+        z-index: 10;
+        @include sp {
+            height: get_vw(140);
+        }
+        @include pc {
+            height: 110px;
+        }
+        img {
+            @include sp {
+                width: get_vw(120);
+            }
+            @include pc {
+                width: 96px;
+                height: auto;
+            }
+        }
+    }
+
+    .container {
+        overflow-x: hidden;
+        @include sp {
+            padding-top: get_vw(140);
+        }
+        @include pc {
+            padding-top: 110px;
+        }
+    }
+
     .mainvisual {
+        background-color: #fff;
+        overflow-y: visible;
         @include sp {
             width: 100vw;
-            height: get_vw(1260);
+            height: get_vw(1334);
         }
         @include pc {
             width: 100vw;
-            height: 1000px;
+            height: 750px;
         }
-        div {
-            background-position: center top;
-            background-repeat: no-repeat;
-            @include sp {
-                background-size: 100vw auto;
-                width: 100vw;
-                height: get_vw(1260);
-            }
-            @include pc {
-                background-size: 2000px auto;
-                width: 100vw;
-                height: 1000px;
-            }
-        }
-        .mv_001 {
-            @include sp {
-                background-image: url(../images/mv_001_sp.jpg);
-            }
-            @include pc {
-                background-image: url(../images/mv_001@2x.jpg);
+        .swiper-wrapper {
+            .swiper-slide {
+                background-position: center top;
+                background-repeat: no-repeat;
+                position: relative;
+                box-sizing: border-box;
+                @include sp {
+                    background-size: 100vw auto;
+                    width: 100vw;
+                    height: get_vw(1334);
+                }
+                @include pc {
+                    width: 100%;
+                    height: 750px;
+                }
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    object-position: center;
+                }
+                &.mv_002 {
+                    @include pc {
+                        background-image: url(../images/mv_102_bg.jpg);
+                        background-size: cover;
+                    }
+                    img {
+                        @include pc {
+                            position: relative;
+                            z-index: 5;
+                        }
+                    }
+                    &:after {
+                        @include pc {
+                            content: "";
+                            display: block;
+                            box-sizing: border-box;
+                            width: 100%;
+                            height: 100%;
+                            position: absolute;
+                            top: 0;
+                            left: 0;
+                            border-top: 70px solid #fff;
+                            border-bottom: 70px solid #fff;
+                            border-left: 80px solid #fff;
+                            border-right: 80px solid #fff;
+                        }
+                    }
+                }
             }
         }
 
-        .slick-slide {
-            overflow: hidden;
-            width: 100%;
+        .swiper-slide {
+            // overflow: hidden;
+            width: 100% !important;
         }
-        .slick-dots {
+    }
+    .mvpager_wrap {
+        position: relative;
+        .mv-pagination {
             position: absolute;
             z-index: 5;
             margin: auto;
@@ -94,35 +170,13 @@
             display: flex;
             justify-content: space-between;
             @include sp {
-                bottom: -8vw;
+                bottom: get_vw(75);
                 width: get_vw(90);
             }
             @include pc {
-                bottom: 5px;
-                width: 90px;
-            }
-            li {
-                button {
-                    margin: 0;
-                    padding: 0;
-                    border: 2px solid #fff;
-                    text-indent: -9999px;
-                    background-color: transparent;
-                    border-radius: 50%;
-                    @include sp {
-                        width: get_vw(15);
-                        height: get_vw(15);
-                    }
-                    @include pc {
-                        width: 15px;
-                        height: 15px;
-                    }
-                }
-                &.slick-active {
-                    button {
-                        background-color: #fff;
-                    }
-                }
+                width: 90px !important;
+                bottom: auto;
+                top: 20px;
             }
         }
     }
@@ -131,6 +185,11 @@
         position: relative;
         text-align: left;
         width: 100%;
+
+        img {
+            width: 100%;
+            height: auto;
+        }
         .inner {
             margin-left: auto;
             margin-right: auto;
@@ -364,19 +423,333 @@
                 opacity: 0;
             }
         }
-        &.intro {
+        &.campaign {
+            @include sp {
+                background-image: url(../images/campaign_bg_sp.png);
+                background-size: 100% auto;
+            }
+            @include pc {
+                background-image: url(../images/campaign_bg.png);
+            }
+            .inner {
+                @include sp {
+                    padding: get_vw(100) 0 get_vw(160) 0;
+                }
+                @include pc {
+                    padding: 125px 0 55px 0;
+                    width: 1270px;
+                }
+                .btn {
+                    display: block;
+                    margin: 0 auto;
+                    @include sp {
+                        width: get_vw(645);
+                    }
+                    @include pc {
+                        width: 651px;
+                        height: auto;
+                    }
+                    img {
+                        width: 100%;
+                        height: auto;
+                    }
+                }
+                .movie {
+                    background-repeat: no-repeat;
+                    position: relative;
+                    @include sp {
+                        background-image: url(../images/movie_bg_sp.png);
+                        background-size: 100% auto;
+                        background-position: center top 0;
+                        margin-top: get_vw(90);
+                        padding-top: get_vw(100);
+                    }
+                    @include pc {
+                        background-image: url(../images/movie_bg@2x.png);
+                        background-size: contain;
+                        box-sizing: border-box;
+                        width: 100%;
+                        height: 1072px;
+                        margin-top: 30px;
+                        padding-top: 107px;
+                    }
+                    h2 {
+                        margin: 0 auto;
+                        @include sp {
+                            width: get_vw(250);
+                        }
+                        @include pc {
+                            width: 250px;
+                        }
+                    }
+                    .movie_container {
+                        @include sp {
+                            margin: get_vw(45) auto 0 auto;
+                            width: get_vw(560);
+                        }
+                        .movie_thumb {
+                            display: block;
+
+                            @include pc {
+                                position: absolute;
+                            }
+                            &.thumb_001 {
+                                @include pc {
+                                    width: 564px;
+                                    top: 222px;
+                                    left: 358px;
+                                }
+                            }
+                            &.thumb_002 {
+                                @include sp {
+                                    margin-top: 22vw;
+                                }
+                                @include pc {
+                                    width: 408px;
+                                    top: 686px;
+                                    left: 124px;
+                                }
+                            }
+                            &.thumb_003 {
+                                @include sp {
+                                    margin-top: 22vw;
+                                }
+                                @include pc {
+                                    width: 410px;
+                                    top: 686px;
+                                    left: 748px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            &.entry {
+                @include sp {
+                    padding: get_vw(100) 0 get_vw(100);
+                }
+                @include pc {
+                    padding: 140px 0;
+                }
+                .outline {
+                    margin: 0 auto;
+                    position: relative;
+                    @include sp {
+                        width: get_vw(680);
+                    }
+                    @include pc {
+                        width: 902px;
+                    }
+                    a.btn {
+                        display: block;
+                        position: absolute;
+                        margin: auto;
+                        left: 0;
+                        right: 0;
+                        top: auto;
+                        @include sp {
+                            bottom: 8vw;
+                            width: get_vw(476);
+                        }
+                        @include pc {
+                            bottom: 70px;
+                            width: 628px;
+                        }
+                    }
+                }
+            }
+        }
+        &.rakuwaza {
+            box-sizing: border-box;
+            @include sp {
+                position: relative;
+                padding: get_vw(105) 0 get_vw(150) 0;
+                width: 100vw;
+            }
+            @include pc {
+                background-attachment: fixed;
+                background-image: url(../images/rakuwaza_bg.png);
+                background-size: auto calc(100vh - 110px);
+                background-position: center top 110px;
+                width: 100vw;
+                padding: 220px 0 140px 0;
+                overflow: hidden;
+            }
+            &::before {
+                @include sp {
+                    content: "";
+                    position: fixed; // ← 擬似要素をfixedにする
+                    top: get_vw(140);
+                    left: 0;
+                    width: 100%;
+                    height: calc(100vh - get_vw(140));
+                    background-image: url(../images/rakuwaza_bg_sp.png);
+                    background-size: cover;
+                    background-position: center;
+                    z-index: -1; // ← コンテンツの後ろに
+                }
+            }
+            h2 {
+                margin: 0 auto;
+                @include sp {
+                    width: get_vw(334);
+                }
+                @include pc {
+                    width: 327px;
+                }
+            }
+            .rakuwaza-slider {
+                width: 100%;
+                overflow: visible !important;
+
+                .swiper-wrapper {
+                    align-items: flex-end; // 下揃え
+                }
+                .slider_wrap {
+                    @include sp {
+                        width: get_vw(530) !important;
+                        margin: 0 get_vw(15) !important;
+                    }
+                    @include pc {
+                        width: 398px !important;
+                        margin: 0 20px !important;
+                    }
+
+                    a,
+                    button {
+                        display: block;
+                        transform: scale(0.8);
+                        transform-origin: bottom center;
+                        transition: transform 0.4s ease;
+                        // @include pc {
+                        //     transform: scale(0.9);
+                        //     transform-origin: bottom center;
+                        //     transition: transform 0.4s ease;
+                        // }
+                        img {
+                            opacity: 1;
+                            transition: 0.4s;
+                        }
+                        &:hover {
+                            @include pc {
+                                cursor: pointer;
+                            }
+                            img {
+                                opacity: 0.7;
+                            }
+                        }
+                    }
+
+                    &.swiper-slide-active {
+                        @include pc {
+                            // margin: 0 40px !important;
+                        }
+                        a,
+                        button {
+                            transform: scale(1);
+                            // @include pc {
+                            //     transform: scale(1);
+                            // }
+                        }
+                    }
+
+                    p {
+                        @include sp {
+                            margin: get_vw(25) auto 0 auto;
+                            width: get_vw(400);
+                        }
+                        @include pc {
+                            margin: 18px auto 0 auto;
+                            width: 310px;
+                        }
+                    }
+                }
+
+                &.photo-slider {
+                    @include sp {
+                        margin-top: get_vw(100);
+                    }
+                    @include pc {
+                        margin-top: 90px;
+                    }
+                }
+                &.illust-slider {
+                    @include sp {
+                        margin-top: get_vw(165);
+                    }
+                    @include pc {
+                        margin-top: 230px;
+                    }
+                    .slider_wrap {
+                        button {
+                            border-radius: 0;
+                            margin: 0;
+                            padding: 0;
+                            @include pc {
+                                border: 3px solid #1b3f8b;
+                            }
+                        }
+                        a {
+                            @include pc {
+                                border: 3px solid #1b3f8b;
+                            }
+                        }
+                    }
+                    .swiper-pagination {
+                        @include sp {
+                            flex-wrap: wrap;
+                            justify-content: flex-start;
+                            gap: 0.5vw;
+                        }
+                        @include pc {
+                            width: 800px;
+                        }
+                        .swiper-pagination-bullet {
+                            @include sp {
+                                // width: 1.5vw;
+                                // height: 1.5vw;
+                            }
+                        }
+                    }
+                }
+                .swiper-pagination {
+                    @include sp {
+                        position: absolute;
+                        margin: auto;
+                        top: auto;
+                        bottom: get_vw(-50);
+                        left: 0;
+                        right: 0;
+                        width: get_vw(345);
+                    }
+                }
+            }
+            a.btn {
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                @include sp {
+                    margin-top: get_vw(145);
+                    width: get_vw(656);
+                }
+                @include pc {
+                    margin-top: 200px;
+                    width: 703px;
+                }
+            }
+        }
+        &.introduction {
             color: #fff;
             background-position: center top;
             @include sp {
-                background-image: url(../images/bg_001_sp.png);
+                background-image: url(../images/bg_001_sp.jpg);
                 background-size: 100vw auto;
-                margin-top: get_vw(-90);
-                padding: get_vw(190) 0 get_vw(230) 0;
+                padding: get_vw(145) 0 get_vw(145) 0;
             }
             @include pc {
-                background-image: url(../images/bg_001_pc@2x.png);
-                margin-top: -165px;
-                padding: 230px 0 270px 0;
+                background-image: url(../images/bg_001_pc.jpg);
+                // margin-top: -165px;
+                padding: 150px 0 150px 0;
             }
             .inner {
                 @include sp {
@@ -442,7 +815,7 @@
                     }
                     @include pc {
                         margin-left: 80px;
-                        padding-top: 165px;
+                        padding-top: 295px;
                     }
                     h2 {
                         @include sp {
@@ -490,12 +863,13 @@
                     .badge {
                         position: absolute;
                         @include sp {
-                            top: 56vw;
+                            top: 62vw;
                             right: get_vw(85);
                         }
                         @include pc {
-                            top: 343px;
+                            top: 267px;
                             right: 0;
+                            width: 238px;
                         }
                         .logo {
                             @include sp {
@@ -921,32 +1295,12 @@
             background-color: #fff;
             color: $blueColor;
             @include sp {
-                padding: get_vw(150) 0 0 0;
+                padding: get_vw(150) 0 get_vw(110) 0;
             }
             @include pc {
-                padding: 215px 0 0 0;
+                padding: 215px 0 150px 0;
             }
-            &:before {
-                content: "";
-                display: block;
-                position: absolute;
-                @include sp {
-                    background-image: url(../images/bg_002_sp.png);
-                    background-position: center top;
-                    background-size: get_vw(750) auto;
-                    width: 100%;
-                    height: get_vw(90);
-                    top: get_vw(-90);
-                }
-                @include pc {
-                    background-image: url(../images/bg_002_pc@2x.png);
-                    background-position: center top;
-                    background-repeat: repeat-x;
-                    width: 100%;
-                    height: 90px;
-                    top: -90px;
-                }
-            }
+
             .inner {
                 h2 {
                     text-align: center;
@@ -1096,7 +1450,7 @@
                                                 width: get_vw(102);
                                             }
                                             @include pc {
-                                                width: 79px;
+                                                width: 80px;
                                             }
                                         }
                                         &.size2L {
@@ -1145,7 +1499,7 @@
                                                 width: get_vw(102);
                                             }
                                             @include pc {
-                                                width: 79px;
+                                                width: 80px;
                                             }
                                         }
                                         &.size2L {
@@ -1209,17 +1563,17 @@
                                                 width: get_vw(108);
                                             }
                                             @include pc {
-                                                width: 83px;
+                                                width: 80px;
                                             }
                                         }
                                         &.size600 {
                                             @include pc {
-                                                width: 82px;
+                                                width: 83px;
                                             }
                                         }
                                         &.size2L {
                                             @include pc {
-                                                width: 123px;
+                                                width: 125px;
                                             }
                                         }
                                         &.size500_tyouki {
@@ -1381,6 +1735,52 @@
                                 a {
                                     @include sp {
                                         width: get_vw(290);
+                                    }
+                                }
+                            }
+                        }
+                        &.others {
+                            @include sp {
+                                margin-top: get_vw(120);
+                            }
+                            @include pc {
+                                margin-top: 200px;
+                            }
+                            ul {
+                                @include sp {
+                                    margin: 0 auto;
+                                    width: get_vw(640);
+                                }
+                                @include pc {
+                                    display: flex;
+                                    justify-content: space-between;
+                                    margin: 0 auto;
+                                    width: 680px;
+                                }
+                                li {
+                                    margin: 0;
+                                    &:last-child {
+                                        @include sp {
+                                            margin-left: 3vw;
+                                        }
+                                    }
+                                    a {
+                                        @include sp {
+                                            width: get_vw(290);
+                                        }
+                                    }
+                                    .size600 {
+                                        &.size600 {
+                                            @include sp {
+                                                width: get_vw(102);
+                                            }
+                                            @include pc {
+                                                width: 80px;
+                                            }
+                                        }
+                                        @include pc {
+                                            width: 80px;
+                                        }
                                     }
                                 }
                             }
@@ -1639,15 +2039,13 @@
         &.point {
             background-position: center top;
             color: #fff;
+            background-size: cover;
             @include sp {
-                background-image: url(../images/bg_001_sp.png);
-                background-size: 100vw 100%;
-                margin: get_vw(180) 0 0 0;
-                padding: get_vw(195) 0 30vw 0;
+                background-image: url(../images/bg_001_sp.jpg);
+                padding: get_vw(165) 0 50vw 0;
             }
             @include pc {
-                background-image: url(../images/bg_001_pc@2x.png);
-                margin-top: 110px;
+                background-image: url(../images/bg_001_pc.jpg);
                 padding: 245px 0 270px 0;
             }
             .inner {
@@ -1730,6 +2128,11 @@
                         @include sp {
                             margin-top: get_vw(43);
                         }
+                        .swiper-wrapper {
+                            @include sp {
+                                align-items: stretch;
+                            }
+                        }
                         .initiatives_box {
                             position: relative;
                             margin: 0 auto;
@@ -1740,10 +2143,11 @@
                                 margin: 0 get_vw(50);
                                 padding: get_vw(40);
                                 width: get_vw(580) !important;
+                                height: auto;
                             }
                             @include pc {
                                 border-radius: 10px;
-                                margin: 0 25px;
+                                // margin: 0 25px;
                                 padding: 42px 25px 30px 25px;
                                 width: 620px !important;
                                 height: 720px;
@@ -1753,7 +2157,7 @@
                                 font-weight: 700;
                                 text-align: center;
                                 line-height: 1.6;
-                                letter-spacing: 0.08em;
+                                letter-spacing: 0.05em;
                                 @include sp {
                                     border-bottom: get_vw(4) solid #5ba1e6;
                                     font-size: get_vw(40);
@@ -1895,8 +2299,8 @@
                         .slick-slide {
                             height: auto !important;
                         }
-                        .slick-prev,
-                        .slick-next {
+                        .swiper-button-prev,
+                        .swiper-button-next {
                             position: absolute;
                             margin: auto;
                             top: 0;
@@ -1924,8 +2328,11 @@
                                     }
                                 }
                             }
+                            &:after {
+                                display: none;
+                            }
                         }
-                        .slick-prev {
+                        .swiper-button-prev {
                             background-image: url(../images/slick_btn_prev@2x.png);
                             @include sp {
                                 left: -90vw;
@@ -1934,7 +2341,7 @@
                                 left: -670px;
                             }
                         }
-                        .slick-next {
+                        .swiper-button-next {
                             background-image: url(../images/slick_btn_next@2x.png);
                             @include sp {
                                 right: -90vw;
@@ -1946,170 +2353,12 @@
                     }
                 }
             }
-            .drop_001 {
+            .inner.links {
                 @include sp {
-                    display: none;
+                    margin-top: 20vw;
                 }
                 @include pc {
-                    top: 0px;
-                    right: 80px;
-                }
-            }
-            .drop_002 {
-                @include sp {
-                    display: none;
-                }
-                @include pc {
-                    animation-delay: 0.8s;
-                    top: 800px;
-                    left: 120px;
-                }
-            }
-        }
-        &.cm {
-            background-color: #fff;
-            color: $blueColor;
-            @include sp {
-                margin-top: get_vw(-45);
-                padding: 0 0 43vw 0;
-            }
-            @include pc {
-                padding: 215px 0 0 0;
-                text-align: center;
-            }
-            &:before {
-                content: "";
-                display: block;
-                position: absolute;
-                @include sp {
-                    background-image: url(../images/bg_002_sp.png);
-                    background-position: center top;
-                    background-size: get_vw(750) auto;
-                    width: 100%;
-                    height: get_vw(90);
-                    top: get_vw(-90);
-                }
-                @include pc {
-                    background-image: url(../images/bg_002_pc@2x.png);
-                    background-position: center top;
-                    background-repeat: repeat-x;
-                    width: 100%;
-                    height: 90px;
-                    top: -90px;
-                }
-            }
-            .inner {
-                text-align: center;
-                h2 {
-                    @include sp {
-                        padding-top: get_vw(150);
-                    }
-                    @include pc {
-                        margin-bottom: 220px;
-                    }
-
-                    p {
-                        text-align: center;
-                    }
-                    &:after {
-                        background-image: url(../images/h_bline_003@2x.png);
-                        margin: auto;
-                        left: 0;
-                        right: 0;
-                        @include sp {
-                            bottom: -7vw;
-                            width: get_vw(491);
-                            height: get_vw(34);
-                        }
-                        @include pc {
-                            bottom: -55px;
-                            width: 678px;
-                            height: 47px;
-                        }
-                    }
-                }
-                .lead {
-                    color: $blueColor;
-                    @include sp {
-                        font-size: get_vw(25);
-                        margin-top: get_vw(140);
-                    }
-                    @include pc {
-                        font-size: 25px;
-                        line-height: 1;
-                        margin-bottom: 100px;
-                    }
-                }
-                .cs {
-                    font-weight: 700;
-                    letter-spacing: 0.2em;
-                    @include sp {
-                        font-size: get_vw(51);
-                        margin-top: get_vw(360);
-                    }
-                    @include pc {
-                        font-size: 50px;
-                    }
-                }
-                a.movie {
-                    display: block;
-                    margin: 0 auto;
-                    @include sp {
-                        margin-top: 10vw;
-                        width: get_vw(677);
-                    }
-                    @include pc {
-                        width: 392px;
-                        height: 91px;
-                        overflow: hidden;
-                    }
-                    img {
-                        position: relative;
-                        width: 100%;
-                        height: auto;
-                    }
-                }
-            }
-            .drop_001 {
-                @include sp {
-                    top: 0;
-                    left: get_vw(75);
-                }
-                @include pc {
-                    top: -50px;
-                    left: 60px;
-                    animation-delay: 0.5s;
-                }
-            }
-            .drop_002 {
-                @include sp {
-                    animation-delay: 0.75s;
-                    top: -5vw;
-                    right: get_vw(75);
-                }
-                @include pc {
-                    top: 0px;
-                    right: 40px;
-                }
-            }
-        }
-        &.links {
-            color: #fff;
-            @include sp {
-                background-image: url(../images/bg_001_sp.png);
-                background-size: 100vw auto;
-                margin: 0 0 0 0;
-                padding: get_vw(195) 0 get_vw(120) 0;
-            }
-            @include pc {
-                background-image: url(../images/bg_001_pc@2x.png);
-                background-position: center top;
-                margin-top: 250px;
-                padding: 245px 0 125px 0;
-                text-align: center;
-            }
-            .inner {
-                @include pc {
+                    margin-top: 150px;
                     width: 830px;
                 }
                 h2 {
@@ -2128,7 +2377,7 @@
                     margin: 0 auto;
                     @include sp {
                         margin: 0 auto;
-                        width: get_vw(580);
+                        width: get_vw(600);
                     }
                     @include pc {
                         display: flex;
@@ -2221,160 +2470,58 @@
                     }
                 }
             }
-        }
-        &.lemon {
-            background-position: center;
-            background-repeat: no-repeat;
-            @include sp {
-                background-image: url(../images/lemon_mv_sp.png);
-                background-size: get_vw(750) auto;
-                background-position: center top;
-                margin-top: -12vw;
-            }
-            @include pc {
-                background-image: url(../images/lemon_mv.png);
-                background-size: 2000px auto;
-                margin-top: -88px;
-            }
-            .inner {
+            .drop_001 {
                 @include sp {
-                    height: 281vw;
-                    padding-top: 12vw;
+                    display: none;
                 }
                 @include pc {
-                    height: 1470px;
-                    padding-top: 250px;
+                    top: 0px;
+                    right: 80px;
                 }
-                h2 {
-                    color: $blueColor;
-                    @include sp {
-                        padding-top: get_vw(150);
-                    }
-                    @include pc {
-                        margin-bottom: 250px;
-                    }
+            }
+            .drop_002 {
+                @include sp {
+                    display: none;
+                }
+                @include pc {
+                    animation-delay: 0.8s;
+                    top: 800px;
+                    left: 120px;
+                }
+            }
+        }
 
-                    p {
-                        text-align: center;
-                    }
-                    &:after {
-                        background-image: url(../images/h_bline_007@2x.png);
-                        margin: auto;
-                        left: 0;
-                        right: 0;
-                        @include sp {
-                            bottom: -7vw;
-                            width: get_vw(491);
-                            height: get_vw(34);
-                        }
-                        @include pc {
-                            left: 70px;
-                            bottom: -55px;
-                            width: 679px;
-                            height: 47px;
-                        }
-                    }
+        &.links {
+            color: #fff;
+            @include sp {
+                background-image: url(../images/bg_001_sp.jpg);
+                background-size: cover;
+                margin: 0 0 0 0;
+                padding: get_vw(195) 0 get_vw(120) 0;
+            }
+            @include pc {
+                background-image: url(../images/bg_001_pc@2x.png);
+                background-position: center top;
+                margin-top: 250px;
+                padding: 245px 0 125px 0;
+                text-align: center;
+            }
+        }
+        &.lemon2 {
+            background-position: center top;
+            background-repeat: no-repeat;
+            @include pc {
+                background-image: url(../images/lemon2_mv@2x.jpg);
+                background-size: 2000px auto;
+            }
+            .inner {
+                @include pc {
+                    width: 1120px;
+                    height: 1000px;
                 }
-
-                .copy {
-                    position: absolute;
-                    &.new {
-                        @include sp {
-                            width: get_vw(134);
-                            height: auto;
-                            top: 72vw;
-                            left: 13vw;
-                        }
-                        @include pc {
-                            width: 151px;
-                            height: auto;
-                            top: 467px;
-                            left: 330px;
-                        }
-                    }
-                    &.copy_001 {
-                        @include sp {
-                            top: 117vw;
-                            left: get_vw(111);
-                        }
-                        @include pc {
-                            // top: 636px;
-                            top: 393px;
-                            left: 70px;
-                        }
-                        img {
-                            height: auto;
-                            @include sp {
-                                width: get_vw(67);
-                            }
-                            @include pc {
-                                width: 86px;
-                            }
-                        }
-                    }
-                    &.copy_002 {
-                        @include sp {
-                            top: get_vw(450);
-                            left: get_vw(550);
-                        }
-                        @include pc {
-                            top: 387px;
-                            left: 657px;
-                        }
-                        img {
-                            height: auto;
-                            @include sp {
-                                width: get_vw(110);
-                            }
-                            @include pc {
-                                width: 432px;
-                            }
-                        }
-                    }
-                    &.copy_003 {
-                        @include sp {
-                            top: 187vw;
-                            left: 22.5vw;
-                        }
-                        @include pc {
-                            top: 622px;
-                            left: 657px;
-                        }
-                        img {
-                            height: auto;
-                            @include sp {
-                                width: get_vw(454);
-                            }
-                            @include pc {
-                                width: 451px;
-                            }
-                        }
-                    }
-                }
-                .text {
-                    position: absolute;
-                    img {
-                        width: 100%;
-                        height: auto;
-                    }
-                    &.text_001 {
-                        @include sp {
-                            width: get_vw(124);
-                            top: 234vw;
-                            left: 0;
-                            right: 0;
-                            margin: auto;
-                        }
-                        @include pc {
-                            width: 110px;
-                            top: 992px;
-                            left: 807px;
-                        }
-                    }
-                }
-
                 a.btn {
-                    color: $blueColor;
+                    background-color: #fff;
+                    color: #004098;
                     display: block;
                     font-weight: 700;
                     text-align: center;
@@ -2384,49 +2531,30 @@
                     left: 0;
                     right: 0;
                     @include sp {
-                        border: 2px solid $blueColor;
+                        border: 2px solid #004098;
                         border-radius: 50px;
                         width: get_vw(280);
                         font-size: 3.2vw;
-                        top: 249vw;
+                        margin-top: 9vw;
                         padding: 0.6em 0;
+                        bottom: get_vw(100);
+                        z-index: +1;
                     }
                     @include pc {
-                        border: 3px solid $blueColor;
+                        border: 3px solid #004098;
                         border-radius: 50px;
                         width: 275px;
                         font-size: 24px;
                         padding: 0.7em 0;
-                        top: 1150px;
+                        bottom: 128px;
                         transition: 0.5s;
                     }
                     &:hover {
                         @include pc {
-                            background-color: $blueColor;
+                            background-color: #004098;
                             color: #fff;
                         }
                     }
-                }
-            }
-            .drop_001 {
-                @include sp {
-                    top: -10vw;
-                    left: get_vw(75);
-                }
-                @include pc {
-                    top: -20px;
-                    left: 30px;
-                }
-            }
-            .drop_002 {
-                animation-delay: 0.8s;
-                @include sp {
-                    top: 0;
-                    right: get_vw(75);
-                }
-                @include pc {
-                    top: -30px;
-                    right: 30px;
                 }
             }
         }
@@ -2434,25 +2562,23 @@
             background-position: center top;
             background-repeat: no-repeat;
             @include sp {
-                background-image: url(../images/sayu_bg_sp.png);
-                background-size: 100vw auto;
-                margin-top: -12vw;
+                background-image: url(../images/sayu_bg_sp.jpg);
+                background-size: cover;
             }
             @include pc {
-                background-image: url(../images/sayu_bg.png);
+                background-image: url(../images/sayu_bg.jpg);
                 background-size: 2000px auto;
                 width: 100%;
-                margin-top: -90px;
             }
             .inner {
                 @include sp {
                     width: 100%;
                     // height: get_vw(1850);
-                    padding: 40vw 0 30vw 0;
+                    padding: get_vw(150) 0 get_vw(110) 0;
                 }
                 @include pc {
                     width: 1120px;
-                    height: 1295px;
+                    height: 1000px;
                 }
                 p {
                     @include sp {
@@ -2473,7 +2599,7 @@
                         @include pc {
                             width: 379px;
                             left: 610px;
-                            top: 252px;
+                            top: 110px;
                         }
                     }
                     &.label {
@@ -2483,14 +2609,14 @@
                         }
                         @include pc {
                             width: 516px;
-                            top: 430px;
+                            top: 230px;
                             left: 50px;
                         }
                     }
                 }
                 a.btn {
                     background-color: #fff;
-                    color: #c1551e;
+                    color: #dd5511;
                     display: block;
                     font-weight: 700;
                     text-align: center;
@@ -2499,7 +2625,7 @@
                     left: 0;
                     right: 0;
                     @include sp {
-                        border: 2px solid #c1551e;
+                        border: 2px solid #dd5511;
                         border-radius: 50px;
                         width: get_vw(280);
                         font-size: 3.2vw;
@@ -2508,17 +2634,17 @@
                     }
                     @include pc {
                         position: absolute;
-                        border: 3px solid #c1551e;
+                        border: 3px solid #dd5511;
                         border-radius: 50px;
                         width: 275px;
                         font-size: 24px;
                         padding: 0.7em 0;
-                        top: 994px;
+                        bottom: 128px;
                         transition: 0.5s;
                     }
                     &:hover {
                         @include pc {
-                            background-color: #c1551e;
+                            background-color: #dd5511;
                             color: #fff;
                         }
                     }
@@ -2531,6 +2657,292 @@
         transition: 1s;
         &.is-active {
             opacity: 1;
+        }
+    }
+
+    .swiper-pagination {
+        position: absolute;
+        display: flex;
+        justify-content: space-between;
+        @include sp {
+            width: get_vw(90);
+            margin: 8vw auto 0 auto;
+        }
+        @include pc {
+            height: 15px !important;
+            margin: auto;
+            left: 0;
+            right: 0;
+            top: auto;
+            bottom: -35px;
+            width: 315px;
+        }
+        .swiper-pagination-bullet {
+            box-sizing: border-box;
+            background-color: #1b3f8b;
+            opacity: 1;
+            @include sp {
+                width: get_vw(15);
+                height: get_vw(15);
+            }
+            @include pc {
+                width: 15px;
+                height: 15px;
+            }
+            &.swiper-pagination-bullet-active {
+                background-color: #fff;
+                border: 2px solid #1b3f8b;
+            }
+        }
+    }
+}
+
+// Swier Option
+.rakuwaza-slider {
+    .swiper-pager {
+        position: absolute;
+        margin: auto;
+        left: 0;
+        right: 0;
+        @include sp {
+            width: get_vw(696);
+            top: 13.5vw;
+        }
+        @include pc {
+            width: 490px;
+            max-width: 95%;
+            top: 80px;
+        }
+    }
+    .swiper-button-prev,
+    .swiper-button-next {
+        position: absolute;
+        z-index: 10;
+        background-color: #fff;
+        border-radius: 50%;
+        margin: auto;
+        box-shadow: 0px 0px 15px -5px #a3a3a3;
+        @include sp {
+            width: get_vw(65);
+            height: get_vw(65);
+            top: auto;
+            bottom: -12vw;
+        }
+
+        @include pc {
+            // top: 50%;
+            // transform: translateY(-50%);
+            width: 60px;
+            height: 60px;
+        }
+        color: #1b3f8b;
+        &:after {
+            @include sp {
+                font-size: get_vw(24) !important;
+            }
+            @include pc {
+                font-size: 24px !important;
+            }
+        }
+    }
+    .swiper-button-next {
+        right: 0;
+    }
+    .swiper-button-prev {
+        left: 0;
+    }
+}
+// イラストモーダル
+.illust-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+
+    &.is-active {
+        display: block;
+    }
+
+    &__overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(#1b3f8b, 1);
+        cursor: pointer;
+    }
+
+    &__content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 1;
+        @include sp {
+            width: get_vw(670);
+        }
+        @include pc {
+            width: 670px;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+        }
+        &:before {
+            content: "";
+            display: block;
+            background-image: url(../images/rakuwaza/title@2x.png);
+            background-size: contain;
+            position: absolute;
+            margin: auto;
+            left: 0;
+            right: 0;
+            @include pc {
+                width: 304px;
+                height: 42px;
+                top: -85px;
+            }
+        }
+    }
+
+    &__close {
+        position: fixed;
+        border: none;
+        cursor: pointer;
+        font-size: 0;
+        z-index: 2;
+        line-height: 1;
+        background-image: url(../images/rakuwaza/close@2x.png);
+        background-size: contain;
+        background-color: transparent;
+        top: auto;
+        @include sp {
+            width: get_vw(50);
+            height: get_vw(50);
+            right: 0;
+            bottom: get_vw(-290);
+        }
+        @include pc {
+            width: 50px;
+            height: 50px;
+            bottom: -85px;
+            right: -180px;
+        }
+    }
+
+    .illust-prev,
+    .illust-next {
+        position: absolute;
+        z-index: 10;
+        background-color: #fff;
+        border-radius: 50%;
+        @include sp {
+            width: get_vw(65);
+            height: get_vw(65);
+            top: auto;
+            bottom: -12vw;
+        }
+
+        @include pc {
+            top: 50%;
+            transform: translateY(-50%);
+            width: 60px;
+            height: 60px;
+        }
+        color: #1b3f8b;
+        &:after {
+            @include sp {
+                font-size: get_vw(24) !important;
+            }
+            @include pc {
+                font-size: 24px !important;
+            }
+        }
+    }
+
+    .illust-prev {
+        @include sp {
+            left: 0;
+        }
+        @include pc {
+            left: -180px;
+        }
+    }
+
+    .illust-next {
+        @include sp {
+            right: 0;
+        }
+        @include pc {
+            right: -180px;
+        }
+    }
+}
+
+.yt-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    &.is-open {
+        display: block;
+    }
+
+    &__overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.8);
+        cursor: pointer;
+    }
+
+    &__inner {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: min(90%, 900px);
+    }
+
+    &__close {
+        position: absolute;
+        right: 0;
+        font-size: 0;
+        border: none;
+        cursor: pointer;
+        line-height: 1;
+        background-image: url(../images/close@2x.png);
+        background-size: contain;
+        background-color: transparent;
+        top: auto;
+        @include sp {
+            width: get_vw(50);
+            height: get_vw(50);
+            right: 0;
+            bottom: get_vw(-290);
+        }
+        @include pc {
+            width: 50px;
+            height: 50px;
+            bottom: -100px;
+            right: 0px;
+        }
+    }
+
+    &__iframe-wrap {
+        position: relative;
+        padding-top: 56.25%; // 16:9
+
+        iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
         }
     }
 }
