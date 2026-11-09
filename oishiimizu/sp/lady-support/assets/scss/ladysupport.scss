@@ -1,0 +1,1242 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap");
+@import "mq";
+
+// ==========================
+// Variables
+// ==========================
+$color-line: #eef0f4;
+$color-text: #1f2430;
+$color-q: #14b89a;
+$color-a: #ec4899;
+$color-icon-bg: #d9dde3;
+$color-icon-bg-open: #14b89a;
+$color-arrow: #b3b3b3;
+$shadow: 0 4px 16px rgba(20, 30, 60, 0.06);
+
+$radius-card: 14px;
+$radius-icon: 8px;
+$badge-size: 34px;
+$icon-size: 30px;
+
+// ==========================
+// Mixins
+// ==========================
+@mixin badge($bg) {
+    flex: 0 0 auto;
+    width: $badge-size;
+    height: $badge-size;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 15px;
+    color: #fff;
+    background: $bg;
+}
+
+#lady-support {
+    color: #5b5b5b;
+    width: 100%;
+    overflow-x: hidden;
+
+    font-family: "Noto Sans JP", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    .inner {
+        position: relative;
+        @include pc {
+            margin-left: auto;
+            margin-right: auto;
+            width: 1040px;
+        }
+    }
+    a img {
+        transition: 0.3s;
+        &:hover {
+            @include pc {
+                opacity: 0.7;
+            }
+        }
+    }
+    p {
+        text-align: left;
+        @include sp {
+            font-size: get_vw(14);
+            line-height: 1.6;
+        }
+        @include pc {
+            font-size: 14px;
+            line-height: 1.55;
+        }
+    }
+    img {
+        width: 100%;
+        height: auto;
+    }
+    .fixed_logo_wrap {
+        background-color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        top: 0;
+        left: 0;
+        position: fixed;
+        width: 100vw;
+        z-index: 10;
+        @include sp {
+            height: get_vw(70);
+        }
+        @include pc {
+            height: 110px;
+        }
+        img {
+            @include sp {
+                width: get_vw(60);
+            }
+            @include pc {
+                width: 96px;
+                height: auto;
+            }
+        }
+    }
+
+    section {
+        .inner {
+            @include sp {
+                margin: 0 get_vw(15);
+            }
+        }
+        &.mainvisual {
+            background-size: cover;
+            @include sp {
+                background-image: url(../images/mv_bg_sp@2x.jpg);
+                margin-top: get_vw(70);
+            }
+            @include pc {
+                background-image: url(../images/mv_bg@2x.jpg);
+                margin-top: 110px;
+            }
+            .inner {
+                @include sp {
+                    padding: get_vw(20) 0 get_vw(50) 0;
+                }
+                @include pc {
+                    height: 1200px;
+                }
+                h1 {
+                    @include sp {
+                        width: 86vw;
+                        margin-top: 3vw;
+                    }
+                    @include pc {
+                        position: absolute;
+                        width: 647px;
+                        height: auto;
+                        margin: auto;
+                        left: 0;
+                        right: 0;
+                        top: 585px;
+                    }
+                }
+                p {
+                    &.copy {
+                        @include pc {
+                            position: absolute;
+                            width: 672px;
+                            top: 70px;
+                            right: -10px;
+                        }
+                    }
+                    &.catch {
+                        @include sp {
+                            width: 85vw;
+                            margin-top: 4vw;
+                        }
+                        @include pc {
+                            position: absolute;
+                            width: 577px;
+                            margin: auto;
+                            left: 0;
+                            right: 0;
+                            top: 790px;
+                        }
+                    }
+                    &.note {
+                        @include sp {
+                            position: absolute;
+                            width: 5.5vw;
+                            top: 66vw;
+                            left: 66vw;
+                        }
+                        @include pc {
+                            position: absolute;
+                            width: 26px;
+                            left: 95px;
+                            top: 405px;
+                        }
+                    }
+                    &.small {
+                        @include sp {
+                            font-size: get_vw(10);
+                            line-height: 1.75;
+                            margin-top: get_vw(22);
+                            text-align: center;
+                        }
+                        @include pc {
+                            position: absolute;
+                            font-size: 12px;
+                            top: 528px;
+                            left: 520px;
+                        }
+                    }
+                }
+                .efficacy {
+                    @include sp {
+                        margin-top: 5.5vw;
+                    }
+                    @include pc {
+                        position: absolute;
+                        width: 554px;
+                        top: 244px;
+                        right: 45px;
+                    }
+                }
+                .product {
+                    z-index: 2;
+                    @include sp {
+                        width: 80vw;
+                        left: 20.5vw;
+                        position: relative;
+                        margin-top: 3vw;
+                    }
+                    @include pc {
+                        position: absolute;
+                        width: 555px;
+                        top: 46px;
+                        left: 115px;
+                    }
+                }
+                .cp2305 {
+                    position: absolute;
+                    z-index: 1;
+                    @include sp {
+                        width: 55vw;
+                        top: 29vw;
+                        left: -17vw;
+                    }
+                    @include pc {
+                        width: 334px;
+                        top: 54px;
+                        left: -143px;
+                    }
+                }
+
+                .caption {
+                    @include sp {
+                        margin-top: get_vw(30);
+                    }
+                    @include pc {
+                        position: relative;
+                        top: 885px;
+                    }
+                    div {
+                        border: 1px solid #000;
+                        @include sp {
+                            padding: get_vw(10);
+                        }
+                        @include pc {
+                            width: 850px;
+                            margin: 0 auto;
+                            padding: 25px;
+                        }
+                        &.noborder {
+                            border: 0;
+                        }
+                        p {
+                            @include sp {
+                                font-size: get_vw(10);
+                                line-height: 1.5;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        &.trouble {
+            @include sp {
+                background-image: url(../images/sec_02_bg_sp@2x.jpg);
+                background-size: cover;
+            }
+            @include pc {
+                background-image: url(../images/sec_02_bg@2x.jpg);
+            }
+            .inner {
+                @include sp {
+                    padding: 4vw 0 get_vw(60) 0;
+                }
+                @include pc {
+                    padding-top: 50px;
+                }
+                h2 {
+                    @include sp {
+                        width: 99vw;
+                        position: relative;
+                        left: -6.5vw;
+                    }
+                    @include pc {
+                        width: 635px;
+                        margin-left: -40px;
+                    }
+                }
+                .pattern {
+                    @include sp {
+                        width: get_vw(326);
+                        display: grid;
+                        grid-template-columns: repeat(2, 1fr);
+                        gap: 0 7vw;
+                    }
+                    @include pc {
+                        display: flex;
+                        justify-content: space-between;
+                        width: 973px;
+                        margin-top: 10px;
+                    }
+                    p {
+                        @include sp {
+                            display: inline-block;
+                            width: get_vw(150);
+                        }
+                        @include pc {
+                            width: 301px;
+                        }
+                        &:nth-of-type(2) {
+                            @include sp {
+                            }
+                            @include pc {
+                                margin-top: 40px;
+                            }
+                        }
+                        &:last-of-type {
+                            @include sp {
+                                grid-column: 1 / -1;
+                                justify-self: center;
+                                max-width: calc(50% - 20px);
+                            }
+                        }
+                    }
+                }
+                .point {
+                    position: relative;
+                    @include sp {
+                        padding-top: 75vw;
+                    }
+                    @include pc {
+                        // background-image: url(../images/sec_02_bg_circle@2x.png);
+                        // background-size: 1532px auto;
+                        // background-position: center;
+                        width: 100%;
+                        height: 923px;
+                        // margin-left: -245px;
+                    }
+                    &:after {
+                        content: "";
+                        position: absolute;
+
+                        @include pc {
+                            background-image: url(../images/sec_02_bg_circle@2x.png);
+                            background-size: contain;
+                            background-repeat: no-repeat;
+                            background-position: center;
+                            width: 1532px;
+                            height: 923px;
+                            left: -245px;
+                            top: 0;
+                        }
+                    }
+                    .points_3 {
+                        @include sp {
+                            width: 72vw;
+                            position: absolute;
+                            left: -14vw;
+                            top: 12vw;
+                        }
+                        @include pc {
+                            position: absolute;
+                            z-index: 5;
+                            width: 544px;
+                            top: 130px;
+                            left: 45px;
+                        }
+                    }
+                    .product {
+                        @include sp {
+                            position: absolute;
+                            width: 64.5vw;
+                            top: 11vw;
+                            right: -29vw;
+                        }
+                        @include pc {
+                            position: absolute;
+                            z-index: 5;
+                            width: 554px;
+                            top: 85px;
+                            right: -126px;
+                        }
+                    }
+                    .text {
+                        @include pc {
+                            position: absolute;
+                            z-index: 5;
+                            width: 795px;
+                            margin: auto;
+                            left: 0;
+                            right: 0;
+                            bottom: 185px;
+                        }
+                    }
+                }
+            }
+        }
+        &.report {
+            background-color: #f8f2f5;
+            background-image: linear-gradient(to bottom, #f3d6e7 0, #f8f2f5 150px, #f8f2f5 100%);
+            .inner {
+                @include sp {
+                    padding: 16vw 0 get_vw(100) 0;
+                }
+                @include pc {
+                    padding: 120px 0 55px 0;
+                    width: 1097px;
+                }
+                h2 {
+                    position: relative;
+                    @include pc {
+                        width: 744px;
+                    }
+                    img {
+                        position: relative;
+                        z-index: 2;
+                    }
+                    &:after {
+                        content: "";
+                        background-image: url(../images/sec_03_hbg@2x.png);
+                        background-size: contain;
+                        background-repeat: no-repeat;
+                        position: absolute;
+                        z-index: 1;
+                        @include sp {
+                            width: get_vw(179);
+                            height: get_vw(118);
+                            top: -12vw;
+                            right: -4vw;
+                        }
+                        @include pc {
+                            width: 307px;
+                            height: 203px;
+                            top: -65px;
+                            right: -135px;
+                        }
+                    }
+                }
+                .slider_frame {
+                    background-color: #fff;
+                    position: relative;
+                    @include sp {
+                        border-radius: get_vw(20);
+                        width: get_vw(345);
+                        margin-top: 6vw;
+                        padding: get_vw(35) 0 get_vw(30) 0;
+                    }
+                    @include pc {
+                        border-radius: 20px;
+                        margin-top: 80px;
+                        width: 1090px;
+                        padding: 50px 0;
+                    }
+                }
+                .slider {
+                    @include pc {
+                        margin: 0 auto;
+                        width: 688px;
+                    }
+                    @include sp {
+                        margin: 0 auto;
+                        width: get_vw(306);
+                    }
+
+                    .swiper-wrapper {
+                        @include pc {
+                            height: 412px;
+                        }
+                    }
+                    .swiper-slide {
+                        @include pc {
+                            width: 688px !important;
+                        }
+                    }
+                }
+                .swiper-button-prev,
+                .swiper-button-next {
+                    margin-top: 0;
+                    transform: translateY(-50%);
+                    background-color: transparent;
+                    @include sp {
+                        width: get_vw(13);
+                        height: get_vw(32);
+                        top: 57.5%;
+                    }
+                    @include pc {
+                        width: 30px;
+                        height: 80px;
+                        top: 44.5%;
+                    }
+                    &::after {
+                        content: "";
+                        display: block;
+                        width: 0;
+                        height: 0;
+                    }
+                }
+                .swiper-button-prev {
+                    @include sp {
+                        left: 0;
+                    }
+                    @include pc {
+                        left: 120px;
+                    }
+                    &::after {
+                        @include sp {
+                            border-top: 4.5vw solid transparent;
+                            border-bottom: 4.5vw solid transparent;
+                            border-right: 3.5vw solid $color-arrow;
+                        }
+                        @include pc {
+                            border-top: 40px solid transparent;
+                            border-bottom: 40px solid transparent;
+                            border-right: 30px solid $color-arrow;
+                        }
+                    }
+                }
+                .swiper-button-next {
+                    @include sp {
+                        right: 0;
+                    }
+                    @include pc {
+                        right: 120px;
+                    }
+                    &::after {
+                        @include sp {
+                            border-top: 4.5vw solid transparent;
+                            border-bottom: 4.5vw solid transparent;
+                            border-left: 3.5vw solid $color-arrow;
+                        }
+                        @include pc {
+                            border-top: 40px solid transparent;
+                            border-bottom: 40px solid transparent;
+                            border-left: 30px solid $color-arrow;
+                        }
+                    }
+                }
+                .swiper-pagination {
+                    position: static;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    @include sp {
+                        margin-top: get_vw(10);
+                    }
+                    @include pc {
+                        margin-top: 24px;
+                    }
+                    .swiper-pagination-bullet {
+                        background-color: #b5b5b5;
+                        border: 2px solid #b5b5b5;
+                        opacity: 1;
+                        @include sp {
+                            width: get_vw(8);
+                            height: get_vw(8);
+                            margin: 0 get_vw(6);
+                        }
+                        @include pc {
+                            width: 10px;
+                            height: 10px;
+                            margin: 0 6px;
+                        }
+                        &.swiper-pagination-bullet-active {
+                            background-color: #fff;
+                            border: 2px solid #000;
+                        }
+                    }
+                }
+                p.caption {
+                    display: inline-block;
+                    @include sp {
+                        margin: get_vw(10) auto 0;
+                        font-size: get_vw(10);
+                        line-height: 1.5;
+                        width: get_vw(300);
+                    }
+                    @include pc {
+                        margin: 15px auto 0;
+                        font-size: 12px;
+                        line-height: 1.8;
+                    }
+                }
+                .outline {
+                    background-color: #fff;
+                    position: relative;
+                    @include sp {
+                        border-radius: get_vw(20);
+                        margin-top: get_vw(55);
+                        padding: get_vw(40) get_vw(20) get_vw(30);
+                    }
+                    @include pc {
+                        border-radius: 20px;
+                        padding: 60px 100px 45px;
+                        width: 1000px;
+                        margin: 135px auto 0 auto;
+                    }
+                    h3 {
+                        position: absolute;
+                        background-color: #b5b5b5;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        margin: auto;
+                        left: 0;
+                        right: 0;
+                        @include sp {
+                            width: get_vw(135);
+                            height: get_vw(35);
+                            top: -4vw;
+                        }
+                        @include pc {
+                            width: 255px;
+                            height: 55px;
+                            top: -28px;
+                        }
+                        span {
+                            color: #fff;
+                            @include sp {
+                                font-size: get_vw(20);
+                            }
+                            @include pc {
+                                font-size: 30px;
+                            }
+                        }
+                    }
+                    p {
+                        @include sp {
+                            text-align: justify;
+                        }
+                    }
+                }
+                .correlation {
+                    background-color: #fff;
+                    @include sp {
+                        border-radius: get_vw(20);
+                        margin-top: get_vw(45);
+                    }
+                    @include pc {
+                        border-radius: 20px;
+                        margin-top: 100px;
+                    }
+                    .inner {
+                        @include sp {
+                            padding: get_vw(20) get_vw(15) get_vw(30);
+                        }
+                        @include pc {
+                            padding-top: 80px;
+                            width: 800px;
+                        }
+                        h3 {
+                            @include sp {
+                                margin-bottom: get_vw(15);
+                            }
+                            @include pc {
+                                width: 564px;
+                                margin-bottom: 30px;
+                            }
+                        }
+                        p {
+                            @include sp {
+                                text-align: justify;
+                            }
+                        }
+                        .route {
+                            background-color: #edf7f6;
+                            color: #1f3663;
+                            @include sp {
+                                border-radius: get_vw(15);
+                                margin-top: get_vw(10);
+                                padding: get_vw(15) get_vw(20);
+                            }
+                            @include pc {
+                                border-radius: 20px;
+                                margin-top: 30px;
+                                padding: 25px 35px;
+                            }
+                            h4 {
+                                font-weight: bold;
+                                @include sp {
+                                    font-size: 3.5vw;
+                                }
+                                @include pc {
+                                    font-size: 20px;
+                                }
+                            }
+                            ol {
+                                @include pc {
+                                    margin-top: 20px;
+                                }
+                                li {
+                                    list-style-type: auto;
+                                    list-style-position: inside;
+                                    text-align: left;
+                                    @include sp {
+                                        font-size: 3.5vw;
+                                        line-height: 1.6;
+                                        margin-top: 0.5em;
+                                    }
+                                    @include pc {
+                                        margin-top: 15px;
+                                    }
+                                }
+                            }
+                        }
+                        .mechanism {
+                            img {
+                                @include sp {
+                                    margin-top: get_vw(20);
+                                }
+                                @include pc {
+                                    margin-top: 35px;
+                                    width: 754px;
+                                }
+                            }
+                            p {
+                                @include sp {
+                                    margin-top: get_vw(30);
+                                }
+                                @include pc {
+                                    width: 686px;
+                                    margin: 30px auto 0 auto;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        &.product_info {
+            background-image: url(../images/sec_04_bg@2x.jpg);
+            @include pc {
+                background-size: cover;
+            }
+            .inner {
+                @include sp {
+                    padding: get_vw(45) 0 get_vw(65) 0;
+                }
+                @include pc {
+                    height: 920px;
+                }
+                .efficacy {
+                    @include sp {
+                        margin-top: 4vw;
+                    }
+                    @include pc {
+                        position: absolute;
+                        width: 660px;
+                        top: 195px;
+                        right: -5px;
+                    }
+                }
+                .product {
+                    @include sp {
+                        position: relative;
+                        width: 82vw;
+                        left: 20.5vw;
+                        z-index: 3;
+                    }
+                    @include pc {
+                        position: absolute;
+                        width: 555px;
+                        top: 110px;
+                        left: 120px;
+                        z-index: 3;
+                    }
+                }
+                .cp2305 {
+                    position: absolute;
+                    z-index: 1;
+                    @include sp {
+                        width: 53.5vw;
+                        top: 16vw;
+                        left: -17vw;
+                    }
+                    @include pc {
+                        width: 334px;
+                        top: 116px;
+                        left: -137px;
+                    }
+                }
+                p {
+                    &.note {
+                        position: absolute;
+                        z-index: 1;
+                        @include sp {
+                            width: 5.5vw;
+                            top: 52.5vw;
+                            left: 65vw;
+                        }
+                        @include pc {
+                            width: 26px;
+                            left: 95px;
+                            top: 480px;
+                        }
+                    }
+                    &.small {
+                        @include sp {
+                            font-size: get_vw(10);
+                            line-height: 1.75;
+                            margin-top: get_vw(22);
+                            text-align: center;
+                        }
+                        @include pc {
+                            position: absolute;
+                            font-size: 12px;
+                            top: 560px;
+                            left: 520px;
+                        }
+                    }
+                }
+                .btn {
+                    display: block;
+                    position: relative;
+                    margin: 0 auto;
+                    @include sp {
+                        margin-top: get_vw(40);
+                        width: get_vw(284);
+                    }
+                    @include pc {
+                        width: 487px;
+                        top: 700px;
+                    }
+                }
+            }
+        }
+        &.official {
+            a {
+                display: block;
+                @include sp {
+                    margin: get_vw(45) get_vw(15) 0;
+                }
+                @include pc {
+                    margin-top: 75px;
+                    width: 670px;
+                }
+            }
+        }
+        &.purchase {
+            @include sp {
+                margin-top: 15vw;
+            }
+            @include pc {
+                margin-top: 135px;
+            }
+            .inner {
+                h2 {
+                    @include sp {
+                        width: 60vw;
+                    }
+                    @include pc {
+                        width: 424px;
+                    }
+                }
+                .btn_wrap {
+                    @include sp {
+                        width: get_vw(283);
+                        margin: 0 auto;
+                    }
+                    @include pc {
+                        display: flex;
+                        justify-content: center;
+                        // justify-content: space-between;
+                        width: 100%;
+                        margin-top: 50px;
+                    }
+                    a {
+                        display: block;
+                        @include sp {
+                            margin-top: get_vw(40);
+                        }
+                        @include pc {
+                            width: 332px;
+                        }
+                    }
+                }
+            }
+        }
+        &.faq {
+            @include sp {
+                margin-top: get_vw(90);
+            }
+            @include pc {
+                margin-top: 200px;
+            }
+            .inner {
+                @include sp {
+                    padding-bottom: get_vw(110);
+                }
+                @include pc {
+                    padding-bottom: 170px;
+                }
+                h2 {
+                    color: #1f3663;
+                    @include sp {
+                        font-size: get_vw(26);
+                        letter-spacing: 0.04em;
+                        text-align: center;
+                    }
+
+                    @include pc {
+                        font-size: 40px;
+                        letter-spacing: 0.25em;
+                    }
+                }
+                .faq-list {
+                    margin: 0 auto;
+                    display: flex;
+                    flex-direction: column;
+                    @include sp {
+                        margin-top: get_vw(28);
+                        gap: get_vw(40);
+                    }
+
+                    @include pc {
+                        margin-top: 100px;
+                        width: 1000px;
+                        gap: 50px;
+                    }
+                }
+
+                .faq-item {
+                    background: #fff;
+                    border: 1px solid $color-line;
+                    border-radius: $radius-card;
+                    box-shadow: $shadow;
+                    overflow: hidden;
+                    text-align: left;
+
+                    // 開いている時のスタイルはここに集約
+                    &[open] {
+                        .toggle-icon {
+                            // background: $color-icon-bg-open;
+                            background-image: url(../images/sec_06_icon_minus.png);
+
+                            &::after {
+                                transform: translate(-50%, -50%) scaleY(0);
+                            }
+                        }
+                    }
+                }
+
+                .faq-q {
+                    display: flex;
+                    align-items: center;
+                    cursor: pointer;
+                    font-weight: 700;
+                    color: $color-text;
+                    line-height: 1.5;
+                    @include sp {
+                        font-size: get_vw(14);
+                        line-height: 1.6;
+                        gap: get_vw(10);
+                        padding: get_vw(25) get_vw(10);
+                    }
+                    @include pc {
+                        padding: 25px 40px 25px 60px;
+                        gap: 15px;
+                    }
+
+                    &-text {
+                        flex: 1;
+                    }
+                }
+
+                .badge {
+                    flex: 0 0 auto;
+                    @include sp {
+                        width: get_vw(34);
+                        height: get_vw(34);
+                        margin-top: get_vw(2);
+                    }
+
+                    @include pc {
+                        width: 50px;
+                        height: 50px;
+                    }
+                    img {
+                    }
+                    // &.q {
+                    //     @include badge($color-q);
+                    // }
+                    // &.a {
+                    //     @include badge($color-a);
+                    // }
+                }
+                .toggle-icon {
+                    flex: 0 0 auto;
+
+                    background-image: url(../images/sec_06_icon_plus.png);
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                    @include sp {
+                        width: get_vw(20);
+                        height: get_vw(20);
+                        margin-top: get_vw(2);
+                    }
+
+                    @include pc {
+                        width: 50px;
+                        height: 50px;
+                    }
+                }
+
+                // .toggle-icon {
+                //     flex: 0 0 auto;
+                //     width: $icon-size;
+                //     height: $icon-size;
+                //     border-radius: $radius-icon;
+                //     background: $color-icon-bg;
+                //     position: relative;
+
+                //     &::before,
+                //     &::after {
+                //         content: "";
+                //         position: absolute;
+                //         background: #fff;
+                //         top: 50%;
+                //         left: 50%;
+                //         transform: translate(-50%, -50%);
+                //     }
+
+                //     &::before {
+                //         width: 14px;
+                //         height: 2px;
+                //     }
+
+                //     &::after {
+                //         width: 2px;
+                //         height: 14px;
+                //         transition: transform 0.2s ease;
+                //     }
+                // }
+
+                .faq-a {
+                    display: flex;
+                    gap: 16px;
+                    color: #333;
+                    line-height: 1.5;
+                    animation: fadeIn 0.18s ease;
+                    @include sp {
+                        font-size: get_vw(14);
+                        line-height: 1.6;
+                        gap: get_vw(10);
+                        padding: 0 get_vw(15) get_vw(25) get_vw(10);
+                    }
+
+                    @include pc {
+                        gap: 16px;
+                        padding: 25px 170px 25px 60px;
+                    }
+
+                    .badge {
+                    }
+
+                    &-inner {
+                        padding-top: 2px;
+                        @include sp {
+                            text-align: justify;
+                        }
+                    }
+                }
+
+                @keyframes fadeIn {
+                    from {
+                        opacity: 0;
+                        transform: translateY(-4px);
+                    }
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+            }
+        }
+        &.brand_link {
+            @include sp {
+                background-image: url(../images/bg_001_sp.jpg);
+            }
+            @include pc {
+                background-image: url(../images/sec_07_bg.jpg);
+                padding: 80px 0;
+            }
+            .inner.links {
+                @include sp {
+                    width: get_vw(300);
+                    margin: 0;
+                    padding: get_vw(60) 0 get_vw(80) 0;
+                }
+                @include pc {
+                    // margin-top: 150px;
+                    width: 1110px;
+                }
+                ul.brand {
+                    font-size: 0;
+                    text-align: center;
+                    margin: 0 auto;
+                    @include sp {
+                        margin: 0 auto;
+                        width: 100%;
+                    }
+                    @include pc {
+                        display: flex;
+                        justify-content: space-between;
+                        width: 1110px;
+                    }
+                    li {
+                        list-style: none;
+                        @include sp {
+                            margin-bottom: get_vw(15);
+                        }
+                        &:last-child {
+                            @include sp {
+                                margin-bottom: 0;
+                            }
+                        }
+                        a {
+                            display: block;
+                            @include pc {
+                                width: 270px;
+                            }
+                            img {
+                                width: 100%;
+                                height: auto;
+                            }
+                        }
+                    }
+                }
+                .sns_wrap {
+                    @include sp {
+                        margin-top: get_vw(80);
+                    }
+                    @include pc {
+                        margin-top: 135px;
+                    }
+                    h2 {
+                        color: #fff;
+                        position: relative;
+                        @include sp {
+                        }
+
+                        p {
+                            text-align: center;
+                            @include sp {
+                                font-size: get_vw(16);
+                                letter-spacing: 0.1em;
+                            }
+                            @include pc {
+                                font-size: 34px;
+                                letter-spacing: 0.08em;
+                            }
+                        }
+                        &:after {
+                            content: "";
+                            display: block;
+                            background-image: url(../images/h_bline_006@2x.png);
+                            background-size: cover;
+                            position: absolute;
+                            margin: auto;
+                            left: 0;
+                            right: 0;
+                            @include sp {
+                                bottom: -5.5vw;
+                                width: 51vw;
+                                height: 3.2vw;
+                            }
+                            @include pc {
+                                width: 560px;
+                                height: 36px;
+                                bottom: -60px;
+                            }
+                        }
+                    }
+                    ul.sns {
+                        text-align: center;
+                        margin: 0 auto;
+                        display: flex;
+                        justify-content: space-between;
+                        @include sp {
+                            margin-top: get_vw(65);
+                            width: get_vw(270);
+                        }
+                        @include pc {
+                            margin-top: 122px;
+                            width: 475px;
+                        }
+                        li {
+                            a {
+                                display: block;
+                                @include sp {
+                                    width: get_vw(50);
+                                }
+                                @include pc {
+                                    width: 86px;
+                                }
+                                img {
+                                    width: 100%;
+                                    height: auto;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// TOPへ戻るボタン
+#totop {
+    display: block;
+    position: fixed;
+    z-index: 100;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+        opacity 0.3s ease,
+        visibility 0.3s ease;
+    cursor: pointer;
+    @include sp {
+        right: get_vw(10);
+        bottom: get_vw(20);
+        width: get_vw(43);
+    }
+    @include pc {
+        right: 30px;
+        bottom: 20px;
+        width: 75px;
+    }
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    &.is-visible {
+        opacity: 1;
+        visibility: visible;
+    }
+}
