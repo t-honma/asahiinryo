@@ -36,6 +36,9 @@ img {
     font-family: YakuHanJP, "Zen Kaku Gothic New", serif;
     font-weight: 400;
     width: 100vw;
+    @include pc {
+        background-image: url(../images/campaign_bg.png);
+    }
     p {
         font-weight: 700;
         letter-spacing: 0.08em;
@@ -122,11 +125,15 @@ img {
                     height: 100%;
                     object-fit: cover;
                     object-position: center;
+                    @include pc {
+                        max-width: 2000px;
+                    }
                 }
                 &.mv_002 {
                     @include pc {
                         background-image: url(../images/mv_102_bg.jpg);
                         background-size: cover;
+                        background-position: center;
                     }
                     img {
                         @include pc {
@@ -428,15 +435,15 @@ img {
                 background-image: url(../images/campaign_bg_sp.png);
                 background-size: 100% auto;
             }
-            @include pc {
-                background-image: url(../images/campaign_bg.png);
-            }
+            // @include pc {
+            //     background-image: url(../images/campaign_bg.png);
+            // }
             .inner {
                 @include sp {
-                    padding: get_vw(100) 0 get_vw(160) 0;
+                    padding: 0 0 get_vw(160) 0;
                 }
                 @include pc {
-                    padding: 125px 0 55px 0;
+                    padding: 0 0 55px 0;
                     width: 1270px;
                 }
                 .btn {
@@ -461,17 +468,16 @@ img {
                         background-image: url(../images/movie_bg_sp.png);
                         background-size: 100% auto;
                         background-position: center top 0;
-                        margin-top: get_vw(90);
+                        // margin-top: get_vw(90);
                         padding-top: get_vw(100);
                     }
                     @include pc {
                         background-image: url(../images/movie_bg@2x.png);
-                        background-size: contain;
+                        background-size: 1270px auto;
                         box-sizing: border-box;
                         width: 100%;
-                        height: 1072px;
-                        margin-top: 30px;
-                        padding-top: 107px;
+                        height: 560px;
+                        margin-top: 115px;
                     }
                     h2 {
                         margin: 0 auto;
@@ -480,6 +486,8 @@ img {
                         }
                         @include pc {
                             width: 250px;
+                            position: relative;
+                            top: 10px;
                         }
                     }
                     .movie_container {
@@ -502,21 +510,21 @@ img {
                             }
                             &.thumb_002 {
                                 @include sp {
-                                    margin-top: 22vw;
+                                    margin-top: 7vw;
                                 }
                                 @include pc {
                                     width: 408px;
-                                    top: 686px;
+                                    top: 123px;
                                     left: 124px;
                                 }
                             }
                             &.thumb_003 {
                                 @include sp {
-                                    margin-top: 22vw;
+                                    margin-top: 21vw;
                                 }
                                 @include pc {
                                     width: 410px;
-                                    top: 686px;
+                                    top: 123px;
                                     left: 748px;
                                 }
                             }
@@ -1730,11 +1738,26 @@ img {
                                         @include pc {
                                             width: 86px;
                                         }
+
+                                        + .name {
+                                            @include sp {
+                                                margin-bottom: 12.2vw;
+                                            }
+                                            @include pc {
+                                                margin-bottom: 52px;
+                                            }
+                                        }
                                     }
                                 }
                                 a {
                                     @include sp {
+                                        position: relative;
+                                        left: 23vw;
                                         width: get_vw(290);
+                                    }
+                                    @include pc {
+                                        position: relative;
+                                        right: -110px;
                                     }
                                 }
                             }
@@ -1752,16 +1775,23 @@ img {
                                     width: get_vw(640);
                                 }
                                 @include pc {
-                                    display: flex;
-                                    justify-content: space-between;
                                     margin: 0 auto;
-                                    width: 680px;
+                                    width: 900px;
                                 }
                                 li {
-                                    margin: 0;
+                                    // margin: 0;
+                                    @include pc {
+                                        margin-left: 162px;
+                                    }
+                                    &:nth-child(2) {
+                                        @include sp {
+                                            margin-left: 5vw;
+                                        }
+                                    }
                                     &:last-child {
                                         @include sp {
-                                            margin-left: 3vw;
+                                            margin-left: 23vw;
+                                            margin-top: 18vw;
                                         }
                                     }
                                     a {
@@ -1770,13 +1800,16 @@ img {
                                         }
                                     }
                                     .size600 {
-                                        &.size600 {
-                                            @include sp {
-                                                width: get_vw(102);
-                                            }
-                                            @include pc {
-                                                width: 80px;
-                                            }
+                                        @include sp {
+                                            width: get_vw(102);
+                                        }
+                                        @include pc {
+                                            width: 80px;
+                                        }
+                                    }
+                                    .ladysupport_200 {
+                                        @include sp {
+                                            width: get_vw(85);
                                         }
                                         @include pc {
                                             width: 80px;
@@ -2578,7 +2611,7 @@ img {
                 }
                 @include pc {
                     width: 1120px;
-                    height: 1000px;
+                    height: 1200px;
                 }
                 p {
                     @include sp {
@@ -2598,7 +2631,7 @@ img {
                         }
                         @include pc {
                             width: 379px;
-                            left: 610px;
+                            left: 635px;
                             top: 110px;
                         }
                     }
@@ -2610,7 +2643,32 @@ img {
                         @include pc {
                             width: 516px;
                             top: 230px;
-                            left: 50px;
+                            left: 75px;
+                        }
+                    }
+                }
+                a.warmup {
+                    display: block;
+                    background-image: url(../images/sayu_btn_warmup@2x.png);
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                    @include sp {
+                        width: get_vw(494);
+                        margin: 7vw auto;
+                    }
+                    @include pc {
+                        position: absolute;
+                        width: 494px;
+                        margin: auto;
+                        left: 0;
+                        right: 0;
+                        top: 795px;
+                        opacity: 1;
+                        transition: 0.5s;
+                    }
+                    &:hover {
+                        @include pc {
+                            opacity: 0.6;
                         }
                     }
                 }
@@ -2639,7 +2697,7 @@ img {
                         width: 275px;
                         font-size: 24px;
                         padding: 0.7em 0;
-                        bottom: 128px;
+                        bottom: 140px;
                         transition: 0.5s;
                     }
                     &:hover {
@@ -2647,6 +2705,145 @@ img {
                             background-color: #dd5511;
                             color: #fff;
                         }
+                    }
+                }
+            }
+        }
+        &.lady-support {
+            background-size: cover;
+            background-position: center;
+            @include sp {
+                background-image: url(../images/ladysupport_bg_sp.jpg);
+            }
+            @include pc {
+                background-image: url(../images/ladysupport_bg.jpg);
+            }
+            .inner {
+                @include sp {
+                    width: 100%;
+                    padding: get_vw(140) 0 get_vw(105) 0;
+                }
+                @include pc {
+                    width: 1120px;
+                    height: 1250px;
+                }
+                h2 {
+                    @include sp {
+                        margin: 3.5vw 0 0 0;
+                    }
+                    @include pc {
+                        position: absolute;
+                        width: 814px;
+                        height: 507px;
+                        top: 160px;
+                        left: -100px;
+                    }
+                }
+                p {
+                    @include pc {
+                        position: absolute;
+                    }
+                    &.copy {
+                        @include sp {
+                            margin: 0 auto;
+                            width: get_vw(700);
+                        }
+                        @include pc {
+                            width: 672px;
+                            top: 180px;
+                            right: 25px;
+                        }
+                    }
+                    &.efficacy {
+                        @include sp {
+                            margin: 3.5vw auto 0;
+                            width: get_vw(674);
+                        }
+                        @include pc {
+                            width: 555px;
+                            top: 355px;
+                            right: 85px;
+                        }
+                    }
+                    &.notice {
+                        color: #5b5b5b;
+                        font-weight: 400 !important;
+                        @include sp {
+                            font-size: get_vw(18);
+                            margin-top: get_vw(45);
+                            text-align: center;
+                            line-height: 1.75;
+                        }
+                        @include pc {
+                            font-size: 12px;
+                            position: absolute;
+                            top: 640px;
+                            right: 145px;
+                        }
+                        .disp_pc {
+                            @include pc {
+                                display: inline-block !important;
+                            }
+                        }
+                    }
+                }
+                .caption {
+                    @include sp {
+                        margin-top: get_vw(60);
+                    }
+                    div {
+                        border: 1px solid #000;
+                        @include sp {
+                            margin: 0 get_vw(30);
+                            padding: get_vw(20);
+                        }
+                        @include pc {
+                            padding: 20px 25px;
+                            position: absolute;
+                            left: 0;
+                            right: 0;
+                            margin: auto;
+                            width: 850px;
+                            top: 740px;
+                        }
+                        p {
+                            font-weight: 400;
+                            position: relative;
+                            @include sp {
+                                font-size: get_vw(20);
+                                line-height: 1.5;
+                                text-align: justify;
+                            }
+                            @include pc {
+                                font-size: 14px;
+                                line-height: 1.55;
+                            }
+                        }
+                        &.noborder {
+                            border: none;
+                            @include sp {
+                                margin-top: get_vw(35);
+                                padding: 0;
+                            }
+                            @include pc {
+                                top: 845px;
+                            }
+                        }
+                    }
+                }
+                a.btn {
+                    display: block;
+                    margin: auto;
+                    left: 0;
+                    right: 0;
+                    @include sp {
+                        margin: get_vw(60) auto 0;
+                        width: get_vw(462);
+                    }
+                    @include pc {
+                        position: absolute;
+                        width: 378px;
+                        top: 1020px;
                     }
                 }
             }
